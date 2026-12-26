@@ -3,6 +3,7 @@ package dev.diktovka27;
 import static dev.diktovka27.Ui.t;
 
 import android.app.*;
+import android.content.Context;
 import android.content.res.ColorStateList;
 import android.graphics.*;
 import android.graphics.drawable.*;
@@ -22,6 +23,9 @@ abstract class Page extends Activity {
     LinearLayout body;
     ScrollView scroll;
     Feedback feedback;
+    @Override protected void attachBaseContext(Context base){
+        super.attachBaseContext(Ui.localized(base));
+    }
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
         feedback=new Feedback(this);

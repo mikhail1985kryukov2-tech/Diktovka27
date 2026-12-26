@@ -292,6 +292,9 @@ public final class Home extends Page {
                 if(!current.getLanguage().equals(selected.getLanguage())){
                     notice="";
                     manager.setApplicationLocales(new LocaleList(selected));
+                    Ui.app=Ui.localized(getApplicationContext());
+                    // Also refresh when the new language matches the phone locale.
+                    recreate();
                 }
             }).setNegativeButton(t(R.string.cancel),null).show();
     }
