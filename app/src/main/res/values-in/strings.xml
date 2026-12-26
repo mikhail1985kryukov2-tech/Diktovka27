@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Pembaruan"</string>
+    <string name="update_failed" formatted="false">"Tidak dapat menjangkau GitHub. Coba lagi nanti."</string>
+    <string name="up_to_date" formatted="false">"Terkini. Versi terinstal"</string>
+    <string name="new_version" formatted="false">"Versi baru tersedia"</string>
+    <string name="release_intro" formatted="false">"Ini akan membuka rilis di GitHub. Instal APK di atas versi saat ini untuk menyimpan data Anda."</string>
+    <string name="open_github" formatted="false">"Buka GitHub"</string>
+    <string name="later" formatted="false">"Nanti"</string>
+    <string name="hide_version" formatted="false">"Sembunyikan hingga versi berikutnya"</string>
+    <string name="update_now" formatted="false">"Pembaruan di GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Penyimpanan Android tidak tersedia. Buka kunci ponsel Anda dan coba lagi."</string>
+    <string name="account_connected" formatted="false">"Akun terhubung"</string>
+    <string name="usage_note" formatted="false">"Mengedit dan menerjemahkan teks menggunakan kuota paket ChatGPT Anda atau kredit yang tersedia."</string>
+    <string name="done" formatted="false">"Selesai"</string>
+    <string name="limits" formatted="false">"Batasan"</string>
+    <string name="settings" formatted="false">"Pengaturan"</string>
+    <string name="complete_login" formatted="false">"Selesaikan masuk melalui browser Anda dalam waktu lima menit."</string>
+    <string name="cancel_login" formatted="false">"Batalkan masuk"</string>
+    <string name="dictation" formatted="false">"Dikte"</string>
+    <string name="conversation" formatted="false">"Percakapan"</string>
+    <string name="full_required" formatted="false">"Diperlukan versi lengkap"</string>
+    <string name="missing_model" formatted="false">"Pembaruan kecil ini memerlukan file ucapan yang ada. Instal APK lengkap dengan versi yang sama atau lebih baru tanpa mencopot pemasangan aplikasi."</string>
+    <string name="open_releases" formatted="false">"Lihat rilis"</string>
+    <string name="preparing_model" formatted="false">"Mempersiapkan pengenalan ucapan…"</string>
+    <string name="model_failed" formatted="false">"Tidak dapat memasang model ucapan"</string>
+    <string name="model_space" formatted="false">"Anda memerlukan 250 MB ruang kosong untuk membongkar model."</string>
+    <string name="retry" formatted="false">"Coba lagi"</string>
+    <string name="mic_access" formatted="false">"Akses mikrofon"</string>
+    <string name="mic_note" formatted="false">"Perekaman dimulai saat Anda mengetuk mikrofon."</string>
+    <string name="grant_access" formatted="false">"Izinkan akses"</string>
+    <string name="voice_input" formatted="false">"Masukan suara"</string>
+    <string name="enable_note" formatted="false">"Aktifkan Diktovka 27 di pengaturan aksesibilitas Android. Mikrofon akan muncul di atas keyboard."</string>
+    <string name="enable_service" formatted="false">"Aktifkan layanan"</string>
+    <string name="android_setup" formatted="false">"pengaturan Android"</string>
+    <string name="editing" formatted="false">"Pengeditan teks"</string>
+    <string name="editing_note" formatted="false">"ChatGPT menerima teks untuk diedit. Audio tetap ada di ponsel Anda."</string>
+    <string name="sign_in" formatted="false">"Masuk ke ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Mendikte secara offline"</string>
+    <string name="ready" formatted="false">"Siap"</string>
+    <string name="try_dictation" formatted="false">"Coba dikte"</string>
+    <string name="no_edit" formatted="false">"Tidak ada pengeditan"</string>
+    <string name="with_chatgpt" formatted="false">"Dengan ObrolanGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Edit dengan ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT menerima teks yang dikenali untuk diedit. Audio tetap ada di ponsel Anda."</string>
+    <string name="login" formatted="false">"Masuk"</string>
+    <string name="cancel" formatted="false">"Batalkan"</string>
+    <string name="chatgpt_style" formatted="false">"Gaya ObrolanGPT"</string>
+    <string name="style" formatted="false">"Gaya"</string>
+    <string name="message_style" formatted="false">"Gaya pesan"</string>
+    <string name="vocabulary" formatted="false">"Pilihan kata"</string>
+    <string name="stop_recording" formatted="false">"Berhenti merekam"</string>
+    <string name="pause_short" formatted="false">"jeda 1,5 detik"</string>
+    <string name="pause_long" formatted="false">"jeda 3 detik"</string>
+    <string name="manual" formatted="false">"Secara manual"</string>
+    <string name="close" formatted="false">"Tutup"</string>
+    <string name="switch_sound" formatted="false">"Beralih suara"</string>
+    <string name="accounts" formatted="false">"Akun"</string>
+    <string name="model" formatted="false">"Model"</string>
+    <string name="choose" formatted="false">"Pilih"</string>
+    <string name="loading_models" formatted="false">"Memuat model…"</string>
+    <string name="usage" formatted="false">"Penggunaan dan batasan"</string>
+    <string name="test_style" formatted="false">"Uji gaya dan koneksi"</string>
+    <string name="how_to" formatted="false">"Cara menggunakan"</string>
+    <string name="check_now" formatted="false">"Periksa"</string>
+    <string name="checking_updates" formatted="false">"Memeriksa pembaruan…"</string>
+    <string name="about" formatted="false">"Tentang"</string>
+    <string name="style_words" formatted="false">"Pilihan gaya dan kata"</string>
+    <string name="test_cost" formatted="false">"Hanya sampel ini yang akan dikirim ke ChatGPT. Ini menggunakan satu permintaan dari paket Anda."</string>
+    <string name="working_sample" formatted="false">"Mengedit sampel…"</string>
+    <string name="manual_settings" formatted="false">"Buka pengaturan secara manual."</string>
+    <string name="instructions" formatted="false">"Dikte\nKetuk mikrofon di atas keyboard. Ketuk lagi untuk berhenti atau tahan untuk membatalkan. Rekaman dapat bertahan hingga 30 detik.\n\nPegang mikrofon sebelum merekam untuk memindahkannya ke sisi lain.\n\nMengedit\nJika koneksi terputus, Anda memiliki waktu 15 detik untuk memasukkan teks asli. Periksa nama dan nomor sebelum mengirim.\n\nPercakapan\nPilih dua bahasa. Ketuk mikrofon di sisi orang yang berbicara. Terjemahan memerlukan ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Aktifkan Diktovka 27 di pengaturan aksesibilitas Android. Pertahankan keyboard Anda saat ini.\n\nJika Android membatasi akses, buka layar info aplikasi. Izinkan pengaturan terbatas mungkin muncul di menu kanan atas. Hanya berikan akses ke aplikasi yang Anda percayai.\n\nJika mikrofon hilang setelah mengunci ponsel, periksa pengaktifan otomatis, aktivitas latar belakang, dan pengaturan baterai."</string>
+    <string name="app_info" formatted="false">"Informasi aplikasi"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Input suara dan terjemahan ucapan.\n\nDikte\nPidato bahasa Rusia dikenali di perangkat Anda. Aplikasi ini memeriksa satu karakter di kedua sisi kursor untuk spasi. Itu tidak mengirimkan riwayat percakapan Anda.\n\nPercakapan\nAndroid mengenali bahasa lain. Pengenalan ucapan online memerlukan izin terpisah. Pemutaran ucapan tergantung pada suara yang dipasang.\n\nData\nHanya teks dan instruksi terkini yang masuk ke OpenAI untuk diedit atau diterjemahkan. Aplikasi ini tidak menyimpan audio atau riwayat ke disk. Android Keystore melindungi data masuk.\n\nPembaruan\nAplikasi ini memeriksa GitHub untuk rilis terbaru saat dibuka. Pemeriksaan ini tidak mencakup teks, audio, atau data masuk.\n\nPengenalan ucapan didasarkan pada Govorun 2 versi 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 dan Silero VAD. Lisensi disertakan."</string>
+    <string name="choose_model" formatted="false">"Pilih model"</string>
+    <string name="saving" formatted="false">"Menyimpan…"</string>
+    <string name="unfinished_login" formatted="false">"Proses masuk tidak lengkap"</string>
+    <string name="new_account" formatted="false">"Tambahkan akun lain"</string>
+    <string name="chatgpt_accounts" formatted="false">"akun ChatGPT"</string>
+    <string name="select_account" formatted="false">"Pilih akun"</string>
+    <string name="login_again" formatted="false">"Masuk lagi"</string>
+    <string name="sign_out" formatted="false">"Keluar"</string>
+    <string name="signing_out" formatted="false">"Keluar…"</string>
+    <string name="signed_out" formatted="false">"Keluar."</string>
+    <string name="signed_out_local" formatted="false">"Keluar dari perangkat ini. Periksa akses di pengaturan ChatGPT."</string>
+    <string name="connecting" formatted="false">"Menghubungkan…"</string>
+    <string name="signing_in" formatted="false">"Masuk ke ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Memeriksa akses…"</string>
+    <string name="login_cancelled" formatted="false">"Proses masuk dibatalkan. Gunakan browser sistem untuk masuk."</string>
+    <string name="back" formatted="false">"Kembali"</string>
+    <string name="no_mic" formatted="false">"Tidak ditemukan mikrofon yang mendukung 16 kHz."</string>
+    <string name="mic_busy" formatted="false">"Mikrofon sedang sibuk atau dinonaktifkan."</string>
+    <string name="recording" formatted="false">"Rekaman"</string>
+    <string name="recording_error" formatted="false">"Perekaman berhenti tiba-tiba. Periksa mikrofon."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Tidak ada ucapan yang terdeteksi. Periksa akses mikrofon dan coba lagi."</string>
+    <string name="recognizing" formatted="false">"Mengenali ucapan"</string>
+    <string name="unclear" formatted="false">"Tidak dapat memahami frasa tersebut. Silakan ulangi."</string>
+    <string name="record_failed" formatted="false">"Tidak dapat merekam. Periksa akses mikrofon dan pembatasan latar belakang."</string>
+    <string name="recognize_failed" formatted="false">"Pengenalan ucapan gagal. Periksa ruang kosong dan mulai ulang aplikasi."</string>
+    <string name="editing_status" formatted="false">"Mengedit"</string>
+    <string name="timeout" formatted="false">"Waktu habis."</string>
+    <string name="editor_changed" formatted="false">"Bidang input atau kursor berubah. Dikte dibatalkan."</string>
+    <string name="dictation_cancelled" formatted="false">"Dikte dibatalkan."</string>
+    <string name="overlay_failed" formatted="false">"Tidak dapat menampilkan mikrofon. Periksa pengaturan aksesibilitas."</string>
+    <string name="start_dictation" formatted="false">"Mulai dikte. Tahan untuk bergerak."</string>
+    <string name="hold_cancel" formatted="false">"Tahan untuk membatalkan."</string>
+    <string name="start" formatted="false">"Mulai"</string>
+    <string name="finishing" formatted="false">"Penyelesaian"</string>
+    <string name="deselect" formatted="false">"Hapus pilihan sebelum mendikte."</string>
+    <string name="mic_permission" formatted="false">"Izinkan akses mikrofon untuk Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Pilih kolom masukan lagi."</string>
+    <string name="starting" formatted="false">"Mulai…"</string>
+    <string name="insert_original" formatted="false">"Sisipkan tanpa mengedit"</string>
+    <string name="insert_failed" formatted="false">"Aplikasi tidak menerima teks tersebut."</string>
+    <string name="test_dictation" formatted="false">"Tes dikte"</string>
+    <string name="tap_mic" formatted="false">"Ketuk mikrofon di atas keyboard"</string>
+    <string name="timed_out" formatted="false">"Waktu habis. Coba lagi."</string>
+    <string name="enter_text" formatted="false">"Ketik teks"</string>
+    <string name="listen" formatted="false">"Dengar"</string>
+    <string name="swap" formatted="false">"Tukar bahasa"</string>
+    <string name="clear_both" formatted="false">"Hapus kedua frasa tersebut"</string>
+    <string name="choose_language" formatted="false">"Pilih bahasa"</string>
+    <string name="your_phrase" formatted="false">"Ungkapan Anda"</string>
+    <string name="their_phrase" formatted="false">"Ungkapan pembicara lain"</string>
+    <string name="stop" formatted="false">"Berhenti"</string>
+    <string name="abort" formatted="false">"Batalkan"</string>
+    <string name="speak_language" formatted="false">"Bicaralah"</string>
+    <string name="select_mic" formatted="false">"Pilih mikrofon"</string>
+    <string name="login_translate" formatted="false">"Masuk untuk menerjemahkan"</string>
+    <string name="speaker_language" formatted="false">"bahasa pembicara"</string>
+    <string name="enter_phrase" formatted="false">"Masukkan frasa"</string>
+    <string name="translate" formatted="false">"Terjemahkan"</string>
+    <string name="recognizing_wait" formatted="false">"Mengenali ucapan…"</string>
+    <string name="record_interrupted" formatted="false">"Perekaman terhenti."</string>
+    <string name="preparing" formatted="false">"Mempersiapkan…"</string>
+    <string name="no_recognizer" formatted="false">"Tidak ada layanan pengenalan suara. Ketik teksnya saja."</string>
+    <string name="recognition" formatted="false">"Pengenalan ucapan"</string>
+    <string name="cloud_permission" formatted="false">"Pengenalan pada perangkat tidak tersedia. Android dapat mengirimkan audio ke penyedia layanan ucapan. Izinkan ini untuk satu frasa?"</string>
+    <string name="allow" formatted="false">"Izinkan"</string>
+    <string name="speak_now" formatted="false">"Bicaralah sekarang"</string>
+    <string name="listening" formatted="false">"Merekam…"</string>
+    <string name="try_again" formatted="false">"Tidak dapat memahami frasa tersebut. Coba lagi."</string>
+    <string name="allow_mic" formatted="false">"Izinkan akses mikrofon."</string>
+    <string name="no_result" formatted="false">"Ucapan tidak dikenali. Periksa paket bahasa atau ketik teksnya."</string>
+    <string name="repeat_phrase" formatted="false">"Ulangi kalimat tersebut."</string>
+    <string name="type_instead" formatted="false">"Pengenalan ucapan tidak tersedia. Ketik teksnya saja."</string>
+    <string name="translating" formatted="false">"Menerjemahkan…"</string>
+    <string name="tts_too_long" formatted="false">"Frasa ini terlalu panjang untuk dibaca dengan lantang."</string>
+    <string name="check_voices" formatted="false">"Periksa suara yang terpasang di Android."</string>
+    <string name="login_success" formatted="false">"Tanggapan diterima. Kembali ke aplikasi untuk menyelesaikan proses masuk."</string>
+    <string name="login_failed" formatted="false">"Gagal masuk. Kembali ke aplikasi dan coba lagi."</string>
+    <string name="login_timeout" formatted="false">"Waktu masuk habis. Coba lagi."</string>
+    <string name="code_expired" formatted="false">"Kode masuk sudah habis masa berlakunya. Pilih akun dan masuk lagi."</string>
+    <string name="chatgpt_account" formatted="false">"akun ChatGPT"</string>
+    <string name="no_plan" formatted="false">"Masuk tanpa akses paket. Izinkan aplikasi menggunakan paket ChatGPT Anda."</string>
+    <string name="refresh_models" formatted="false">"Segarkan daftar model."</string>
+    <string name="connect_account" formatted="false">"Hubungkan ChatGPT di pengaturan aplikasi."</string>
+    <string name="key_unavailable" formatted="false">"Kunci Android tidak tersedia. Buka kunci perangkat Anda dan coba lagi."</string>
+    <string name="save_failed" formatted="false">"Tidak dapat menyimpan login Anda di perangkat ini."</string>
+    <string name="invalid_response" formatted="false">"Tidak dapat memverifikasi respons OpenAI. Masuk lagi."</string>
+    <string name="permission_denied" formatted="false">"Izin tidak diberikan. Masuk lagi atau gunakan dikte offline."</string>
+    <string name="no_models" formatted="false">"OpenAI tidak mengembalikan model yang tersedia. Periksa izin untuk menggunakan paket Anda."</string>
+    <string name="answer_long" formatted="false">"Respon terlalu lama."</string>
+    <string name="refusal" formatted="false">"ChatGPT menolak permintaan tersebut."</string>
+    <string name="answer_large" formatted="false">"Respon terlalu besar."</string>
+    <string name="interrupted" formatted="false">"Pemrosesan terhenti."</string>
+    <string name="invalid_text" formatted="false">"Responsnya tidak dapat disisipkan."</string>
+    <string name="not_finished" formatted="false">"ChatGPT tidak menyelesaikan pemrosesan."</string>
+    <string name="incomplete" formatted="false">"Koneksi terputus. Jawaban yang tidak lengkap tidak disisipkan."</string>
+    <string name="reauthorize" formatted="false">"Masuk lagi ke ChatGPT di pengaturan aplikasi."</string>
+    <string name="access_denied" formatted="false">"OpenAI menolak akses. Periksa izin, wilayah, dan ketersediaan paket."</string>
+    <string name="usage_limit" formatted="false">"Batas ChatGPT tercapai. Buka Penggunaan dan batas dalam pengaturan."</string>
+    <string name="openai_error" formatted="false">"kesalahan OpenAI"</string>
+    <string name="check_account" formatted="false">"Periksa login Anda dan model yang dipilih."</string>
+    <string name="network_timeout" formatted="false">"Waktu habis. Periksa koneksi internet Anda."</string>
+    <string name="no_connection" formatted="false">"Tidak dapat menjangkau OpenAI. Periksa koneksi internet Anda."</string>
+    <string name="verify_failed" formatted="false">"Tidak dapat memverifikasi tanggapannya. Periksa tanggal dan waktu dan masuk lagi."</string>
+    <string name="large_response" formatted="false">"Respons OpenAI terlalu besar."</string>
+    <string name="app_language" formatted="false">"Bahasa aplikasi"</string>
+    <string name="original_style" formatted="false">"Seperti yang diucapkan"</string>
+    <string name="friendly" formatted="false">"Ramah"</string>
+    <string name="business" formatted="false">"Profesional"</string>
+    <string name="technical" formatted="false">"Teknis"</string>
+    <string name="brief" formatted="false">"Ringkas"</string>
+    <string name="gen_z" formatted="false">"Bahasa gaul Gen Z"</string>
+    <string name="no_swearing" formatted="false">"Tidak ada kata-kata kotor"</string>
+    <string name="swearing" formatted="false">"Dengan kata-kata kotor"</string>
+    <string name="why" formatted="false">"Layanan ini menampilkan mikrofon di atas keyboard dan menyisipkan teks ke dalam kolom yang dipilih. Ketuk untuk merekam. Saat pengeditan diaktifkan, teks masuk ke ChatGPT. Aplikasi tidak mengirim pesan."</string>
+</resources>

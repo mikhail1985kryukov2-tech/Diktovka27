@@ -43,9 +43,9 @@ internal class GigaAmRecognizer private constructor(
         }
     }
 
-    fun decode(samples: FloatArray, withWords: Boolean): TimedTranscript {
+    fun decode(samples: FloatArray): String {
         // The uncentered analysis window needs at least 20 ms of sound.
-        if (samples.size < 320) return TimedTranscript("", emptyList())
+        if (samples.size < 320) return ""
         val shape = longArrayOf(1, 1, samples.size.toLong())
         OnnxTensor.createTensor(environment, FloatBuffer.wrap(samples), shape).use { waveform ->
             encoder.run(mapOf("pcm" to waveform)).use { encoded ->
@@ -54,13 +54,7 @@ internal class GigaAmRecognizer private constructor(
                 decoder.run(inputs).use { result ->
                     val ids = (result.get("tokens").get() as OnnxTensor).longBuffer
                     val tokens = Array(ids.remaining()) { pieces[ids.get().toInt()] }
-                    val text = tokens.joinToString("").replace('▁', ' ').trim()
-                    if (!withWords || tokens.isEmpty()) return TimedTranscript(text, emptyList())
-                    val frames = (result.get("frames").get() as OnnxTensor).longBuffer
-                    check(frames.remaining() == tokens.size)
-                    val secondsPerFrame = samples.size / (16_000f * frameCount.longBuffer.get())
-                    val timestamps = FloatArray(tokens.size) { frames.get() * secondsPerFrame }
-                    return TimedTranscript(text, WordTimestamps.fromTokens(tokens, timestamps, samples.size / 16L))
+                    return tokens.joinToString("").replace('▁', ' ').trim()
                 }
             }
         }

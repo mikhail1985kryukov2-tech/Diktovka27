@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Atualizações"</string>
+    <string name="update_failed" formatted="false">"Não foi possível acessar o GitHub. Tente novamente mais tarde."</string>
+    <string name="up_to_date" formatted="false">"Atualizado. Versão instalada"</string>
+    <string name="new_version" formatted="false">"Nova versão disponível"</string>
+    <string name="release_intro" formatted="false">"Isso abre o lançamento no GitHub. Instale o APK sobre a versão atual para manter seus dados."</string>
+    <string name="open_github" formatted="false">"Abra o GitHub"</string>
+    <string name="later" formatted="false">"Mais tarde"</string>
+    <string name="hide_version" formatted="false">"Ocultar até a próxima versão"</string>
+    <string name="update_now" formatted="false">"Atualização no GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"O armazenamento do Android não está disponível. Desbloqueie seu telefone e tente novamente."</string>
+    <string name="account_connected" formatted="false">"Conta conectada"</string>
+    <string name="usage_note" formatted="false">"A edição e tradução de texto usam o subsídio do plano ChatGPT ou os créditos disponíveis."</string>
+    <string name="done" formatted="false">"Concluído"</string>
+    <string name="limits" formatted="false">"Limites"</string>
+    <string name="settings" formatted="false">"Configurações"</string>
+    <string name="complete_login" formatted="false">"Conclua o login pelo navegador em cinco minutos."</string>
+    <string name="cancel_login" formatted="false">"Cancelar login"</string>
+    <string name="dictation" formatted="false">"Ditado"</string>
+    <string name="conversation" formatted="false">"Conversa"</string>
+    <string name="full_required" formatted="false">"Versão completa necessária"</string>
+    <string name="missing_model" formatted="false">"Esta pequena atualização requer arquivos de fala existentes. Instale o APK completo da mesma versão ou de uma versão mais recente sem desinstalar o aplicativo."</string>
+    <string name="open_releases" formatted="false">"Ver lançamentos"</string>
+    <string name="preparing_model" formatted="false">"Preparando reconhecimento de fala…"</string>
+    <string name="model_failed" formatted="false">"Não foi possível instalar o modelo de fala"</string>
+    <string name="model_space" formatted="false">"Você precisa de 250 MB de espaço livre para descompactar o modelo."</string>
+    <string name="retry" formatted="false">"Tente novamente"</string>
+    <string name="mic_access" formatted="false">"Acesso ao microfone"</string>
+    <string name="mic_note" formatted="false">"A gravação começa quando você toca no microfone."</string>
+    <string name="grant_access" formatted="false">"Permitir acesso"</string>
+    <string name="voice_input" formatted="false">"Entrada de voz"</string>
+    <string name="enable_note" formatted="false">"Ative o Diktovka 27 nas configurações de acessibilidade do Android. O microfone aparecerá acima do teclado."</string>
+    <string name="enable_service" formatted="false">"Habilitar serviço"</string>
+    <string name="android_setup" formatted="false">"Configuração do Android"</string>
+    <string name="editing" formatted="false">"Edição de texto"</string>
+    <string name="editing_note" formatted="false">"ChatGPT recebe o texto para edição. O áudio permanece no seu telefone."</string>
+    <string name="sign_in" formatted="false">"Faça login no ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Ditar off-line"</string>
+    <string name="ready" formatted="false">"Pronto"</string>
+    <string name="try_dictation" formatted="false">"Experimente o ditado"</string>
+    <string name="no_edit" formatted="false">"Sem edição"</string>
+    <string name="with_chatgpt" formatted="false">"Com ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Editar com ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT recebe o texto reconhecido para edição. O áudio permanece no seu telefone."</string>
+    <string name="login" formatted="false">"Faça login"</string>
+    <string name="cancel" formatted="false">"Cancelar"</string>
+    <string name="chatgpt_style" formatted="false">"Estilo ChatGPT"</string>
+    <string name="style" formatted="false">"Estilo"</string>
+    <string name="message_style" formatted="false">"Estilo de mensagem"</string>
+    <string name="vocabulary" formatted="false">"Escolha de palavras"</string>
+    <string name="stop_recording" formatted="false">"Pare de gravar"</string>
+    <string name="pause_short" formatted="false">"Pausa de 1,5s"</string>
+    <string name="pause_long" formatted="false">"Pausa de 3 segundos"</string>
+    <string name="manual" formatted="false">"Manualmente"</string>
+    <string name="close" formatted="false">"Fechar"</string>
+    <string name="switch_sound" formatted="false">"Trocando som"</string>
+    <string name="accounts" formatted="false">"Contas"</string>
+    <string name="model" formatted="false">"Modelo"</string>
+    <string name="choose" formatted="false">"Escolha"</string>
+    <string name="loading_models" formatted="false">"Carregando modelos…"</string>
+    <string name="usage" formatted="false">"Uso e limites"</string>
+    <string name="test_style" formatted="false">"Estilo de teste e conexão"</string>
+    <string name="how_to" formatted="false">"Como usar"</string>
+    <string name="check_now" formatted="false">"Verifique"</string>
+    <string name="checking_updates" formatted="false">"Verificando atualizações…"</string>
+    <string name="about" formatted="false">"Sobre"</string>
+    <string name="style_words" formatted="false">"Estilo e escolha de palavras"</string>
+    <string name="test_cost" formatted="false">"Somente esta amostra será enviada ao ChatGPT. Isso usa uma solicitação do seu plano."</string>
+    <string name="working_sample" formatted="false">"Editando a amostra…"</string>
+    <string name="manual_settings" formatted="false">"Abra as configurações manualmente."</string>
+    <string name="instructions" formatted="false">"Ditado\nToque no microfone acima do teclado. Toque novamente para parar ou segure para cancelar. Uma gravação pode durar até 30 segundos.\n\nSegure o microfone antes de gravar para movê-lo para o outro lado.\n\nEdição\nSe a conexão cair, você terá 15 segundos para inserir o texto original. Verifique nomes e números antes de enviar.\n\nConversa\nEscolha dois idiomas. Toque no microfone ao lado da pessoa que está falando. A tradução requer ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Ative o Diktovka 27 nas configurações de acessibilidade do Android. Mantenha seu teclado atual.\n\nSe o Android restringir o acesso, abra a tela de informações do aplicativo. Permitir configurações restritas pode aparecer no menu superior direito. Conceda acesso apenas a aplicativos em que você confia.\n\nSe o microfone desaparecer após bloquear o telefone, verifique a inicialização automática, a atividade em segundo plano e as configurações da bateria."</string>
+    <string name="app_info" formatted="false">"Informações do aplicativo"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Entrada de voz e tradução de fala.\n\nDitado\nA fala russa é reconhecida no seu dispositivo. O aplicativo verifica o espaçamento de um caractere em cada lado do cursor. Ele não envia seu histórico de conversas.\n\nConversa\nO Android reconhece outros idiomas. O reconhecimento de fala online requer permissão separada. A reprodução da fala depende das vozes instaladas.\n\nDados\nApenas o texto e as instruções atuais vão para o OpenAI para edição ou tradução. O aplicativo não salva áudio ou histórico em disco. O Android Keystore protege os dados de login.\n\nAtualizações\nO aplicativo verifica o GitHub para obter a versão mais recente quando aberto. Essas verificações não incluem texto, áudio ou dados de login.\n\nO reconhecimento de fala é baseado no Govorun 2 versão 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 e Silero VAD. As licenças estão incluídas."</string>
+    <string name="choose_model" formatted="false">"Escolha um modelo"</string>
+    <string name="saving" formatted="false">"Salvando…"</string>
+    <string name="unfinished_login" formatted="false">"Login incompleto"</string>
+    <string name="new_account" formatted="false">"Adicionar outra conta"</string>
+    <string name="chatgpt_accounts" formatted="false">"Contas ChatGPT"</string>
+    <string name="select_account" formatted="false">"Selecione a conta"</string>
+    <string name="login_again" formatted="false">"Faça login novamente"</string>
+    <string name="sign_out" formatted="false">"Sair"</string>
+    <string name="signing_out" formatted="false">"Saindo…"</string>
+    <string name="signed_out" formatted="false">"Desconectado."</string>
+    <string name="signed_out_local" formatted="false">"Desconectado deste dispositivo. Verifique o acesso nas configurações do ChatGPT."</string>
+    <string name="connecting" formatted="false">"Conectando…"</string>
+    <string name="signing_in" formatted="false">"Fazendo login no ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Verificando acesso…"</string>
+    <string name="login_cancelled" formatted="false">"Login cancelado. Use um navegador do sistema para fazer login."</string>
+    <string name="back" formatted="false">"Voltar"</string>
+    <string name="no_mic" formatted="false">"Nenhum microfone compatível com 16 kHz foi encontrado."</string>
+    <string name="mic_busy" formatted="false">"O microfone está ocupado ou desativado."</string>
+    <string name="recording" formatted="false">"Gravação"</string>
+    <string name="recording_error" formatted="false">"A gravação parou inesperadamente. Verifique o microfone."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Nenhuma fala detectada. Verifique o acesso ao microfone e tente novamente."</string>
+    <string name="recognizing" formatted="false">"Reconhecendo a fala"</string>
+    <string name="unclear" formatted="false">"Não foi possível entender a frase. Por favor, repita."</string>
+    <string name="record_failed" formatted="false">"Não foi possível gravar. Verifique o acesso ao microfone e as restrições de fundo."</string>
+    <string name="recognize_failed" formatted="false">"O reconhecimento de fala falhou. Verifique o espaço livre e reinicie o aplicativo."</string>
+    <string name="editing_status" formatted="false">"Edição"</string>
+    <string name="timeout" formatted="false">"Tempo limite esgotado."</string>
+    <string name="editor_changed" formatted="false">"O campo de entrada ou cursor foi alterado. Ditado cancelado."</string>
+    <string name="dictation_cancelled" formatted="false">"Ditado cancelado."</string>
+    <string name="overlay_failed" formatted="false">"Não foi possível mostrar o microfone. Verifique as configurações de acessibilidade."</string>
+    <string name="start_dictation" formatted="false">"Comece o ditado. Segure para se mover."</string>
+    <string name="hold_cancel" formatted="false">"Segure para cancelar."</string>
+    <string name="start" formatted="false">"Começar"</string>
+    <string name="finishing" formatted="false">"Acabamento"</string>
+    <string name="deselect" formatted="false">"Limpe a seleção antes de ditar."</string>
+    <string name="mic_permission" formatted="false">"Permitir acesso ao microfone para Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Selecione o campo de entrada novamente."</string>
+    <string name="starting" formatted="false">"Começando…"</string>
+    <string name="insert_original" formatted="false">"Inserir sem editar"</string>
+    <string name="insert_failed" formatted="false">"O aplicativo não aceitou o texto."</string>
+    <string name="test_dictation" formatted="false">"Teste de ditado"</string>
+    <string name="tap_mic" formatted="false">"Toque no microfone acima do teclado"</string>
+    <string name="timed_out" formatted="false">"Tempo limite esgotado. Tente novamente."</string>
+    <string name="enter_text" formatted="false">"Digite o texto"</string>
+    <string name="listen" formatted="false">"Ouça"</string>
+    <string name="swap" formatted="false">"Trocar idiomas"</string>
+    <string name="clear_both" formatted="false">"Limpe ambas as frases"</string>
+    <string name="choose_language" formatted="false">"Escolha o idioma"</string>
+    <string name="your_phrase" formatted="false">"Sua frase"</string>
+    <string name="their_phrase" formatted="false">"Frase de outro orador"</string>
+    <string name="stop" formatted="false">"Pare"</string>
+    <string name="abort" formatted="false">"Cancelar"</string>
+    <string name="speak_language" formatted="false">"Fale"</string>
+    <string name="select_mic" formatted="false">"Escolha um microfone"</string>
+    <string name="login_translate" formatted="false">"Faça login para traduzir"</string>
+    <string name="speaker_language" formatted="false">"Idioma do palestrante"</string>
+    <string name="enter_phrase" formatted="false">"Insira uma frase"</string>
+    <string name="translate" formatted="false">"Traduzir"</string>
+    <string name="recognizing_wait" formatted="false">"Reconhecendo a fala…"</string>
+    <string name="record_interrupted" formatted="false">"Gravação interrompida."</string>
+    <string name="preparing" formatted="false">"Preparando…"</string>
+    <string name="no_recognizer" formatted="false">"Nenhum serviço de reconhecimento de fala. Digite o texto."</string>
+    <string name="recognition" formatted="false">"Reconhecimento de fala"</string>
+    <string name="cloud_permission" formatted="false">"O reconhecimento no dispositivo não está disponível. O Android pode enviar áudio para o provedor de serviços de fala. Permitir isso para uma frase?"</string>
+    <string name="allow" formatted="false">"Permitir"</string>
+    <string name="speak_now" formatted="false">"Fale agora"</string>
+    <string name="listening" formatted="false">"Gravando…"</string>
+    <string name="try_again" formatted="false">"Não foi possível entender a frase. Tente novamente."</string>
+    <string name="allow_mic" formatted="false">"Permitir acesso ao microfone."</string>
+    <string name="no_result" formatted="false">"Fala não reconhecida. Verifique o pacote de idiomas ou digite o texto."</string>
+    <string name="repeat_phrase" formatted="false">"Repita a frase."</string>
+    <string name="type_instead" formatted="false">"Reconhecimento de fala indisponível. Digite o texto."</string>
+    <string name="translating" formatted="false">"Traduzindo…"</string>
+    <string name="tts_too_long" formatted="false">"Esta frase é muito longa para ser lida em voz alta."</string>
+    <string name="check_voices" formatted="false">"Verifique as vozes instaladas no Android."</string>
+    <string name="login_success" formatted="false">"Resposta recebida. Volte ao aplicativo para concluir o login."</string>
+    <string name="login_failed" formatted="false">"Falha no login. Volte ao aplicativo e tente novamente."</string>
+    <string name="login_timeout" formatted="false">"O tempo de login expirou. Tente novamente."</string>
+    <string name="code_expired" formatted="false">"O código de login expirou. Escolha uma conta e faça login novamente."</string>
+    <string name="chatgpt_account" formatted="false">"Conta ChatGPT"</string>
+    <string name="no_plan" formatted="false">"Conectado sem acesso ao plano. Permita que o aplicativo use seu plano ChatGPT."</string>
+    <string name="refresh_models" formatted="false">"Atualize a lista de modelos."</string>
+    <string name="connect_account" formatted="false">"Conecte ChatGPT nas configurações do aplicativo."</string>
+    <string name="key_unavailable" formatted="false">"Chave do Android indisponível. Desbloqueie seu dispositivo e tente novamente."</string>
+    <string name="save_failed" formatted="false">"Não foi possível salvar seu login neste dispositivo."</string>
+    <string name="invalid_response" formatted="false">"Não foi possível verificar a resposta do OpenAI. Faça login novamente."</string>
+    <string name="permission_denied" formatted="false">"A permissão não foi concedida. Faça login novamente ou use o ditado offline."</string>
+    <string name="no_models" formatted="false">"OpenAI não retornou nenhum modelo disponível. Verifique a permissão para usar seu plano."</string>
+    <string name="answer_long" formatted="false">"Resposta muito longa."</string>
+    <string name="refusal" formatted="false">"ChatGPT recusou a solicitação."</string>
+    <string name="answer_large" formatted="false">"Resposta muito grande."</string>
+    <string name="interrupted" formatted="false">"Processamento interrompido."</string>
+    <string name="invalid_text" formatted="false">"A resposta não pode ser inserida."</string>
+    <string name="not_finished" formatted="false">"ChatGPT não concluiu o processamento."</string>
+    <string name="incomplete" formatted="false">"Conexão perdida. A resposta incompleta não foi inserida."</string>
+    <string name="reauthorize" formatted="false">"Faça login no ChatGPT novamente nas configurações do aplicativo."</string>
+    <string name="access_denied" formatted="false">"OpenAI negou acesso. Verifique permissões, região e disponibilidade do plano."</string>
+    <string name="usage_limit" formatted="false">"Limite do ChatGPT atingido. Abra Uso e limites nas configurações."</string>
+    <string name="openai_error" formatted="false">"Erro OpenAI"</string>
+    <string name="check_account" formatted="false">"Verifique seu login e modelo selecionado."</string>
+    <string name="network_timeout" formatted="false">"Tempo limite esgotado. Verifique sua conexão com a Internet."</string>
+    <string name="no_connection" formatted="false">"Não foi possível acessar o OpenAI. Verifique sua conexão com a Internet."</string>
+    <string name="verify_failed" formatted="false">"Não foi possível verificar a resposta. Verifique a data e a hora e faça login novamente."</string>
+    <string name="large_response" formatted="false">"A resposta do OpenAI é muito grande."</string>
+    <string name="app_language" formatted="false">"Idioma do aplicativo"</string>
+    <string name="original_style" formatted="false">"Como falado"</string>
+    <string name="friendly" formatted="false">"Amigável"</string>
+    <string name="business" formatted="false">"Profissional"</string>
+    <string name="technical" formatted="false">"Técnico"</string>
+    <string name="brief" formatted="false">"Conciso"</string>
+    <string name="gen_z" formatted="false">"Gíria da Geração Z"</string>
+    <string name="no_swearing" formatted="false">"Sem palavrões"</string>
+    <string name="swearing" formatted="false">"Com palavrões"</string>
+    <string name="why" formatted="false">"Este serviço mostra um microfone acima do teclado e insere texto no campo selecionado. Toque para gravar. Quando a edição está habilitada, o texto vai para ChatGPT. O aplicativo não envia mensagens."</string>
+</resources>

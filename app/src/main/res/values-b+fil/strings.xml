@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Mga update"</string>
+    <string name="update_failed" formatted="false">"Hindi maabot ang GitHub. Subukan ulit mamaya."</string>
+    <string name="up_to_date" formatted="false">"Napapanahon. Naka-install na bersyon"</string>
+    <string name="new_version" formatted="false">"Available ang bagong bersyon"</string>
+    <string name="release_intro" formatted="false">"Binubuksan nito ang paglabas sa GitHub. I-install ang APK sa kasalukuyang bersyon upang mapanatili ang iyong data."</string>
+    <string name="open_github" formatted="false">"Buksan ang GitHub"</string>
+    <string name="later" formatted="false">"Mamaya"</string>
+    <string name="hide_version" formatted="false">"Itago hanggang sa susunod na bersyon"</string>
+    <string name="update_now" formatted="false">"Update sa GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Hindi available ang Android storage. I-unlock ang iyong telepono at subukang muli."</string>
+    <string name="account_connected" formatted="false">"Nakakonekta ang account"</string>
+    <string name="usage_note" formatted="false">"Ang pag-edit at pagsasalin ng text ay ginagamit ang iyong ChatGPT plan allowance o mga available na credit."</string>
+    <string name="done" formatted="false">"Tapos na"</string>
+    <string name="limits" formatted="false">"Mga limitasyon"</string>
+    <string name="settings" formatted="false">"Mga setting"</string>
+    <string name="complete_login" formatted="false">"Tapusin ang pag-sign in sa pamamagitan ng iyong browser sa loob ng limang minuto."</string>
+    <string name="cancel_login" formatted="false">"Kanselahin ang pag-sign in"</string>
+    <string name="dictation" formatted="false">"Pagdidikta"</string>
+    <string name="conversation" formatted="false">"Pag-uusap"</string>
+    <string name="full_required" formatted="false">"Kinakailangan ang buong bersyon"</string>
+    <string name="missing_model" formatted="false">"Ang maliit na update na ito ay nangangailangan ng mga umiiral nang speech file. I-install ang buong APK ng pareho o mas bagong bersyon nang hindi ina-uninstall ang app."</string>
+    <string name="open_releases" formatted="false">"Tingnan ang mga release"</string>
+    <string name="preparing_model" formatted="false">"Inihahanda ang speech recognition..."</string>
+    <string name="model_failed" formatted="false">"Hindi ma-install ang speech model"</string>
+    <string name="model_space" formatted="false">"Kailangan mo ng 250 MB ng libreng espasyo para ma-unpack ang modelo."</string>
+    <string name="retry" formatted="false">"Subukan muli"</string>
+    <string name="mic_access" formatted="false">"Access sa mikropono"</string>
+    <string name="mic_note" formatted="false">"Magsisimula ang pagre-record kapag tinapik mo ang mikropono."</string>
+    <string name="grant_access" formatted="false">"Payagan ang pag-access"</string>
+    <string name="voice_input" formatted="false">"Input ng boses"</string>
+    <string name="enable_note" formatted="false">"I-enable ang Diktovka 27 sa mga setting ng accessibility ng Android. Lalabas ang mikropono sa itaas ng keyboard."</string>
+    <string name="enable_service" formatted="false">"Paganahin ang serbisyo"</string>
+    <string name="android_setup" formatted="false">"Pag-setup ng Android"</string>
+    <string name="editing" formatted="false">"Pag-edit ng teksto"</string>
+    <string name="editing_note" formatted="false">"Natatanggap ng ChatGPT ang teksto para sa pag-edit. Nananatili ang audio sa iyong telepono."</string>
+    <string name="sign_in" formatted="false">"Mag-sign in sa ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Magdikta offline"</string>
+    <string name="ready" formatted="false">"handa na"</string>
+    <string name="try_dictation" formatted="false">"Subukan ang pagdidikta"</string>
+    <string name="no_edit" formatted="false">"Walang editing"</string>
+    <string name="with_chatgpt" formatted="false">"Sa ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"I-edit gamit ang ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"Natatanggap ng ChatGPT ang kinikilalang teksto para sa pag-edit. Nananatili ang audio sa iyong telepono."</string>
+    <string name="login" formatted="false">"Mag-sign in"</string>
+    <string name="cancel" formatted="false">"Kanselahin"</string>
+    <string name="chatgpt_style" formatted="false">"Estilo ng ChatGPT"</string>
+    <string name="style" formatted="false">"Estilo"</string>
+    <string name="message_style" formatted="false">"Estilo ng mensahe"</string>
+    <string name="vocabulary" formatted="false">"Pagpili ng salita"</string>
+    <string name="stop_recording" formatted="false">"Itigil ang pagre-record"</string>
+    <string name="pause_short" formatted="false">"1.5 s na paghinto"</string>
+    <string name="pause_long" formatted="false">"3 s pause"</string>
+    <string name="manual" formatted="false">"Manu-manong"</string>
+    <string name="close" formatted="false">"Isara"</string>
+    <string name="switch_sound" formatted="false">"Pagpapalit ng tunog"</string>
+    <string name="accounts" formatted="false">"Mga account"</string>
+    <string name="model" formatted="false">"Modelo"</string>
+    <string name="choose" formatted="false">"Pumili"</string>
+    <string name="loading_models" formatted="false">"Naglo-load ng mga modelo..."</string>
+    <string name="usage" formatted="false">"Paggamit at limitasyon"</string>
+    <string name="test_style" formatted="false">"Subukan ang istilo at koneksyon"</string>
+    <string name="how_to" formatted="false">"Paano gamitin"</string>
+    <string name="check_now" formatted="false">"Suriin"</string>
+    <string name="checking_updates" formatted="false">"Tinitingnan ang mga update…"</string>
+    <string name="about" formatted="false">"Tungkol sa"</string>
+    <string name="style_words" formatted="false">"Estilo at pagpili ng salita"</string>
+    <string name="test_cost" formatted="false">"Tanging ang sample na ito ang ipapadala sa ChatGPT. Gumagamit ito ng isang kahilingan mula sa iyong plano."</string>
+    <string name="working_sample" formatted="false">"Ine-edit ang sample..."</string>
+    <string name="manual_settings" formatted="false">"Buksan ang mga setting nang manu-mano."</string>
+    <string name="instructions" formatted="false">"Pagdidikta\nI-tap ang mikropono sa itaas ng keyboard. I-tap muli para ihinto o i-hold para kanselahin. Ang isang pag-record ay maaaring tumagal ng hanggang 30 segundo.\n\nHawakan ang mikropono bago i-record upang ilipat ito sa kabilang panig.\n\nPag-edit\nKung bumaba ang koneksyon, mayroon kang 15 segundo upang ipasok ang orihinal na teksto. Suriin ang mga pangalan at numero bago ipadala.\n\nPag-uusap\nPumili ng dalawang wika. I-tap ang mikropono sa gilid ng taong nagsasalita. Ang pagsasalin ay nangangailangan ng ChatGPT."</string>
+    <string name="setup_text" formatted="false">"I-enable ang Diktovka 27 sa mga setting ng accessibility ng Android. Panatilihin ang iyong kasalukuyang keyboard.\n\nKung pinaghihigpitan ng Android ang pag-access, buksan ang screen ng impormasyon ng app. Payagan ang mga pinaghihigpitang setting ay maaaring lumabas sa kanang tuktok na menu. Magbigay lang ng access sa mga app na pinagkakatiwalaan mo.\n\nKung mawala ang mikropono pagkatapos i-lock ang telepono, tingnan ang awtomatikong pagsisimula, aktibidad sa background at mga setting ng baterya."</string>
+    <string name="app_info" formatted="false">"Impormasyon ng app"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Pag-input ng boses at pagsasalin ng pagsasalita.\n\nPagdidikta\nAng pagsasalita ng Russian ay kinikilala sa iyong device. Sinusuri ng app ang isang character sa magkabilang gilid ng cursor para sa spacing. Hindi nito ipinapadala ang iyong kasaysayan ng pag-uusap.\n\nPag-uusap\nKinikilala ng Android ang iba pang mga wika. Nangangailangan ng hiwalay na pahintulot ang online speech recognition. Ang pag-playback ng pagsasalita ay nakasalalay sa mga naka-install na boses.\n\nData\nTanging ang kasalukuyang teksto at mga tagubilin lamang ang mapupunta sa OpenAI para sa pag-edit o pagsasalin. Ang app ay hindi nagse-save ng audio o kasaysayan sa disk. Pinoprotektahan ng Android Keystore ang data sa pag-sign in.\n\nMga update\nSinusuri ng app ang GitHub para sa pinakabagong release kapag binuksan. Walang kasamang text, audio o data sa pag-sign in ang mga pagsusuring ito.\n\nAng pagkilala sa pagsasalita ay batay sa bersyon ng Govorun 2 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 at Silero VAD. Kasama ang mga lisensya."</string>
+    <string name="choose_model" formatted="false">"Pumili ng isang modelo"</string>
+    <string name="saving" formatted="false">"Sine-save…"</string>
+    <string name="unfinished_login" formatted="false">"Hindi kumpleto ang pag-sign in"</string>
+    <string name="new_account" formatted="false">"Magdagdag ng isa pang account"</string>
+    <string name="chatgpt_accounts" formatted="false">"Mga ChatGPT account"</string>
+    <string name="select_account" formatted="false">"Pumili ng account"</string>
+    <string name="login_again" formatted="false">"Mag-sign in muli"</string>
+    <string name="sign_out" formatted="false">"Mag-sign out"</string>
+    <string name="signing_out" formatted="false">"Nagsa-sign out…"</string>
+    <string name="signed_out" formatted="false">"Naka-sign out."</string>
+    <string name="signed_out_local" formatted="false">"Naka-sign out sa device na ito. Suriin ang access sa mga setting ng ChatGPT."</string>
+    <string name="connecting" formatted="false">"Kumokonekta…"</string>
+    <string name="signing_in" formatted="false">"Nagsa-sign in sa ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Sinusuri ang access…"</string>
+    <string name="login_cancelled" formatted="false">"Kinansela ang pag-sign in. Gumamit ng system browser para mag-sign in."</string>
+    <string name="back" formatted="false">"Bumalik"</string>
+    <string name="no_mic" formatted="false">"Walang nakitang mikropono na sumusuporta sa 16 kHz."</string>
+    <string name="mic_busy" formatted="false">"Ang mikropono ay abala o hindi pinagana."</string>
+    <string name="recording" formatted="false">"Pagre-record"</string>
+    <string name="recording_error" formatted="false">"Huminto ang pagre-record nang hindi inaasahan. Suriin ang mikropono."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Walang natukoy na pananalita. Suriin ang access sa mikropono at subukang muli."</string>
+    <string name="recognizing" formatted="false">"Pagkilala sa pananalita"</string>
+    <string name="unclear" formatted="false">"Hindi maintindihan ang parirala. Mangyaring ulitin ito."</string>
+    <string name="record_failed" formatted="false">"Hindi ma-record. Suriin ang pag-access sa mikropono at mga paghihigpit sa background."</string>
+    <string name="recognize_failed" formatted="false">"Nabigo ang pagkilala sa pagsasalita. Suriin ang libreng espasyo at i-restart ang app."</string>
+    <string name="editing_status" formatted="false">"Pag-edit"</string>
+    <string name="timeout" formatted="false">"Nag-time out."</string>
+    <string name="editor_changed" formatted="false">"Nagbago ang input field o cursor. Kinansela ang pagdidikta."</string>
+    <string name="dictation_cancelled" formatted="false">"Kinansela ang pagdidikta."</string>
+    <string name="overlay_failed" formatted="false">"Hindi maipakita ang mikropono. Suriin ang mga setting ng accessibility."</string>
+    <string name="start_dictation" formatted="false">"Simulan ang pagdidikta. Humawak para gumalaw."</string>
+    <string name="hold_cancel" formatted="false">"Pindutin upang kanselahin."</string>
+    <string name="start" formatted="false">"Magsimula"</string>
+    <string name="finishing" formatted="false">"Pagtatapos"</string>
+    <string name="deselect" formatted="false">"I-clear ang pagpili bago magdikta."</string>
+    <string name="mic_permission" formatted="false">"Payagan ang microphone access para sa Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Piliin muli ang input field."</string>
+    <string name="starting" formatted="false">"Nagsisimula…"</string>
+    <string name="insert_original" formatted="false">"Ipasok nang walang pag-edit"</string>
+    <string name="insert_failed" formatted="false">"Hindi tinanggap ng app ang text."</string>
+    <string name="test_dictation" formatted="false">"Pagsusulit sa pagdidikta"</string>
+    <string name="tap_mic" formatted="false">"I-tap ang mikropono sa itaas ng keyboard"</string>
+    <string name="timed_out" formatted="false">"Nag-time out. Subukan muli."</string>
+    <string name="enter_text" formatted="false">"Mag-type ng text"</string>
+    <string name="listen" formatted="false">"Makinig ka"</string>
+    <string name="swap" formatted="false">"Magpalit ng mga wika"</string>
+    <string name="clear_both" formatted="false">"I-clear ang parehong mga parirala"</string>
+    <string name="choose_language" formatted="false">"Pumili ng wika"</string>
+    <string name="your_phrase" formatted="false">"Iyong parirala"</string>
+    <string name="their_phrase" formatted="false">"Parirala ng ibang tagapagsalita"</string>
+    <string name="stop" formatted="false">"Tumigil ka"</string>
+    <string name="abort" formatted="false">"Kanselahin"</string>
+    <string name="speak_language" formatted="false">"Magsalita"</string>
+    <string name="select_mic" formatted="false">"Pumili ng mikropono"</string>
+    <string name="login_translate" formatted="false">"Mag-sign in para magsalin"</string>
+    <string name="speaker_language" formatted="false">"Wika ng tagapagsalita"</string>
+    <string name="enter_phrase" formatted="false">"Maglagay ng parirala"</string>
+    <string name="translate" formatted="false">"Isalin"</string>
+    <string name="recognizing_wait" formatted="false">"Kinikilala ang pananalita..."</string>
+    <string name="record_interrupted" formatted="false">"Naputol ang pagre-record."</string>
+    <string name="preparing" formatted="false">"Inihahanda…"</string>
+    <string name="no_recognizer" formatted="false">"Walang serbisyo sa pagkilala sa pagsasalita. I-type na lang ang text."</string>
+    <string name="recognition" formatted="false">"Pagkilala sa pagsasalita"</string>
+    <string name="cloud_permission" formatted="false">"Hindi available ang on-device recognition. Maaaring magpadala ang Android ng audio sa speech service provider. Payagan ito para sa isang parirala?"</string>
+    <string name="allow" formatted="false">"Payagan"</string>
+    <string name="speak_now" formatted="false">"Magsalita ka na"</string>
+    <string name="listening" formatted="false">"Nagre-record…"</string>
+    <string name="try_again" formatted="false">"Hindi maintindihan ang parirala. Subukan muli."</string>
+    <string name="allow_mic" formatted="false">"Payagan ang pag-access sa mikropono."</string>
+    <string name="no_result" formatted="false">"Hindi nakilala ang pagsasalita. Suriin ang language pack o i-type ang text."</string>
+    <string name="repeat_phrase" formatted="false">"Ulitin ang parirala."</string>
+    <string name="type_instead" formatted="false">"Hindi available ang speech recognition. I-type na lang ang text."</string>
+    <string name="translating" formatted="false">"Nagsasalin..."</string>
+    <string name="tts_too_long" formatted="false">"Masyadong mahaba ang pariralang ito para basahin nang malakas."</string>
+    <string name="check_voices" formatted="false">"Suriin ang mga boses na naka-install sa Android."</string>
+    <string name="login_success" formatted="false">"Natanggap ang tugon. Bumalik sa app para tapusin ang pag-sign in."</string>
+    <string name="login_failed" formatted="false">"Nabigo ang pag-sign in. Bumalik sa app at subukang muli."</string>
+    <string name="login_timeout" formatted="false">"Nag-time out ang pag-sign in. Subukan muli."</string>
+    <string name="code_expired" formatted="false">"Nag-expire ang sign-in code. Pumili ng account at mag-sign in muli."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT account"</string>
+    <string name="no_plan" formatted="false">"Naka-sign in nang walang access sa plano. Payagan ang app na gamitin ang iyong ChatGPT plan."</string>
+    <string name="refresh_models" formatted="false">"I-refresh ang listahan ng mga modelo."</string>
+    <string name="connect_account" formatted="false">"Ikonekta ang ChatGPT sa mga setting ng app."</string>
+    <string name="key_unavailable" formatted="false">"Hindi available ang Android key. I-unlock ang iyong device at subukang muli."</string>
+    <string name="save_failed" formatted="false">"Hindi ma-save ang iyong pag-sign in sa device na ito."</string>
+    <string name="invalid_response" formatted="false">"Hindi ma-verify ang tugon ng OpenAI. Mag-sign in muli."</string>
+    <string name="permission_denied" formatted="false">"Hindi ibinigay ang pahintulot. Mag-sign in muli o gumamit ng offline na pagdidikta."</string>
+    <string name="no_models" formatted="false">"Walang naibalik na mga modelo ang OpenAI. Tingnan ang pahintulot na gamitin ang iyong plano."</string>
+    <string name="answer_long" formatted="false">"Masyadong mahaba ang tugon."</string>
+    <string name="refusal" formatted="false">"Tinanggihan ng ChatGPT ang kahilingan."</string>
+    <string name="answer_large" formatted="false">"Masyadong malaki ang tugon."</string>
+    <string name="interrupted" formatted="false">"Naantala ang pagproseso."</string>
+    <string name="invalid_text" formatted="false">"Hindi maipasok ang tugon."</string>
+    <string name="not_finished" formatted="false">"Hindi natapos ang pagproseso ng ChatGPT."</string>
+    <string name="incomplete" formatted="false">"Nawala ang koneksyon. Hindi naipasok ang hindi kumpletong tugon."</string>
+    <string name="reauthorize" formatted="false">"Mag-sign in muli sa ChatGPT sa mga setting ng app."</string>
+    <string name="access_denied" formatted="false">"Tinanggihan ng OpenAI ang pag-access. Suriin ang mga pahintulot, rehiyon at availability ng plano."</string>
+    <string name="usage_limit" formatted="false">"Naabot na ang limitasyon ng ChatGPT. Buksan ang Paggamit at mga limitasyon sa mga setting."</string>
+    <string name="openai_error" formatted="false">"Error sa OpenAI"</string>
+    <string name="check_account" formatted="false">"Tingnan ang iyong pag-sign in at napiling modelo."</string>
+    <string name="network_timeout" formatted="false">"Nag-time out. Suriin ang iyong koneksyon sa internet."</string>
+    <string name="no_connection" formatted="false">"Hindi maabot ang OpenAI. Suriin ang iyong koneksyon sa internet."</string>
+    <string name="verify_failed" formatted="false">"Hindi ma-verify ang tugon. Tingnan ang petsa at oras at mag-sign in muli."</string>
+    <string name="large_response" formatted="false">"Masyadong malaki ang tugon ng OpenAI."</string>
+    <string name="app_language" formatted="false">"Wika ng app"</string>
+    <string name="original_style" formatted="false">"Tulad ng sinabi"</string>
+    <string name="friendly" formatted="false">"Friendly"</string>
+    <string name="business" formatted="false">"Propesyonal"</string>
+    <string name="technical" formatted="false">"Teknikal"</string>
+    <string name="brief" formatted="false">"Concise"</string>
+    <string name="gen_z" formatted="false">"Gen Z slang"</string>
+    <string name="no_swearing" formatted="false">"Walang bastos"</string>
+    <string name="swearing" formatted="false">"Sa kabastusan"</string>
+    <string name="why" formatted="false">"Ang serbisyong ito ay nagpapakita ng mikropono sa itaas ng keyboard at naglalagay ng teksto sa napiling field. I-tap para i-record. Kapag pinagana ang pag-edit, mapupunta ang text sa ChatGPT. Ang app ay hindi nagpapadala ng mga mensahe."</string>
+</resources>

@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"التحديثات"</string>
+    <string name="update_failed" formatted="false">"لا يمكن الوصول إلى جيثب. حاول مرة أخرى لاحقًا."</string>
+    <string name="up_to_date" formatted="false">"حتى الآن. النسخة المثبتة"</string>
+    <string name="new_version" formatted="false">"الإصدار الجديد متاح"</string>
+    <string name="release_intro" formatted="false">"يؤدي هذا إلى فتح الإصدار على GitHub. قم بتثبيت APK على الإصدار الحالي للاحتفاظ ببياناتك."</string>
+    <string name="open_github" formatted="false">"افتح جيثب"</string>
+    <string name="later" formatted="false">"في وقت لاحق"</string>
+    <string name="hide_version" formatted="false">"إخفاء حتى الإصدار التالي"</string>
+    <string name="update_now" formatted="false">"التحديث على جيثب"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"مساحة تخزين Android غير متوفرة. قم بإلغاء قفل هاتفك وحاول مرة أخرى."</string>
+    <string name="account_connected" formatted="false">"تم ربط الحساب"</string>
+    <string name="usage_note" formatted="false">"تحرير النص وترجمته يستخدم بدل خطة ChatGPT أو الاعتمادات المتاحة."</string>
+    <string name="done" formatted="false">"تم"</string>
+    <string name="limits" formatted="false">"حدود"</string>
+    <string name="settings" formatted="false">"الإعدادات"</string>
+    <string name="complete_login" formatted="false">"قم بإنهاء تسجيل الدخول من خلال المتصفح الخاص بك في غضون خمس دقائق."</string>
+    <string name="cancel_login" formatted="false">"إلغاء تسجيل الدخول"</string>
+    <string name="dictation" formatted="false">"الإملاء"</string>
+    <string name="conversation" formatted="false">"محادثة"</string>
+    <string name="full_required" formatted="false">"النسخة الكاملة مطلوبة"</string>
+    <string name="missing_model" formatted="false">"يتطلب هذا التحديث الصغير ملفات الكلام الموجودة. قم بتثبيت ملف APK الكامل للإصدار نفسه أو إصدار أحدث دون إلغاء تثبيت التطبيق."</string>
+    <string name="open_releases" formatted="false">"عرض الإصدارات"</string>
+    <string name="preparing_model" formatted="false">"جارٍ تحضير التعرف على الكلام…"</string>
+    <string name="model_failed" formatted="false">"تعذر تثبيت نموذج الكلام"</string>
+    <string name="model_space" formatted="false">"تحتاج إلى 250 ميجابايت من المساحة الحرة لتفريغ النموذج."</string>
+    <string name="retry" formatted="false">"حاول مرة أخرى"</string>
+    <string name="mic_access" formatted="false">"الوصول إلى الميكروفون"</string>
+    <string name="mic_note" formatted="false">"يبدأ التسجيل عند النقر على الميكروفون."</string>
+    <string name="grant_access" formatted="false">"السماح بالوصول"</string>
+    <string name="voice_input" formatted="false">"الإدخال الصوتي"</string>
+    <string name="enable_note" formatted="false">"قم بتمكين Diktovka 27 في إعدادات إمكانية الوصول لنظام Android. سيظهر الميكروفون أعلى لوحة المفاتيح."</string>
+    <string name="enable_service" formatted="false">"تمكين الخدمة"</string>
+    <string name="android_setup" formatted="false">"إعداد أندرويد"</string>
+    <string name="editing" formatted="false">"تحرير النص"</string>
+    <string name="editing_note" formatted="false">"يتلقى ChatGPT النص للتحرير. يبقى الصوت على هاتفك."</string>
+    <string name="sign_in" formatted="false">"قم بتسجيل الدخول إلى ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"الإملاء دون اتصال"</string>
+    <string name="ready" formatted="false">"جاهز"</string>
+    <string name="try_dictation" formatted="false">"حاول الإملاء"</string>
+    <string name="no_edit" formatted="false">"لا يوجد تحرير"</string>
+    <string name="with_chatgpt" formatted="false">"مع شات جي بي تي"</string>
+    <string name="edit_chatgpt" formatted="false">"قم بالتحرير باستخدام ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"يتلقى ChatGPT النص الذي تم التعرف عليه للتحرير. يبقى الصوت على هاتفك."</string>
+    <string name="login" formatted="false">"تسجيل الدخول"</string>
+    <string name="cancel" formatted="false">"إلغاء"</string>
+    <string name="chatgpt_style" formatted="false">"أسلوب ChatGPT"</string>
+    <string name="style" formatted="false">"النمط"</string>
+    <string name="message_style" formatted="false">"أسلوب الرسالة"</string>
+    <string name="vocabulary" formatted="false">"اختيار الكلمة"</string>
+    <string name="stop_recording" formatted="false">"توقف عن التسجيل"</string>
+    <string name="pause_short" formatted="false">"توقف لمدة 1.5 ثانية"</string>
+    <string name="pause_long" formatted="false">"وقفة 3 ثواني"</string>
+    <string name="manual" formatted="false">"يدويا"</string>
+    <string name="close" formatted="false">"إغلاق"</string>
+    <string name="switch_sound" formatted="false">"تبديل الصوت"</string>
+    <string name="accounts" formatted="false">"الحسابات"</string>
+    <string name="model" formatted="false">"نموذج"</string>
+    <string name="choose" formatted="false">"اختر"</string>
+    <string name="loading_models" formatted="false">"جارٍ تحميل النماذج…"</string>
+    <string name="usage" formatted="false">"الاستخدام والحدود"</string>
+    <string name="test_style" formatted="false">"أسلوب الاختبار والاتصال"</string>
+    <string name="how_to" formatted="false">"كيفية الاستخدام"</string>
+    <string name="check_now" formatted="false">"تحقق"</string>
+    <string name="checking_updates" formatted="false">"جارٍ التحقق من وجود تحديثات…"</string>
+    <string name="about" formatted="false">"حول"</string>
+    <string name="style_words" formatted="false">"الأسلوب واختيار الكلمات"</string>
+    <string name="test_cost" formatted="false">"سيتم إرسال هذه العينة فقط إلى ChatGPT. يستخدم هذا طلبًا واحدًا من خطتك."</string>
+    <string name="working_sample" formatted="false">"تحرير العينة..."</string>
+    <string name="manual_settings" formatted="false">"افتح الإعدادات يدويًا."</string>
+    <string name="instructions" formatted="false">"الإملاء\nاضغط على الميكروفون الموجود أعلى لوحة المفاتيح. انقر مرة أخرى للتوقف أو اضغط باستمرار للإلغاء. يمكن أن يستمر التسجيل لمدة تصل إلى 30 ثانية.\n\nأمسك الميكروفون قبل التسجيل لتحريكه إلى الجانب الآخر.\n\nالتحرير\nإذا انقطع الاتصال، فلديك 15 ثانية لإدراج النص الأصلي. تأكد من الأسماء والأرقام قبل الإرسال.\n\nمحادثة\nاختر لغتين. اضغط على الميكروفون الموجود على جانب الشخص المتحدث. الترجمة تتطلب ChatGPT."</string>
+    <string name="setup_text" formatted="false">"قم بتمكين Diktovka 27 في إعدادات إمكانية الوصول لنظام Android. احتفظ بلوحة المفاتيح الحالية.\n\nإذا قام Android بتقييد الوصول، فافتح شاشة معلومات التطبيق. قد يظهر السماح بالإعدادات المقيدة في القائمة اليمنى العلوية. امنح حق الوصول فقط إلى التطبيقات التي تثق بها.\n\nإذا اختفى الميكروفون بعد قفل الهاتف، فتحقق من بدء التشغيل التلقائي ونشاط الخلفية وإعدادات البطارية."</string>
+    <string name="app_info" formatted="false">"معلومات التطبيق"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"الإدخال الصوتي وترجمة الكلام.\n\nالإملاء\nيتم التعرف على الكلام الروسي على جهازك. يتحقق التطبيق من حرف واحد على جانبي المؤشر للتأكد من التباعد. ولا يرسل سجل المحادثات الخاصة بك.\n\nمحادثة\nيتعرف Android على اللغات الأخرى. يتطلب التعرف على الكلام عبر الإنترنت إذنًا منفصلاً. يعتمد تشغيل الكلام على الأصوات المثبتة.\n\nالبيانات\nيتم إرسال النص والتعليمات الحالية فقط إلى OpenAI للتحرير أو الترجمة. لا يحفظ التطبيق الصوت أو السجل على القرص. يحمي Android Keystore بيانات تسجيل الدخول.\n\nالتحديثات\nيتحقق التطبيق من GitHub بحثًا عن أحدث إصدار عند فتحه. لا تتضمن عمليات التحقق هذه بيانات نصية أو صوتية أو بيانات تسجيل الدخول.\n\nيعتمد التعرف على الكلام على الإصدار 2.3.2 من Govorun 2، © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 وSilero VAD. يتم تضمين التراخيص."</string>
+    <string name="choose_model" formatted="false">"اختر نموذجًا"</string>
+    <string name="saving" formatted="false">"جارٍ الحفظ…"</string>
+    <string name="unfinished_login" formatted="false">"تسجيل الدخول غير مكتمل"</string>
+    <string name="new_account" formatted="false">"إضافة حساب آخر"</string>
+    <string name="chatgpt_accounts" formatted="false">"حسابات ChatGPT"</string>
+    <string name="select_account" formatted="false">"اختر الحساب"</string>
+    <string name="login_again" formatted="false">"قم بتسجيل الدخول مرة أخرى"</string>
+    <string name="sign_out" formatted="false">"تسجيل الخروج"</string>
+    <string name="signing_out" formatted="false">"تسجيل الخروج..."</string>
+    <string name="signed_out" formatted="false">"تم تسجيل الخروج."</string>
+    <string name="signed_out_local" formatted="false">"تم تسجيل الخروج على هذا الجهاز. تحقق من الوصول في إعدادات ChatGPT."</string>
+    <string name="connecting" formatted="false">"جارٍ الاتصال…"</string>
+    <string name="signing_in" formatted="false">"تسجيل الدخول إلى ChatGPT..."</string>
+    <string name="checking_access" formatted="false">"جارٍ التحقق من الوصول…"</string>
+    <string name="login_cancelled" formatted="false">"تم إلغاء تسجيل الدخول. استخدم متصفح النظام لتسجيل الدخول."</string>
+    <string name="back" formatted="false">"العودة"</string>
+    <string name="no_mic" formatted="false">"لم يتم العثور على ميكروفون يدعم 16 كيلو هرتز."</string>
+    <string name="mic_busy" formatted="false">"الميكروفون مشغول أو معطل."</string>
+    <string name="recording" formatted="false">"التسجيل"</string>
+    <string name="recording_error" formatted="false">"توقف التسجيل بشكل غير متوقع. تحقق من الميكروفون."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"لم يتم اكتشاف أي كلام. تحقق من الوصول إلى الميكروفون وحاول مرة أخرى."</string>
+    <string name="recognizing" formatted="false">"التعرف على الكلام"</string>
+    <string name="unclear" formatted="false">"لم أستطع فهم العبارة. يرجى تكرار ذلك."</string>
+    <string name="record_failed" formatted="false">"لا يمكن التسجيل. تحقق من الوصول إلى الميكروفون وقيود الخلفية."</string>
+    <string name="recognize_failed" formatted="false">"فشل التعرف على الكلام. تحقق من المساحة الحرة وأعد تشغيل التطبيق."</string>
+    <string name="editing_status" formatted="false">"التحرير"</string>
+    <string name="timeout" formatted="false">"انتهت المهلة."</string>
+    <string name="editor_changed" formatted="false">"تم تغيير حقل الإدخال أو المؤشر. تم إلغاء الإملاء."</string>
+    <string name="dictation_cancelled" formatted="false">"تم إلغاء الإملاء."</string>
+    <string name="overlay_failed" formatted="false">"لا يمكن إظهار الميكروفون. تحقق من إعدادات إمكانية الوصول."</string>
+    <string name="start_dictation" formatted="false">"بدء الإملاء. عقد للتحرك."</string>
+    <string name="hold_cancel" formatted="false">"اضغط للإلغاء."</string>
+    <string name="start" formatted="false">"ابدأ"</string>
+    <string name="finishing" formatted="false">"التشطيب"</string>
+    <string name="deselect" formatted="false">"امسح التحديد قبل الإملاء."</string>
+    <string name="mic_permission" formatted="false">"السماح بالوصول إلى الميكروفون لـ Diktovka 27."</string>
+    <string name="select_again" formatted="false">"حدد حقل الإدخال مرة أخرى."</string>
+    <string name="starting" formatted="false">"جارٍ البدء…"</string>
+    <string name="insert_original" formatted="false">"إدراج دون تحرير"</string>
+    <string name="insert_failed" formatted="false">"التطبيق لم يقبل النص."</string>
+    <string name="test_dictation" formatted="false">"اختبار الإملاء"</string>
+    <string name="tap_mic" formatted="false">"اضغط على الميكروفون الموجود أعلى لوحة المفاتيح"</string>
+    <string name="timed_out" formatted="false">"انتهت المهلة. حاول ثانية."</string>
+    <string name="enter_text" formatted="false">"اكتب النص"</string>
+    <string name="listen" formatted="false">"استمع"</string>
+    <string name="swap" formatted="false">"تبادل اللغات"</string>
+    <string name="clear_both" formatted="false">"امسح العبارتين"</string>
+    <string name="choose_language" formatted="false">"اختر اللغة"</string>
+    <string name="your_phrase" formatted="false">"العبارة الخاصة بك"</string>
+    <string name="their_phrase" formatted="false">"عبارة المتحدث الآخر"</string>
+    <string name="stop" formatted="false">"توقف"</string>
+    <string name="abort" formatted="false">"إلغاء"</string>
+    <string name="speak_language" formatted="false">"تحدث"</string>
+    <string name="select_mic" formatted="false">"اختر ميكروفونًا"</string>
+    <string name="login_translate" formatted="false">"قم بتسجيل الدخول للترجمة"</string>
+    <string name="speaker_language" formatted="false">"لغة المتحدث"</string>
+    <string name="enter_phrase" formatted="false">"أدخل عبارة"</string>
+    <string name="translate" formatted="false">"ترجمة"</string>
+    <string name="recognizing_wait" formatted="false">"التعرف على الكلام..."</string>
+    <string name="record_interrupted" formatted="false">"تمت مقاطعة التسجيل."</string>
+    <string name="preparing" formatted="false">"جارٍ التحضير…"</string>
+    <string name="no_recognizer" formatted="false">"لا توجد خدمة التعرف على الكلام. اكتب النص بدلاً من ذلك."</string>
+    <string name="recognition" formatted="false">"التعرف على الكلام"</string>
+    <string name="cloud_permission" formatted="false">"التعرف على الجهاز غير متاح. قد يرسل Android الصوت إلى موفر خدمة الكلام. هل تسمح بذلك لعبارة واحدة؟"</string>
+    <string name="allow" formatted="false">"السماح"</string>
+    <string name="speak_now" formatted="false">"تحدث الآن"</string>
+    <string name="listening" formatted="false">"تسجيل…"</string>
+    <string name="try_again" formatted="false">"لم أستطع فهم العبارة. حاول ثانية."</string>
+    <string name="allow_mic" formatted="false">"السماح بالوصول إلى الميكروفون."</string>
+    <string name="no_result" formatted="false">"لم يتم التعرف على الكلام. تحقق من حزمة اللغة أو اكتب النص."</string>
+    <string name="repeat_phrase" formatted="false">"كرر العبارة."</string>
+    <string name="type_instead" formatted="false">"التعرف على الكلام غير متوفر. اكتب النص بدلا من ذلك."</string>
+    <string name="translating" formatted="false">"ترجمة…"</string>
+    <string name="tts_too_long" formatted="false">"هذه العبارة طويلة جدًا بحيث لا يمكن قراءتها بصوت عالٍ."</string>
+    <string name="check_voices" formatted="false">"تحقق من الأصوات المثبتة على Android."</string>
+    <string name="login_success" formatted="false">"تم تلقي الرد. ارجع إلى التطبيق لإنهاء تسجيل الدخول."</string>
+    <string name="login_failed" formatted="false">"فشل تسجيل الدخول. ارجع إلى التطبيق وحاول مرة أخرى."</string>
+    <string name="login_timeout" formatted="false">"انتهت مهلة تسجيل الدخول. حاول ثانية."</string>
+    <string name="code_expired" formatted="false">"انتهت صلاحية رمز تسجيل الدخول. اختر حسابًا وقم بتسجيل الدخول مرة أخرى."</string>
+    <string name="chatgpt_account" formatted="false">"حساب ChatGPT"</string>
+    <string name="no_plan" formatted="false">"تم تسجيل الدخول دون الوصول إلى الخطة. اسمح للتطبيق باستخدام خطة ChatGPT الخاصة بك."</string>
+    <string name="refresh_models" formatted="false">"تحديث قائمة النماذج."</string>
+    <string name="connect_account" formatted="false">"قم بتوصيل ChatGPT في إعدادات التطبيق."</string>
+    <string name="key_unavailable" formatted="false">"مفتاح Android غير متاح. قم بإلغاء قفل جهازك وحاول مرة أخرى."</string>
+    <string name="save_failed" formatted="false">"تعذر حفظ تسجيل الدخول الخاص بك على هذا الجهاز."</string>
+    <string name="invalid_response" formatted="false">"لا يمكن التحقق من استجابة OpenAI. قم بتسجيل الدخول مرة أخرى."</string>
+    <string name="permission_denied" formatted="false">"لم يتم منح الإذن. قم بتسجيل الدخول مرة أخرى أو استخدم الإملاء في وضع عدم الاتصال."</string>
+    <string name="no_models" formatted="false">"لم يُرجع OpenAI أي نماذج متاحة. تحقق من الإذن لاستخدام خطتك."</string>
+    <string name="answer_long" formatted="false">"الرد طويل جدًا."</string>
+    <string name="refusal" formatted="false">"رفض ChatGPT الطلب."</string>
+    <string name="answer_large" formatted="false">"الاستجابة كبيرة جدًا."</string>
+    <string name="interrupted" formatted="false">"تمت مقاطعة المعالجة."</string>
+    <string name="invalid_text" formatted="false">"لا يمكن إدراج الرد."</string>
+    <string name="not_finished" formatted="false">"لم ينته ChatGPT من المعالجة."</string>
+    <string name="incomplete" formatted="false">"تم فقدان الاتصال. لم يتم إدراج الرد غير المكتمل."</string>
+    <string name="reauthorize" formatted="false">"قم بتسجيل الدخول إلى ChatGPT مرة أخرى في إعدادات التطبيق."</string>
+    <string name="access_denied" formatted="false">"تم رفض الوصول إلى OpenAI. تحقق من الأذونات والمنطقة وتوافر الخطة."</string>
+    <string name="usage_limit" formatted="false">"تم الوصول إلى حد ChatGPT. افتح الاستخدام والحدود في الإعدادات."</string>
+    <string name="openai_error" formatted="false">"خطأ في OpenAI"</string>
+    <string name="check_account" formatted="false">"تحقق من تسجيل الدخول الخاص بك والنموذج المحدد."</string>
+    <string name="network_timeout" formatted="false">"انتهت المهلة. تحقق من اتصالك بالإنترنت."</string>
+    <string name="no_connection" formatted="false">"لا يمكن الوصول إلى OpenAI. تحقق من اتصالك بالإنترنت."</string>
+    <string name="verify_failed" formatted="false">"لا يمكن التحقق من الرد. تحقق من التاريخ والوقت وقم بتسجيل الدخول مرة أخرى."</string>
+    <string name="large_response" formatted="false">"استجابة OpenAI كبيرة جدًا."</string>
+    <string name="app_language" formatted="false">"لغة التطبيق"</string>
+    <string name="original_style" formatted="false">"كما تحدث"</string>
+    <string name="friendly" formatted="false">"ودية"</string>
+    <string name="business" formatted="false">"محترف"</string>
+    <string name="technical" formatted="false">"التقنية"</string>
+    <string name="brief" formatted="false">"موجزة"</string>
+    <string name="gen_z" formatted="false">"العامية الجنرال Z"</string>
+    <string name="no_swearing" formatted="false">"لا الألفاظ النابية"</string>
+    <string name="swearing" formatted="false">"مع الألفاظ النابية"</string>
+    <string name="why" formatted="false">"تعرض هذه الخدمة ميكروفونًا أعلى لوحة المفاتيح وتقوم بإدراج نص في الحقل المحدد. انقر للتسجيل. عند تمكين التحرير، ينتقل النص إلى ChatGPT. التطبيق لا يرسل رسائل."</string>
+</resources>

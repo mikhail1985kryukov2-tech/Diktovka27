@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Actualizări"</string>
+    <string name="update_failed" formatted="false">"Nu s-a putut accesa GitHub. Încercați din nou mai târziu."</string>
+    <string name="up_to_date" formatted="false">"La zi. Versiune instalată"</string>
+    <string name="new_version" formatted="false">"Versiune nouă disponibilă"</string>
+    <string name="release_intro" formatted="false">"Aceasta deschide lansarea pe GitHub. Instalați APK-ul peste versiunea actuală pentru a vă păstra datele."</string>
+    <string name="open_github" formatted="false">"Deschideți GitHub"</string>
+    <string name="later" formatted="false">"mai târziu"</string>
+    <string name="hide_version" formatted="false">"Ascunde până la următoarea versiune"</string>
+    <string name="update_now" formatted="false">"Actualizare pe GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Stocarea Android nu este disponibilă. Deblocați telefonul și încercați din nou."</string>
+    <string name="account_connected" formatted="false">"Cont conectat"</string>
+    <string name="usage_note" formatted="false">"Editarea și traducerea textului utilizează alocația pentru planul ChatGPT sau creditele disponibile."</string>
+    <string name="done" formatted="false">"Gata"</string>
+    <string name="limits" formatted="false">"Limite"</string>
+    <string name="settings" formatted="false">"Setări"</string>
+    <string name="complete_login" formatted="false">"Încheiați conectarea prin browser în cinci minute."</string>
+    <string name="cancel_login" formatted="false">"Anulați conectarea"</string>
+    <string name="dictation" formatted="false">"Dictarea"</string>
+    <string name="conversation" formatted="false">"Conversație"</string>
+    <string name="full_required" formatted="false">"Este necesară versiunea completă"</string>
+    <string name="missing_model" formatted="false">"Această mică actualizare necesită fișiere vocale existente. Instalați APK-ul complet al aceleiași versiuni sau a unei versiuni mai noi fără a dezinstala aplicația."</string>
+    <string name="open_releases" formatted="false">"Vedeți lansările"</string>
+    <string name="preparing_model" formatted="false">"Se pregătește recunoașterea vorbirii..."</string>
+    <string name="model_failed" formatted="false">"Nu s-a putut instala modelul de vorbire"</string>
+    <string name="model_space" formatted="false">"Aveți nevoie de 250 MB de spațiu liber pentru a despacheta modelul."</string>
+    <string name="retry" formatted="false">"Încercați din nou"</string>
+    <string name="mic_access" formatted="false">"Acces la microfon"</string>
+    <string name="mic_note" formatted="false">"Înregistrarea începe când atingeți microfonul."</string>
+    <string name="grant_access" formatted="false">"Permite accesul"</string>
+    <string name="voice_input" formatted="false">"Intrare vocală"</string>
+    <string name="enable_note" formatted="false">"Activați Diktovka 27 în setările de accesibilitate Android. Microfonul va apărea deasupra tastaturii."</string>
+    <string name="enable_service" formatted="false">"Activați serviciul"</string>
+    <string name="android_setup" formatted="false">"Configurare Android"</string>
+    <string name="editing" formatted="false">"Editarea textului"</string>
+    <string name="editing_note" formatted="false">"ChatGPT primește textul pentru editare. Audio rămâne pe telefon."</string>
+    <string name="sign_in" formatted="false">"Conectați-vă la ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Dictează offline"</string>
+    <string name="ready" formatted="false">"Gata"</string>
+    <string name="try_dictation" formatted="false">"Încercați dictarea"</string>
+    <string name="no_edit" formatted="false">"Fără editare"</string>
+    <string name="with_chatgpt" formatted="false">"Cu ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Editați cu ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT primește textul recunoscut pentru editare. Audio rămâne pe telefon."</string>
+    <string name="login" formatted="false">"Conectați-vă"</string>
+    <string name="cancel" formatted="false">"Anulează"</string>
+    <string name="chatgpt_style" formatted="false">"Stilul ChatGPT"</string>
+    <string name="style" formatted="false">"Stil"</string>
+    <string name="message_style" formatted="false">"Stilul mesajului"</string>
+    <string name="vocabulary" formatted="false">"Alegerea cuvintelor"</string>
+    <string name="stop_recording" formatted="false">"Opriți înregistrarea"</string>
+    <string name="pause_short" formatted="false">"Pauza de 1,5 s"</string>
+    <string name="pause_long" formatted="false">"pauză de 3 s"</string>
+    <string name="manual" formatted="false">"Manual"</string>
+    <string name="close" formatted="false">"Închide"</string>
+    <string name="switch_sound" formatted="false">"Sunet de comutare"</string>
+    <string name="accounts" formatted="false">"Conturi"</string>
+    <string name="model" formatted="false">"Model"</string>
+    <string name="choose" formatted="false">"Alege"</string>
+    <string name="loading_models" formatted="false">"Se încarcă modelele..."</string>
+    <string name="usage" formatted="false">"Utilizare și limite"</string>
+    <string name="test_style" formatted="false">"Testați stilul și conexiunea"</string>
+    <string name="how_to" formatted="false">"Cum se utilizează"</string>
+    <string name="check_now" formatted="false">"Verificați"</string>
+    <string name="checking_updates" formatted="false">"Se verifică actualizările..."</string>
+    <string name="about" formatted="false">"Despre"</string>
+    <string name="style_words" formatted="false">"Alegerea stilului și a cuvintelor"</string>
+    <string name="test_cost" formatted="false">"Numai această mostră va fi trimisă la ChatGPT. Aceasta utilizează o solicitare din planul dvs."</string>
+    <string name="working_sample" formatted="false">"Se editează eșantionul..."</string>
+    <string name="manual_settings" formatted="false">"Deschideți setările manual."</string>
+    <string name="instructions" formatted="false">"Dictarea\nAtingeți microfonul de deasupra tastaturii. Atingeți din nou pentru a opri sau țineți apăsat pentru a anula. O înregistrare poate dura până la 30 de secunde.\n\nȚineți microfonul înainte de a înregistra pentru a-l muta pe cealaltă parte.\n\nEditare\nDacă conexiunea se întrerupe, aveți la dispoziție 15 secunde pentru a introduce textul original. Verificați numele și numerele înainte de a trimite.\n\nConversație\nAlegeți două limbi. Atingeți microfonul din partea persoanei care vorbește. Traducerea necesită ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Activați Diktovka 27 în setările de accesibilitate Android. Păstrează-ți tastatura actuală.\n\nDacă Android restricționează accesul, deschideți ecranul cu informații despre aplicație. Permiteți setările restricționate pot apărea în meniul din dreapta sus. Acordați acces numai la aplicațiile în care aveți încredere.\n\nDacă microfonul dispare după blocarea telefonului, verificați pornirea automată, activitatea de fundal și setările bateriei."</string>
+    <string name="app_info" formatted="false">"Informații despre aplicație"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Intrare vocală și traducere vocală.\n\nDictarea\nVorbirea rusă este recunoscută pe dispozitivul dvs. Aplicația verifică un caracter de fiecare parte a cursorului pentru spațiere. Nu vă trimite istoricul conversațiilor.\n\nConversație\nAndroid recunoaște alte limbi. Recunoașterea online a vorbirii necesită o permisiune separată. Redarea vorbirii depinde de vocile instalate.\n\nDate\nDoar textul și instrucțiunile curente ajung la OpenAI pentru editare sau traducere. Aplicația nu salvează audio sau istoricul pe disc. Android Keystore protejează datele de conectare.\n\nActualizări\nAplicația verifică GitHub pentru cea mai recentă versiune când este deschisă. Aceste verificări nu includ text, audio sau date de conectare.\n\nRecunoașterea vorbirii se bazează pe Govorun 2 versiunea 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 și Silero VAD. Licențele sunt incluse."</string>
+    <string name="choose_model" formatted="false">"Alege un model"</string>
+    <string name="saving" formatted="false">"Se salvează…"</string>
+    <string name="unfinished_login" formatted="false">"Conectare incompletă"</string>
+    <string name="new_account" formatted="false">"Adăugați un alt cont"</string>
+    <string name="chatgpt_accounts" formatted="false">"Conturi ChatGPT"</string>
+    <string name="select_account" formatted="false">"Selectați contul"</string>
+    <string name="login_again" formatted="false">"Conectați-vă din nou"</string>
+    <string name="sign_out" formatted="false">"Deconectați-vă"</string>
+    <string name="signing_out" formatted="false">"Se deconectează..."</string>
+    <string name="signed_out" formatted="false">"Deconectat."</string>
+    <string name="signed_out_local" formatted="false">"Deconectat pe acest dispozitiv. Verificați accesul în setările ChatGPT."</string>
+    <string name="connecting" formatted="false">"Se conectează…"</string>
+    <string name="signing_in" formatted="false">"Se conectează la ChatGPT..."</string>
+    <string name="checking_access" formatted="false">"Se verifică accesul..."</string>
+    <string name="login_cancelled" formatted="false">"Conectarea a fost anulată. Utilizați un browser de sistem pentru a vă conecta."</string>
+    <string name="back" formatted="false">"Înapoi"</string>
+    <string name="no_mic" formatted="false">"Nu a fost găsit niciun microfon care să accepte 16 kHz."</string>
+    <string name="mic_busy" formatted="false">"Microfonul este ocupat sau dezactivat."</string>
+    <string name="recording" formatted="false">"Înregistrare"</string>
+    <string name="recording_error" formatted="false">"Înregistrarea s-a oprit în mod neașteptat. Verificați microfonul."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Nu a fost detectată nicio vorbire. Verificați accesul la microfon și încercați din nou."</string>
+    <string name="recognizing" formatted="false">"Recunoașterea vorbirii"</string>
+    <string name="unclear" formatted="false">"Nu am putut înțelege fraza. Vă rugăm să repetați."</string>
+    <string name="record_failed" formatted="false">"Nu s-a putut înregistra. Verificați accesul la microfon și restricțiile de fundal."</string>
+    <string name="recognize_failed" formatted="false">"Recunoașterea vorbirii a eșuat. Verificați spațiul liber și reporniți aplicația."</string>
+    <string name="editing_status" formatted="false">"Editare"</string>
+    <string name="timeout" formatted="false">"Timp expirat."</string>
+    <string name="editor_changed" formatted="false">"Câmpul de introducere sau cursorul s-a schimbat. Dictarea anulată."</string>
+    <string name="dictation_cancelled" formatted="false">"Dictarea anulată."</string>
+    <string name="overlay_failed" formatted="false">"Microfonul nu a putut fi afișat. Verificați setările de accesibilitate."</string>
+    <string name="start_dictation" formatted="false">"Începeți dictarea. Țineți apăsat pentru a vă mișca."</string>
+    <string name="hold_cancel" formatted="false">"Țineți apăsat pentru a anula."</string>
+    <string name="start" formatted="false">"Începeți"</string>
+    <string name="finishing" formatted="false">"Finisare"</string>
+    <string name="deselect" formatted="false">"Ștergeți selecția înainte de a dicta."</string>
+    <string name="mic_permission" formatted="false">"Permiteți accesul la microfon pentru Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Selectați din nou câmpul de introducere."</string>
+    <string name="starting" formatted="false">"Începând…"</string>
+    <string name="insert_original" formatted="false">"Inserați fără editare"</string>
+    <string name="insert_failed" formatted="false">"Aplicația nu a acceptat textul."</string>
+    <string name="test_dictation" formatted="false">"Test de dictare"</string>
+    <string name="tap_mic" formatted="false">"Atingeți microfonul de deasupra tastaturii"</string>
+    <string name="timed_out" formatted="false">"Timp expirat. Încearcă din nou."</string>
+    <string name="enter_text" formatted="false">"Tastați text"</string>
+    <string name="listen" formatted="false">"Ascultă"</string>
+    <string name="swap" formatted="false">"Schimbați limbile"</string>
+    <string name="clear_both" formatted="false">"Ștergeți ambele fraze"</string>
+    <string name="choose_language" formatted="false">"Alegeți limba"</string>
+    <string name="your_phrase" formatted="false">"Fraza ta"</string>
+    <string name="their_phrase" formatted="false">"Fraza celuilalt vorbitor"</string>
+    <string name="stop" formatted="false">"Opreste-te"</string>
+    <string name="abort" formatted="false">"Anulează"</string>
+    <string name="speak_language" formatted="false">"Vorbește"</string>
+    <string name="select_mic" formatted="false">"Alegeți un microfon"</string>
+    <string name="login_translate" formatted="false">"Conectați-vă pentru a traduce"</string>
+    <string name="speaker_language" formatted="false">"Limba vorbitorului"</string>
+    <string name="enter_phrase" formatted="false">"Introdu o frază"</string>
+    <string name="translate" formatted="false">"Traduceți"</string>
+    <string name="recognizing_wait" formatted="false">"Recunoașterea discursului..."</string>
+    <string name="record_interrupted" formatted="false">"Înregistrarea a fost întreruptă."</string>
+    <string name="preparing" formatted="false">"Se pregătesc…"</string>
+    <string name="no_recognizer" formatted="false">"Fără serviciu de recunoaștere a vorbirii. În schimb, introduceți textul."</string>
+    <string name="recognition" formatted="false">"Recunoașterea vorbirii"</string>
+    <string name="cloud_permission" formatted="false">"Recunoașterea pe dispozitiv nu este disponibilă. Android poate trimite audio furnizorului de servicii de vorbire. Permiți asta pentru o singură frază?"</string>
+    <string name="allow" formatted="false">"Permite"</string>
+    <string name="speak_now" formatted="false">"Vorbește acum"</string>
+    <string name="listening" formatted="false">"Se înregistrează…"</string>
+    <string name="try_again" formatted="false">"Nu am putut înțelege fraza. Încearcă din nou."</string>
+    <string name="allow_mic" formatted="false">"Permiteți accesul la microfon."</string>
+    <string name="no_result" formatted="false">"Discursul nu este recunoscut. Verificați pachetul de limbi sau introduceți textul."</string>
+    <string name="repeat_phrase" formatted="false">"Repetați fraza."</string>
+    <string name="type_instead" formatted="false">"Recunoașterea vorbirii nu este disponibilă. În schimb, introduceți textul."</string>
+    <string name="translating" formatted="false">"Se traduce…"</string>
+    <string name="tts_too_long" formatted="false">"Această frază este prea lungă pentru a fi citită cu voce tare."</string>
+    <string name="check_voices" formatted="false">"Verificați vocile instalate pe Android."</string>
+    <string name="login_success" formatted="false">"Răspuns primit. Reveniți la aplicație pentru a finaliza conectarea."</string>
+    <string name="login_failed" formatted="false">"Conectarea nu a reușit. Reveniți la aplicație și încercați din nou."</string>
+    <string name="login_timeout" formatted="false">"Timpul de conectare a expirat. Încearcă din nou."</string>
+    <string name="code_expired" formatted="false">"Codul de conectare a expirat. Alegeți un cont și conectați-vă din nou."</string>
+    <string name="chatgpt_account" formatted="false">"Cont ChatGPT"</string>
+    <string name="no_plan" formatted="false">"Conectat fără acces la plan. Permiteți aplicației să vă folosească planul ChatGPT."</string>
+    <string name="refresh_models" formatted="false">"Reîmprospătați lista de modele."</string>
+    <string name="connect_account" formatted="false">"Conectați ChatGPT în setările aplicației."</string>
+    <string name="key_unavailable" formatted="false">"Cheia Android indisponibilă. Deblocați dispozitivul și încercați din nou."</string>
+    <string name="save_failed" formatted="false">"Nu s-a putut salva conectarea pe acest dispozitiv."</string>
+    <string name="invalid_response" formatted="false">"Nu s-a putut verifica răspunsul OpenAI. Conectați-vă din nou."</string>
+    <string name="permission_denied" formatted="false">"Permisiunea nu a fost acordată. Conectați-vă din nou sau utilizați dictarea offline."</string>
+    <string name="no_models" formatted="false">"OpenAI nu a returnat niciun model disponibil. Verificați permisiunea de a vă folosi planul."</string>
+    <string name="answer_long" formatted="false">"Răspuns prea lung."</string>
+    <string name="refusal" formatted="false">"ChatGPT a refuzat solicitarea."</string>
+    <string name="answer_large" formatted="false">"Răspunsul prea mare."</string>
+    <string name="interrupted" formatted="false">"Procesarea a fost întreruptă."</string>
+    <string name="invalid_text" formatted="false">"Răspunsul nu poate fi introdus."</string>
+    <string name="not_finished" formatted="false">"ChatGPT nu a finalizat procesarea."</string>
+    <string name="incomplete" formatted="false">"Conexiunea pierdută. Răspunsul incomplet nu a fost introdus."</string>
+    <string name="reauthorize" formatted="false">"Conectați-vă din nou la ChatGPT în setările aplicației."</string>
+    <string name="access_denied" formatted="false">"OpenAI a refuzat accesul. Verificați permisiunile, regiunea și disponibilitatea planului."</string>
+    <string name="usage_limit" formatted="false">"Limita ChatGPT a fost atinsă. Deschideți Utilizare și limite în setări."</string>
+    <string name="openai_error" formatted="false">"Eroare OpenAI"</string>
+    <string name="check_account" formatted="false">"Verificați conectarea și modelul selectat."</string>
+    <string name="network_timeout" formatted="false">"Timp expirat. Verificați-vă conexiunea la internet."</string>
+    <string name="no_connection" formatted="false">"Nu s-a putut accesa OpenAI. Verificați-vă conexiunea la internet."</string>
+    <string name="verify_failed" formatted="false">"Nu s-a putut verifica răspunsul. Verificați data și ora și conectați-vă din nou."</string>
+    <string name="large_response" formatted="false">"Răspunsul OpenAI prea mare."</string>
+    <string name="app_language" formatted="false">"Limba aplicației"</string>
+    <string name="original_style" formatted="false">"Asa cum se vorbeste"</string>
+    <string name="friendly" formatted="false">"Prietenos"</string>
+    <string name="business" formatted="false">"Profesionist"</string>
+    <string name="technical" formatted="false">"Tehnic"</string>
+    <string name="brief" formatted="false">"Concis"</string>
+    <string name="gen_z" formatted="false">"Argoul generației Z"</string>
+    <string name="no_swearing" formatted="false">"Fără blasfemie"</string>
+    <string name="swearing" formatted="false">"Cu blasfeme"</string>
+    <string name="why" formatted="false">"Acest serviciu arată un microfon deasupra tastaturii și inserează text în câmpul selectat. Atingeți pentru a înregistra. Când editarea este activată, textul ajunge la ChatGPT. Aplicația nu trimite mesaje."</string>
+</resources>

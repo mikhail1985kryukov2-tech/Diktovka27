@@ -12,6 +12,12 @@ case "$abi" in
   arm64-v8a|x86_64|armeabi-v7a|x86|universal) targets=("$abi") ;;
   *) echo "Unsupported ABI $abi" >&2; exit 2 ;;
 esac
+case "${MODEL:-full}" in
+  full) variants=(full) ;;
+  update) variants=(update) ;;
+  both) variants=(update full) ;;
+  *) echo "Use MODEL=full, update or both" >&2; exit 2 ;;
+esac
 bash prepare.sh
 dir="$PWD/build"
 mkdir -p "$dir" .local
@@ -19,6 +25,7 @@ out=$(mktemp -d "$dir/job.XXXXXX")
 trap 'rm -rf "$out"' EXIT
 mkdir -p "$out"/{gen,classes,dex,lib}
 src=app/src/main
+version=$(python3 -c 'import xml.etree.ElementTree as ET, sys; print(ET.parse(sys.argv[1]).getroot().get("{http://schemas.android.com/apk/res/android}versionName"))' "$src/AndroidManifest.xml")
 std=deps/kotlinc/lib/kotlin-stdlib.jar
 java -cp 'deps/kotlinc/lib/*' org.jetbrains.kotlin.cli.jvm.K2JVMCompiler -no-jdk -no-stdlib -no-reflect -jvm-target 1.8 \
     -cp "$jar:$std:deps/classes.jar" "$src/kotlin" -d "$out/speech.jar"
@@ -30,31 +37,40 @@ java -m jdk.compiler/com.sun.tools.javac.Main -encoding UTF-8 -source 8 -target 
     -classpath "$std:deps/classes.jar:$out/speech.jar" -d "$out/classes" @"$out/sources"
 java -m jdk.jartool/sun.tools.jar.Main cf "$out/classes.jar" -C "$out/classes" .
 "$bt/d8" --min-api 33 --release --lib "$jar" --output "$out/dex" "$out/classes.jar" "$out/speech.jar" deps/classes.jar "$std"
-(cd "$out/dex" && zip -q -0 ../app.apk classes*.dex)
-mv "$out/app.apk" "$out/base.apk"
+(cd "$out/dex" && zip -q -6 ../app.apk classes*.dex)
+(cd deps && zip -q -6 "$out/app.apk" assets/silero_vad.onnx)
+mv "$out/app.apk" "$out/update.apk"
+if [[ "${MODEL:-full}" != update ]]; then
+  cp "$out/update.apk" "$out/full.apk"
+  (cd deps && zip -q -6 "$out/full.apk" assets/models/gigaam-v4/{encoder.int8.onnx,decoder.onnx,tokens.txt})
+fi
 umask 077
 if [[ ! -f .local/key.p12 && ! -f .local/pass ]]; then
     python3 -c 'import secrets;print(secrets.token_hex(32))' > .local/pass
     keytool -genkeypair -alias local -keystore .local/key.p12 -storetype PKCS12 -storepass:file .local/pass -keyalg RSA -keysize 3072 -validity 10000 -dname "CN=Diktovka 27 local build"
 fi
+artifacts=()
 for abi in "${targets[@]}"; do
-  cp "$out/base.apk" "$out/app.apk"
   if [[ "$abi" = universal ]]; then
     (cd deps/jni && for arch in "${all[@]}"; do cp -R "$arch" "$out/lib/"; done)
   else
     cp -R "deps/jni/$abi" "$out/lib/"
   fi
-  (cd "$out" && zip -q -0 app.apk lib/*/*.so)
-  (cd deps && zip -q -0 "$out/app.apk" assets/silero_vad.onnx assets/models/gigaam-v4/{encoder.int8.onnx,decoder.onnx,tokens.txt})
-  "$bt/zipalign" -P 16 -f 4 "$out/app.apk" "$out/aligned.apk"
-  apk="$dir/Diktovka27-1.1-$abi.apk"
-  "$bt/apksigner" sign --ks .local/key.p12 --ks-pass file:.local/pass --out "$apk" "$out/aligned.apk"
-  "$bt/apksigner" verify --verbose --print-certs "$apk"
-  "$bt/zipalign" -c -P 16 4 "$apk"
-  sha256sum "$apk"
-  rm -r "$out/lib" "$out/app.apk" "$out/aligned.apk"
+  for variant in "${variants[@]}"; do
+    suffix=""
+    if [[ "$variant" = update ]]; then suffix="-update"; fi
+    cp "$out/$variant.apk" "$out/app.apk"
+    (cd "$out" && zip -q -0 app.apk lib/*/*.so)
+    "$bt/zipalign" -P 16 -f 4 "$out/app.apk" "$out/aligned.apk"
+    name="Diktovka27-$version-$abi$suffix.apk"
+    apk="$dir/$name"
+    "$bt/apksigner" sign --ks .local/key.p12 --ks-pass file:.local/pass --out "$apk" "$out/aligned.apk"
+    "$bt/apksigner" verify --verbose --print-certs "$apk"
+    "$bt/zipalign" -c -P 16 4 "$apk"
+    artifacts+=("$name")
+    rm "$out/app.apk" "$out/aligned.apk"
+  done
+  rm -r "$out/lib"
   mkdir "$out/lib"
 done
-if [[ "${ABI:-}" = all ]]; then
-  (cd "$dir" && sha256sum Diktovka27-1.1-{arm64-v8a,armeabi-v7a,x86_64,x86,universal}.apk > SHA256SUMS)
-fi
+(cd "$dir" && sha256sum "${artifacts[@]}" | tee SHA256SUMS)

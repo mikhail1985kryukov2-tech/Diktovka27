@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"განახლებები"</string>
+    <string name="update_failed" formatted="false">"GitHub-თან დაკავშირება ვერ მოხერხდა. სცადეთ მოგვიანებით."</string>
+    <string name="up_to_date" formatted="false">"განახლებული. დაინსტალირებული ვერსია"</string>
+    <string name="new_version" formatted="false">"ხელმისაწვდომია ახალი ვერსია"</string>
+    <string name="release_intro" formatted="false">"ეს ხსნის გამოშვებას GitHub-ზე. დააინსტალირეთ APK მიმდინარე ვერსიაზე თქვენი მონაცემების შესანარჩუნებლად."</string>
+    <string name="open_github" formatted="false">"გახსენით GitHub"</string>
+    <string name="later" formatted="false">"მოგვიანებით"</string>
+    <string name="hide_version" formatted="false">"დამალვა შემდეგ ვერსიამდე"</string>
+    <string name="update_now" formatted="false">"განახლება GitHub-ზე"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android მეხსიერება მიუწვდომელია. განბლოკეთ თქვენი ტელეფონი და სცადეთ ხელახლა."</string>
+    <string name="account_connected" formatted="false">"ანგარიში დაკავშირებულია"</string>
+    <string name="usage_note" formatted="false">"ტექსტის რედაქტირება და თარგმნა გამოიყენეთ თქვენი ChatGPT გეგმის შემწეობა ან ხელმისაწვდომი კრედიტები."</string>
+    <string name="done" formatted="false">"შესრულებულია"</string>
+    <string name="limits" formatted="false">"ლიმიტები"</string>
+    <string name="settings" formatted="false">"პარამეტრები"</string>
+    <string name="complete_login" formatted="false">"დაასრულეთ შესვლა თქვენი ბრაუზერის მეშვეობით ხუთ წუთში."</string>
+    <string name="cancel_login" formatted="false">"შესვლის გაუქმება"</string>
+    <string name="dictation" formatted="false">"კარნახი"</string>
+    <string name="conversation" formatted="false">"საუბარი"</string>
+    <string name="full_required" formatted="false">"საჭიროა სრული ვერსია"</string>
+    <string name="missing_model" formatted="false">"ეს მცირე განახლება საჭიროებს არსებულ მეტყველების ფაილებს. დააინსტალირეთ იგივე ან უფრო ახალი ვერსიის სრული APK აპის დეინსტალაციის გარეშე."</string>
+    <string name="open_releases" formatted="false">"იხილეთ რელიზები"</string>
+    <string name="preparing_model" formatted="false">"მეტყველების ამოცნობის მომზადება…"</string>
+    <string name="model_failed" formatted="false">"მეტყველების მოდელის დაყენება ვერ მოხერხდა"</string>
+    <string name="model_space" formatted="false">"მოდელის გასახსნელად გჭირდებათ 250 მბ თავისუფალი ადგილი."</string>
+    <string name="retry" formatted="false">"სცადეთ ხელახლა"</string>
+    <string name="mic_access" formatted="false">"მიკროფონის წვდომა"</string>
+    <string name="mic_note" formatted="false">"ჩაწერა იწყება მიკროფონზე შეხებისას."</string>
+    <string name="grant_access" formatted="false">"წვდომის დაშვება"</string>
+    <string name="voice_input" formatted="false">"ხმოვანი შეყვანა"</string>
+    <string name="enable_note" formatted="false">"ჩართეთ Diktovka 27 Android-ის ხელმისაწვდომობის პარამეტრებში. მიკროფონი გამოჩნდება კლავიატურის ზემოთ."</string>
+    <string name="enable_service" formatted="false">"სერვისის ჩართვა"</string>
+    <string name="android_setup" formatted="false">"Android-ის დაყენება"</string>
+    <string name="editing" formatted="false">"ტექსტის რედაქტირება"</string>
+    <string name="editing_note" formatted="false">"ChatGPT იღებს ტექსტს რედაქტირებისთვის. აუდიო რჩება თქვენს ტელეფონზე."</string>
+    <string name="sign_in" formatted="false">"შედით ChatGPT-ში"</string>
+    <string name="dictate_offline" formatted="false">"კარნახით ხაზგარეშე"</string>
+    <string name="ready" formatted="false">"მზადაა"</string>
+    <string name="try_dictation" formatted="false">"სცადეთ კარნახი"</string>
+    <string name="no_edit" formatted="false">"არანაირი რედაქტირება"</string>
+    <string name="with_chatgpt" formatted="false">"ChatGPT-ით"</string>
+    <string name="edit_chatgpt" formatted="false">"რედაქტირება ChatGPT-ით"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT იღებს აღიარებულ ტექსტს რედაქტირებისთვის. აუდიო რჩება თქვენს ტელეფონზე."</string>
+    <string name="login" formatted="false">"შესვლა"</string>
+    <string name="cancel" formatted="false">"გაუქმება"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT სტილი"</string>
+    <string name="style" formatted="false">"სტილი"</string>
+    <string name="message_style" formatted="false">"შეტყობინების სტილი"</string>
+    <string name="vocabulary" formatted="false">"სიტყვის არჩევანი"</string>
+    <string name="stop_recording" formatted="false">"შეაჩერე ჩაწერა"</string>
+    <string name="pause_short" formatted="false">"1.5 წამის პაუზა"</string>
+    <string name="pause_long" formatted="false">"3 წამის პაუზა"</string>
+    <string name="manual" formatted="false">"ხელით"</string>
+    <string name="close" formatted="false">"დახურვა"</string>
+    <string name="switch_sound" formatted="false">"გადართვის ხმა"</string>
+    <string name="accounts" formatted="false">"ანგარიშები"</string>
+    <string name="model" formatted="false">"მოდელი"</string>
+    <string name="choose" formatted="false">"აირჩიეთ"</string>
+    <string name="loading_models" formatted="false">"იტვირთება მოდელები…"</string>
+    <string name="usage" formatted="false">"გამოყენება და შეზღუდვები"</string>
+    <string name="test_style" formatted="false">"ტესტის სტილი და კავშირი"</string>
+    <string name="how_to" formatted="false">"როგორ გამოვიყენოთ"</string>
+    <string name="check_now" formatted="false">"შეამოწმეთ"</string>
+    <string name="checking_updates" formatted="false">"მიმდინარეობს განახლებების შემოწმება…"</string>
+    <string name="about" formatted="false">"შესახებ"</string>
+    <string name="style_words" formatted="false">"სტილი და სიტყვების არჩევანი"</string>
+    <string name="test_cost" formatted="false">"მხოლოდ ეს ნიმუში გაიგზავნება ChatGPT-ზე. ეს იყენებს ერთ მოთხოვნას თქვენი გეგმიდან."</string>
+    <string name="working_sample" formatted="false">"მიმდინარეობს ნიმუშის რედაქტირება…"</string>
+    <string name="manual_settings" formatted="false">"გახსენით პარამეტრები ხელით."</string>
+    <string name="instructions" formatted="false">"კარნახი\nშეეხეთ მიკროფონს კლავიატურის ზემოთ. შეეხეთ ხელახლა გასაჩერებლად ან გააჩერეთ გასაუქმებლად. ჩანაწერი შეიძლება გაგრძელდეს 30 წამამდე.\n\nჩაწერამდე გეჭიროთ მიკროფონი მეორე მხარეს გადასატანად.\n\nრედაქტირება\nთუ კავშირი გაქრება, თქვენ გაქვთ 15 წამი ორიგინალური ტექსტის ჩასართავად. გაგზავნამდე შეამოწმეთ სახელები და ნომრები.\n\nსაუბარი\nაირჩიეთ ორი ენა. შეეხეთ მიკროფონს მოსაუბრეს მხარეს. თარგმნისთვის საჭიროა ChatGPT."</string>
+    <string name="setup_text" formatted="false">"ჩართეთ Diktovka 27 Android-ის ხელმისაწვდომობის პარამეტრებში. შეინახეთ თქვენი მიმდინარე კლავიატურა.\n\nთუ Android ზღუდავს წვდომას, გახსენით აპის ინფორმაციის ეკრანი. შეზღუდული პარამეტრების დაშვება შეიძლება გამოჩნდეს ზედა მარჯვენა მენიუში. მიეცით წვდომა მხოლოდ იმ აპებზე, რომლებსაც ენდობით.\n\nთუ მიკროფონი გაქრება ტელეფონის დაბლოკვის შემდეგ, შეამოწმეთ ავტომატური გაშვება, ფონური აქტივობა და ბატარეის პარამეტრები."</string>
+    <string name="app_info" formatted="false">"აპლიკაციის ინფორმაცია"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"ხმის შეყვანა და მეტყველების თარგმანი.\n\nკარნახი\nრუსული მეტყველება აღიარებულია თქვენს მოწყობილობაზე. აპი ამოწმებს ერთ სიმბოლოს კურსორის ორივე მხარეს ინტერვალისთვის. ის არ აგზავნის თქვენს საუბრის ისტორიას.\n\nსაუბარი\nAndroid ცნობს სხვა ენებს. ონლაინ მეტყველების ამოცნობა ცალკე ნებართვას მოითხოვს. მეტყველების დაკვრა დამოკიდებულია დაყენებულ ხმებზე.\n\nმონაცემები\nმხოლოდ მიმდინარე ტექსტი და ინსტრუქციები გადადის OpenAI-ზე რედაქტირებისთვის ან თარგმნისთვის. აპლიკაცია არ ინახავს აუდიოს ან ისტორიას დისკზე. Android Keystore იცავს შესვლის მონაცემებს.\n\nგანახლებები\nაპი ამოწმებს GitHub-ს უახლესი გამოშვებისთვის გახსნისას. ეს შემოწმებები არ შეიცავს ტექსტს, აუდიოს ან შესვლის მონაცემებს.\n\nმეტყველების ამოცნობა ეფუძნება Govorun 2 ვერსია 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 და Silero VAD. მოყვება ლიცენზიები."</string>
+    <string name="choose_model" formatted="false">"აირჩიეთ მოდელი"</string>
+    <string name="saving" formatted="false">"მიმდინარეობს შენახვა…"</string>
+    <string name="unfinished_login" formatted="false">"შესვლა არასრულია"</string>
+    <string name="new_account" formatted="false">"დაამატეთ სხვა ანგარიში"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT ანგარიშები"</string>
+    <string name="select_account" formatted="false">"აირჩიეთ ანგარიში"</string>
+    <string name="login_again" formatted="false">"ხელახლა შედით"</string>
+    <string name="sign_out" formatted="false">"გასვლა"</string>
+    <string name="signing_out" formatted="false">"გასვლა…"</string>
+    <string name="signed_out" formatted="false">"გამოვიდა."</string>
+    <string name="signed_out_local" formatted="false">"გამოვიდა ამ მოწყობილობაზე. შეამოწმეთ წვდომა ChatGPT პარამეტრებში."</string>
+    <string name="connecting" formatted="false">"დაკავშირება…"</string>
+    <string name="signing_in" formatted="false">"ChatGPT-ში შესვლა…"</string>
+    <string name="checking_access" formatted="false">"მიმდინარეობს წვდომის შემოწმება…"</string>
+    <string name="login_cancelled" formatted="false">"შესვლა გაუქმდა. შესასვლელად გამოიყენეთ სისტემის ბრაუზერი."</string>
+    <string name="back" formatted="false">"უკან"</string>
+    <string name="no_mic" formatted="false">"16 kHz-ის მხარდაჭერილი მიკროფონი ვერ მოიძებნა."</string>
+    <string name="mic_busy" formatted="false">"მიკროფონი დაკავებულია ან გამორთულია."</string>
+    <string name="recording" formatted="false">"ჩაწერა"</string>
+    <string name="recording_error" formatted="false">"ჩაწერა მოულოდნელად შეწყდა. შეამოწმეთ მიკროფონი."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"მეტყველება არ არის აღმოჩენილი. შეამოწმეთ მიკროფონის წვდომა და სცადეთ ხელახლა."</string>
+    <string name="recognizing" formatted="false">"მეტყველების ამოცნობა"</string>
+    <string name="unclear" formatted="false">"ფრაზა ვერ გავიგე. გთხოვთ გაიმეოროთ."</string>
+    <string name="record_failed" formatted="false">"ჩაწერა ვერ მოხერხდა. შეამოწმეთ მიკროფონის წვდომა და ფონური შეზღუდვები."</string>
+    <string name="recognize_failed" formatted="false">"მეტყველების ამოცნობა ვერ მოხერხდა. შეამოწმეთ თავისუფალი ადგილი და გადატვირთეთ აპლიკაცია."</string>
+    <string name="editing_status" formatted="false">"რედაქტირება"</string>
+    <string name="timeout" formatted="false">"დრო ამოიწურა."</string>
+    <string name="editor_changed" formatted="false">"შეყვანის ველი ან კურსორი შეიცვალა. კარნახი გაუქმდა."</string>
+    <string name="dictation_cancelled" formatted="false">"კარნახი გაუქმდა."</string>
+    <string name="overlay_failed" formatted="false">"მიკროფონის ჩვენება ვერ მოხერხდა. შეამოწმეთ ხელმისაწვდომობის პარამეტრები."</string>
+    <string name="start_dictation" formatted="false">"დაიწყეთ კარნახი. გააჩერეთ გადასაადგილებლად."</string>
+    <string name="hold_cancel" formatted="false">"გააჩერეთ გასაუქმებლად."</string>
+    <string name="start" formatted="false">"დაწყება"</string>
+    <string name="finishing" formatted="false">"დასრულება"</string>
+    <string name="deselect" formatted="false">"წაშალეთ არჩევანი კარნახამდე."</string>
+    <string name="mic_permission" formatted="false">"მიკროფონზე წვდომის დაშვება დიქტოვკა 27-ისთვის."</string>
+    <string name="select_again" formatted="false">"კვლავ აირჩიეთ შეყვანის ველი."</string>
+    <string name="starting" formatted="false">"იწყება…"</string>
+    <string name="insert_original" formatted="false">"ჩასმა რედაქტირების გარეშე"</string>
+    <string name="insert_failed" formatted="false">"აპმა არ მიიღო ტექსტი."</string>
+    <string name="test_dictation" formatted="false">"კარნახის ტესტი"</string>
+    <string name="tap_mic" formatted="false">"შეეხეთ მიკროფონს კლავიატურის ზემოთ"</string>
+    <string name="timed_out" formatted="false">"დრო ამოიწურა. სცადეთ ხელახლა."</string>
+    <string name="enter_text" formatted="false">"აკრიფეთ ტექსტი"</string>
+    <string name="listen" formatted="false">"მისმინე"</string>
+    <string name="swap" formatted="false">"ენების გაცვლა"</string>
+    <string name="clear_both" formatted="false">"გაასუფთავეთ ორივე ფრაზა"</string>
+    <string name="choose_language" formatted="false">"აირჩიეთ ენა"</string>
+    <string name="your_phrase" formatted="false">"შენი ფრაზა"</string>
+    <string name="their_phrase" formatted="false">"სხვა მომხსენებლის ფრაზა"</string>
+    <string name="stop" formatted="false">"გაჩერდი"</string>
+    <string name="abort" formatted="false">"გაუქმება"</string>
+    <string name="speak_language" formatted="false">"ისაუბრე"</string>
+    <string name="select_mic" formatted="false">"აირჩიეთ მიკროფონი"</string>
+    <string name="login_translate" formatted="false">"შედით სათარგმნად"</string>
+    <string name="speaker_language" formatted="false">"სპიკერის ენა"</string>
+    <string name="enter_phrase" formatted="false">"შეიყვანეთ ფრაზა"</string>
+    <string name="translate" formatted="false">"თარგმნეთ"</string>
+    <string name="recognizing_wait" formatted="false">"მეტყველების ამოცნობა…"</string>
+    <string name="record_interrupted" formatted="false">"ჩაწერა შეწყდა."</string>
+    <string name="preparing" formatted="false">"მზადება…"</string>
+    <string name="no_recognizer" formatted="false">"არ არის მეტყველების ამოცნობის სერვისი. ჩაწერეთ ტექსტის ნაცვლად."</string>
+    <string name="recognition" formatted="false">"მეტყველების ამოცნობა"</string>
+    <string name="cloud_permission" formatted="false">"მოწყობილობაზე ამოცნობა მიუწვდომელია. Android-მა შეიძლება აუდიო გაუგზავნოს მეტყველების სერვისის პროვაიდერს. ნება მიეცით ამას ერთი ფრაზით?"</string>
+    <string name="allow" formatted="false">"დაშვება"</string>
+    <string name="speak_now" formatted="false">"ილაპარაკე ახლა"</string>
+    <string name="listening" formatted="false">"მიმდინარეობს ჩაწერა…"</string>
+    <string name="try_again" formatted="false">"ფრაზა ვერ გავიგე. სცადეთ ხელახლა."</string>
+    <string name="allow_mic" formatted="false">"მიკროფონზე წვდომის დაშვება."</string>
+    <string name="no_result" formatted="false">"მეტყველება არ არის აღიარებული. შეამოწმეთ ენის პაკეტი ან აკრიფეთ ტექსტი."</string>
+    <string name="repeat_phrase" formatted="false">"გაიმეორეთ ფრაზა."</string>
+    <string name="type_instead" formatted="false">"მეტყველების ამოცნობა მიუწვდომელია. ჩაწერეთ ტექსტის ნაცვლად."</string>
+    <string name="translating" formatted="false">"ითარგმნება…"</string>
+    <string name="tts_too_long" formatted="false">"ეს ფრაზა ძალიან გრძელია ხმამაღლა წასაკითხად."</string>
+    <string name="check_voices" formatted="false">"შეამოწმეთ Android-ზე დაინსტალირებული ხმები."</string>
+    <string name="login_success" formatted="false">"პასუხი მიღებულია. დაბრუნდით აპში შესვლის დასასრულებლად."</string>
+    <string name="login_failed" formatted="false">"შესვლა ვერ მოხერხდა. დაბრუნდით აპში და სცადეთ ხელახლა."</string>
+    <string name="login_timeout" formatted="false">"შესვლის დრო ამოიწურა. სცადეთ ხელახლა."</string>
+    <string name="code_expired" formatted="false">"შესვლის კოდს ვადა გაუვიდა. აირჩიეთ ანგარიში და შედით ხელახლა."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT ანგარიში"</string>
+    <string name="no_plan" formatted="false">"შესული ხართ გეგმაზე წვდომის გარეშე. ნება მიეცით აპს გამოიყენოს თქვენი ChatGPT გეგმა."</string>
+    <string name="refresh_models" formatted="false">"განაახლეთ მოდელების სია."</string>
+    <string name="connect_account" formatted="false">"დააკავშირეთ ChatGPT აპის პარამეტრებში."</string>
+    <string name="key_unavailable" formatted="false">"Android-ის გასაღები მიუწვდომელია. განბლოკეთ თქვენი მოწყობილობა და სცადეთ ხელახლა."</string>
+    <string name="save_failed" formatted="false">"თქვენი შესვლის შენახვა ამ მოწყობილობაზე ვერ მოხერხდა."</string>
+    <string name="invalid_response" formatted="false">"OpenAI პასუხის გადამოწმება ვერ მოხერხდა. ხელახლა შედით."</string>
+    <string name="permission_denied" formatted="false">"ნებართვა არ მიეცა. ხელახლა შედით სისტემაში ან გამოიყენეთ ხაზგარეშე კარნახი."</string>
+    <string name="no_models" formatted="false">"OpenAI-მ არ დააბრუნა ხელმისაწვდომი მოდელები. შეამოწმეთ თქვენი გეგმის გამოყენების ნებართვა."</string>
+    <string name="answer_long" formatted="false">"პასუხი ძალიან გრძელია."</string>
+    <string name="refusal" formatted="false">"ChatGPT-მა უარყო მოთხოვნა."</string>
+    <string name="answer_large" formatted="false">"პასუხი ძალიან დიდია."</string>
+    <string name="interrupted" formatted="false">"დამუშავება შეწყდა."</string>
+    <string name="invalid_text" formatted="false">"პასუხის ჩასმა შეუძლებელია."</string>
+    <string name="not_finished" formatted="false">"ChatGPT დამუშავება არ დაასრულა."</string>
+    <string name="incomplete" formatted="false">"კავშირი დაიკარგა. არასრული პასუხი არ იყო ჩასმული."</string>
+    <string name="reauthorize" formatted="false">"ხელახლა შედით ChatGPT-ში აპის პარამეტრებში."</string>
+    <string name="access_denied" formatted="false">"OpenAI-მ უარყო წვდომა. შეამოწმეთ ნებართვები, რეგიონი და გეგმის ხელმისაწვდომობა."</string>
+    <string name="usage_limit" formatted="false">"ChatGPT ლიმიტი მიღწეულია. გახსენით გამოყენება და შეზღუდვები პარამეტრებში."</string>
+    <string name="openai_error" formatted="false">"OpenAI შეცდომა"</string>
+    <string name="check_account" formatted="false">"შეამოწმეთ თქვენი შესვლა და არჩეული მოდელი."</string>
+    <string name="network_timeout" formatted="false">"დრო ამოიწურა. შეამოწმეთ თქვენი ინტერნეტ კავშირი."</string>
+    <string name="no_connection" formatted="false">"OpenAI-ზე მიღწევა ვერ მოხერხდა. შეამოწმეთ თქვენი ინტერნეტ კავშირი."</string>
+    <string name="verify_failed" formatted="false">"პასუხის გადამოწმება ვერ მოხერხდა. შეამოწმეთ თარიღი და დრო და შედით ხელახლა."</string>
+    <string name="large_response" formatted="false">"OpenAI პასუხი ძალიან დიდია."</string>
+    <string name="app_language" formatted="false">"აპლიკაციის ენა"</string>
+    <string name="original_style" formatted="false">"როგორც ნათქვამია"</string>
+    <string name="friendly" formatted="false">"მეგობრული"</string>
+    <string name="business" formatted="false">"პროფესიონალი"</string>
+    <string name="technical" formatted="false">"ტექნიკური"</string>
+    <string name="brief" formatted="false">"ლაკონური"</string>
+    <string name="gen_z" formatted="false">"Gen Z ჟარგონი"</string>
+    <string name="no_swearing" formatted="false">"არანაირი უხამსობა"</string>
+    <string name="swearing" formatted="false">"უხამსობით"</string>
+    <string name="why" formatted="false">"ეს სერვისი აჩვენებს მიკროფონს კლავიატურის ზემოთ და ათავსებს ტექსტს არჩეულ ველში. შეეხეთ ჩასაწერად. როდესაც რედაქტირება ჩართულია, ტექსტი გადადის ChatGPT-ზე. აპლიკაცია არ აგზავნის შეტყობინებებს."</string>
+</resources>

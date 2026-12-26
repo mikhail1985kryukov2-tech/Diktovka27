@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"업데이트"</string>
+    <string name="update_failed" formatted="false">"GitHub에 연결할 수 없습니다. 나중에 다시 시도하세요."</string>
+    <string name="up_to_date" formatted="false">"최신. 설치된 버전"</string>
+    <string name="new_version" formatted="false">"새 버전 사용 가능"</string>
+    <string name="release_intro" formatted="false">"그러면 GitHub에서 릴리스가 열립니다. 데이터를 유지하려면 현재 버전 위에 APK를 설치하세요."</string>
+    <string name="open_github" formatted="false">"GitHub 열기"</string>
+    <string name="later" formatted="false">"나중에"</string>
+    <string name="hide_version" formatted="false">"다음 버전까지 숨기기"</string>
+    <string name="update_now" formatted="false">"GitHub 업데이트"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android 저장 공간을 사용할 수 없습니다. 휴대전화를 잠금 해제하고 다시 시도해 보세요."</string>
+    <string name="account_connected" formatted="false">"계정이 연결되었습니다"</string>
+    <string name="usage_note" formatted="false">"텍스트를 편집하고 번역하려면 ChatGPT 계획 수당이나 사용 가능한 크레딧을 사용하세요."</string>
+    <string name="done" formatted="false">"완료"</string>
+    <string name="limits" formatted="false">"한도"</string>
+    <string name="settings" formatted="false">"설정"</string>
+    <string name="complete_login" formatted="false">"5분 이내에 브라우저를 통해 로그인을 완료하세요."</string>
+    <string name="cancel_login" formatted="false">"로그인 취소"</string>
+    <string name="dictation" formatted="false">"받아쓰기"</string>
+    <string name="conversation" formatted="false">"대화"</string>
+    <string name="full_required" formatted="false">"정식 버전이 필요합니다"</string>
+    <string name="missing_model" formatted="false">"이 소규모 업데이트에는 기존 음성 파일이 필요합니다. 앱을 제거하지 않고 동일 버전이나 최신 버전의 전체 APK를 설치하세요."</string>
+    <string name="open_releases" formatted="false">"릴리스 보기"</string>
+    <string name="preparing_model" formatted="false">"음성 인식 준비 중…"</string>
+    <string name="model_failed" formatted="false">"음성 모델을 설치할 수 없습니다."</string>
+    <string name="model_space" formatted="false">"모델의 압축을 풀려면 250MB의 여유 공간이 필요합니다."</string>
+    <string name="retry" formatted="false">"다시 시도하세요"</string>
+    <string name="mic_access" formatted="false">"마이크 액세스"</string>
+    <string name="mic_note" formatted="false">"마이크를 탭하면 녹음이 시작됩니다."</string>
+    <string name="grant_access" formatted="false">"액세스 허용"</string>
+    <string name="voice_input" formatted="false">"음성 입력"</string>
+    <string name="enable_note" formatted="false">"Android 접근성 설정에서 Diktovka 27을 활성화하세요. 마이크가 키보드 위에 나타납니다."</string>
+    <string name="enable_service" formatted="false">"서비스 활성화"</string>
+    <string name="android_setup" formatted="false">"안드로이드 설정"</string>
+    <string name="editing" formatted="false">"텍스트 편집"</string>
+    <string name="editing_note" formatted="false">"ChatGPT는 편집할 텍스트를 받습니다. 오디오는 휴대전화에 그대로 남아 있습니다."</string>
+    <string name="sign_in" formatted="false">"ChatGPT에 로그인"</string>
+    <string name="dictate_offline" formatted="false">"오프라인으로 받아쓰기"</string>
+    <string name="ready" formatted="false">"준비"</string>
+    <string name="try_dictation" formatted="false">"받아쓰기를 시도해보세요"</string>
+    <string name="no_edit" formatted="false">"편집 없음"</string>
+    <string name="with_chatgpt" formatted="false">"ChatGPT 사용"</string>
+    <string name="edit_chatgpt" formatted="false">"ChatGPT로 편집"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT는 편집을 위해 인식된 텍스트를 받습니다. 오디오는 휴대전화에 그대로 남아 있습니다."</string>
+    <string name="login" formatted="false">"로그인"</string>
+    <string name="cancel" formatted="false">"취소"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT 스타일"</string>
+    <string name="style" formatted="false">"스타일"</string>
+    <string name="message_style" formatted="false">"메시지 스타일"</string>
+    <string name="vocabulary" formatted="false">"단어 선택"</string>
+    <string name="stop_recording" formatted="false">"녹음 중지"</string>
+    <string name="pause_short" formatted="false">"1.5초 일시중지"</string>
+    <string name="pause_long" formatted="false">"3초 일시중지"</string>
+    <string name="manual" formatted="false">"수동으로"</string>
+    <string name="close" formatted="false">"닫기"</string>
+    <string name="switch_sound" formatted="false">"소리 전환"</string>
+    <string name="accounts" formatted="false">"계정"</string>
+    <string name="model" formatted="false">"모델"</string>
+    <string name="choose" formatted="false">"선택"</string>
+    <string name="loading_models" formatted="false">"모델 로드 중…"</string>
+    <string name="usage" formatted="false">"사용량 및 한도"</string>
+    <string name="test_style" formatted="false">"테스트 스타일 및 연결"</string>
+    <string name="how_to" formatted="false">"사용방법"</string>
+    <string name="check_now" formatted="false">"확인"</string>
+    <string name="checking_updates" formatted="false">"업데이트 확인 중…"</string>
+    <string name="about" formatted="false">"소개"</string>
+    <string name="style_words" formatted="false">"스타일 및 단어 선택"</string>
+    <string name="test_cost" formatted="false">"이 샘플만 ChatGPT로 전송됩니다. 이는 계획의 요청 하나를 사용합니다."</string>
+    <string name="working_sample" formatted="false">"샘플 편집 중…"</string>
+    <string name="manual_settings" formatted="false">"수동으로 설정을 엽니다."</string>
+    <string name="instructions" formatted="false">"받아쓰기\n키보드 위에 있는 마이크를 탭하세요. 중지하려면 다시 탭하고 취소하려면 길게 누르세요. 녹음은 최대 30초까지 지속될 수 있습니다.\n\n녹음하기 전에 마이크를 잡고 반대쪽으로 이동하세요.\n\n편집\n연결이 끊어지면 15초 안에 원본 텍스트를 삽입해야 합니다. 보내기 전에 이름과 번호를 확인하세요.\n\n대화\n두 가지 언어를 선택하세요. 말하는 사람 옆에 있는 마이크를 탭하세요. 번역에는 ChatGPT가 필요합니다."</string>
+    <string name="setup_text" formatted="false">"Android 접근성 설정에서 Diktovka 27을 활성화하세요. 현재 키보드를 유지하세요.\n\nAndroid에서 액세스를 제한하는 경우 앱 정보 화면을 엽니다. 제한된 설정 허용이 오른쪽 상단 메뉴에 나타날 수 있습니다. 신뢰할 수 있는 앱에만 액세스 권한을 부여하세요.\n\n휴대폰을 잠근 후 마이크가 사라지면 자동 시작, 백그라운드 활동, 배터리 설정을 확인하세요."</string>
+    <string name="app_info" formatted="false">"앱 정보"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"음성 입력 및 음성 번역.\n\n받아쓰기\n귀하의 장치에서는 러시아어 음성이 인식됩니다. 앱은 커서 양쪽에 있는 한 문자의 간격을 확인합니다. 대화 기록은 전송되지 않습니다.\n\n대화\nAndroid는 다른 언어를 인식합니다. 온라인 음성 인식에는 별도의 권한이 필요합니다. 음성 재생은 설치된 음성에 따라 다릅니다.\n\n데이터\n편집이나 번역을 위해 현재 텍스트와 지침만 OpenAI로 이동합니다. 앱은 오디오나 기록을 디스크에 저장하지 않습니다. Android Keystore는 로그인 데이터를 보호합니다.\n\n업데이트\n앱이 열리면 GitHub에서 최신 릴리스를 확인합니다. 이러한 검사에는 텍스트, 오디오 또는 로그인 데이터가 포함되지 않습니다.\n\n음성 인식은 Govorun 2 버전 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT를 기반으로 합니다. GigaAM v4 및 Silero VAD. 라이센스가 포함되어 있습니다."</string>
+    <string name="choose_model" formatted="false">"모델을 선택하세요"</string>
+    <string name="saving" formatted="false">"저장 중…"</string>
+    <string name="unfinished_login" formatted="false">"로그인이 완료되지 않았습니다."</string>
+    <string name="new_account" formatted="false">"다른 계정 추가"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT 계정"</string>
+    <string name="select_account" formatted="false">"계정 선택"</string>
+    <string name="login_again" formatted="false">"다시 로그인"</string>
+    <string name="sign_out" formatted="false">"로그아웃"</string>
+    <string name="signing_out" formatted="false">"로그아웃 중…"</string>
+    <string name="signed_out" formatted="false">"로그아웃되었습니다."</string>
+    <string name="signed_out_local" formatted="false">"이 기기에서 로그아웃되었습니다. ChatGPT 설정에서 액세스 권한을 확인하세요."</string>
+    <string name="connecting" formatted="false">"연결 중…"</string>
+    <string name="signing_in" formatted="false">"ChatGPT에 로그인하는 중…"</string>
+    <string name="checking_access" formatted="false">"액세스 확인 중…"</string>
+    <string name="login_cancelled" formatted="false">"로그인이 취소되었습니다. 시스템 브라우저를 사용하여 로그인하세요."</string>
+    <string name="back" formatted="false">"뒤로"</string>
+    <string name="no_mic" formatted="false">"16kHz를 지원하는 마이크를 찾을 수 없습니다."</string>
+    <string name="mic_busy" formatted="false">"마이크가 사용 중이거나 비활성화되었습니다."</string>
+    <string name="recording" formatted="false">"녹음"</string>
+    <string name="recording_error" formatted="false">"녹음이 예기치 않게 중단되었습니다. 마이크를 확인하세요."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"음성이 감지되지 않았습니다. 마이크 액세스를 확인하고 다시 시도하세요."</string>
+    <string name="recognizing" formatted="false">"음성 인식"</string>
+    <string name="unclear" formatted="false">"문구를 이해하지 못했습니다. 반복해주세요."</string>
+    <string name="record_failed" formatted="false">"녹음할 수 없습니다. 마이크 액세스 및 백그라운드 제한을 확인하세요."</string>
+    <string name="recognize_failed" formatted="false">"음성 인식에 실패했습니다. 여유 공간을 확인하고 앱을 다시 시작하세요."</string>
+    <string name="editing_status" formatted="false">"편집"</string>
+    <string name="timeout" formatted="false">"시간이 초과되었습니다."</string>
+    <string name="editor_changed" formatted="false">"입력 필드 또는 커서가 변경되었습니다. 음성기록이 취소되었습니다."</string>
+    <string name="dictation_cancelled" formatted="false">"음성기록이 취소되었습니다."</string>
+    <string name="overlay_failed" formatted="false">"마이크를 표시할 수 없습니다. 접근성 설정을 확인하세요."</string>
+    <string name="start_dictation" formatted="false">"받아쓰기를 시작합니다. 이동하려면 길게 누르세요."</string>
+    <string name="hold_cancel" formatted="false">"취소하려면 길게 누르세요."</string>
+    <string name="start" formatted="false">"시작"</string>
+    <string name="finishing" formatted="false">"마무리"</string>
+    <string name="deselect" formatted="false">"받아쓰기 전에 선택을 취소하세요."</string>
+    <string name="mic_permission" formatted="false">"Diktovka 27에 대한 마이크 액세스를 허용합니다."</string>
+    <string name="select_again" formatted="false">"입력 필드를 다시 선택하십시오."</string>
+    <string name="starting" formatted="false">"시작 중…"</string>
+    <string name="insert_original" formatted="false">"편집하지 않고 삽입"</string>
+    <string name="insert_failed" formatted="false">"앱이 문자를 받아들이지 않았습니다."</string>
+    <string name="test_dictation" formatted="false">"받아쓰기 테스트"</string>
+    <string name="tap_mic" formatted="false">"키보드 위의 마이크를 탭하세요"</string>
+    <string name="timed_out" formatted="false">"시간이 초과되었습니다. 다시 시도해 보세요."</string>
+    <string name="enter_text" formatted="false">"텍스트 입력"</string>
+    <string name="listen" formatted="false">"들어봐"</string>
+    <string name="swap" formatted="false">"언어 교환"</string>
+    <string name="clear_both" formatted="false">"두 문구 모두 지우기"</string>
+    <string name="choose_language" formatted="false">"언어를 선택하세요"</string>
+    <string name="your_phrase" formatted="false">"당신의 문구"</string>
+    <string name="their_phrase" formatted="false">"다른 연설자의 문구"</string>
+    <string name="stop" formatted="false">"중지"</string>
+    <string name="abort" formatted="false">"취소"</string>
+    <string name="speak_language" formatted="false">"말하기"</string>
+    <string name="select_mic" formatted="false">"마이크를 선택하세요"</string>
+    <string name="login_translate" formatted="false">"번역하려면 로그인하세요."</string>
+    <string name="speaker_language" formatted="false">"화자의 언어"</string>
+    <string name="enter_phrase" formatted="false">"문구를 입력하세요"</string>
+    <string name="translate" formatted="false">"번역하다"</string>
+    <string name="recognizing_wait" formatted="false">"음성 인식 중…"</string>
+    <string name="record_interrupted" formatted="false">"녹음이 중단되었습니다."</string>
+    <string name="preparing" formatted="false">"준비 중…"</string>
+    <string name="no_recognizer" formatted="false">"음성인식 서비스가 없습니다. 대신 텍스트를 입력하세요."</string>
+    <string name="recognition" formatted="false">"음성 인식"</string>
+    <string name="cloud_permission" formatted="false">"기기 내 인식을 사용할 수 없습니다. Android는 음성 서비스 제공자에게 오디오를 보낼 수 있습니다. 한 문구에 대해 이것을 허용하시겠습니까?"</string>
+    <string name="allow" formatted="false">"허용"</string>
+    <string name="speak_now" formatted="false">"지금 말하세요"</string>
+    <string name="listening" formatted="false">"녹음 중…"</string>
+    <string name="try_again" formatted="false">"문구를 이해하지 못했습니다. 다시 시도해 보세요."</string>
+    <string name="allow_mic" formatted="false">"마이크 액세스를 허용하세요."</string>
+    <string name="no_result" formatted="false">"음성이 인식되지 않습니다. 언어 팩을 확인하거나 텍스트를 입력하세요."</string>
+    <string name="repeat_phrase" formatted="false">"문구를 반복하세요."</string>
+    <string name="type_instead" formatted="false">"음성 인식을 사용할 수 없습니다. 대신 텍스트를 입력하세요."</string>
+    <string name="translating" formatted="false">"번역 중…"</string>
+    <string name="tts_too_long" formatted="false">"이 문구는 너무 길어서 소리내어 읽을 수 없습니다."</string>
+    <string name="check_voices" formatted="false">"Android에 설치된 음성을 확인하세요."</string>
+    <string name="login_success" formatted="false">"응답을 받았습니다. 로그인을 완료하려면 앱으로 돌아가세요."</string>
+    <string name="login_failed" formatted="false">"로그인에 실패했습니다. 앱으로 돌아가서 다시 시도해 보세요."</string>
+    <string name="login_timeout" formatted="false">"로그인 시간이 초과되었습니다. 다시 시도해 보세요."</string>
+    <string name="code_expired" formatted="false">"로그인 코드가 만료되었습니다. 계정을 선택하고 다시 로그인하세요."</string>
+    <string name="chatgpt_account" formatted="false">"채팅GPT 계정"</string>
+    <string name="no_plan" formatted="false">"플랜에 액세스하지 않고 로그인했습니다. 앱이 ChatGPT 계획을 사용하도록 허용합니다."</string>
+    <string name="refresh_models" formatted="false">"모델 목록을 새로 고칩니다."</string>
+    <string name="connect_account" formatted="false">"앱 설정에서 ChatGPT를 연결하세요."</string>
+    <string name="key_unavailable" formatted="false">"Android 키를 사용할 수 없습니다. 장치를 잠금 해제하고 다시 시도하십시오."</string>
+    <string name="save_failed" formatted="false">"이 장치에 로그인을 저장할 수 없습니다."</string>
+    <string name="invalid_response" formatted="false">"OpenAI 응답을 확인할 수 없습니다. 다시 로그인하세요."</string>
+    <string name="permission_denied" formatted="false">"허가가 부여되지 않았습니다. 다시 로그인하거나 오프라인 받아쓰기를 사용하세요."</string>
+    <string name="no_models" formatted="false">"OpenAI가 사용 가능한 모델을 반환하지 않았습니다. 계획 사용 권한을 확인하세요."</string>
+    <string name="answer_long" formatted="false">"응답이 너무 깁니다."</string>
+    <string name="refusal" formatted="false">"ChatGPT가 요청을 거부했습니다."</string>
+    <string name="answer_large" formatted="false">"응답이 너무 큽니다."</string>
+    <string name="interrupted" formatted="false">"처리가 중단되었습니다."</string>
+    <string name="invalid_text" formatted="false">"응답을 삽입할 수 없습니다."</string>
+    <string name="not_finished" formatted="false">"ChatGPT가 처리를 완료하지 못했습니다."</string>
+    <string name="incomplete" formatted="false">"연결이 끊겼습니다. 불완전한 응답이 삽입되지 않았습니다."</string>
+    <string name="reauthorize" formatted="false">"앱 설정에서 ChatGPT에 다시 로그인하세요."</string>
+    <string name="access_denied" formatted="false">"OpenAI가 액세스를 거부했습니다. 권한, 지역 및 계획 가용성을 확인하세요."</string>
+    <string name="usage_limit" formatted="false">"ChatGPT 한도에 도달했습니다. 설정에서 사용량 및 제한을 엽니다."</string>
+    <string name="openai_error" formatted="false">"OpenAI 오류"</string>
+    <string name="check_account" formatted="false">"로그인 및 선택한 모델을 확인하세요."</string>
+    <string name="network_timeout" formatted="false">"시간이 초과되었습니다. 인터넷 연결을 확인하세요."</string>
+    <string name="no_connection" formatted="false">"OpenAI에 연결할 수 없습니다. 인터넷 연결을 확인하세요."</string>
+    <string name="verify_failed" formatted="false">"응답을 확인할 수 없습니다. 날짜와 시간을 확인하고 다시 로그인하세요."</string>
+    <string name="large_response" formatted="false">"OpenAI 응답이 너무 큽니다."</string>
+    <string name="app_language" formatted="false">"앱 언어"</string>
+    <string name="original_style" formatted="false">"말한대로"</string>
+    <string name="friendly" formatted="false">"우호적"</string>
+    <string name="business" formatted="false">"전문가"</string>
+    <string name="technical" formatted="false">"기술"</string>
+    <string name="brief" formatted="false">"간결하다"</string>
+    <string name="gen_z" formatted="false">"Z세대 속어"</string>
+    <string name="no_swearing" formatted="false">"욕설 금지"</string>
+    <string name="swearing" formatted="false">"욕설이 포함된"</string>
+    <string name="why" formatted="false">"이 서비스는 키보드 위에 마이크를 표시하고 선택한 필드에 텍스트를 삽입합니다. 녹음하려면 탭하세요. 편집이 활성화되면 텍스트가 ChatGPT로 이동됩니다. 앱이 메시지를 보내지 않습니다."</string>
+</resources>

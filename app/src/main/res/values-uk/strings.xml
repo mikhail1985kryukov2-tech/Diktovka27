@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Оновлення"</string>
+    <string name="update_failed" formatted="false">"Не вдалося отримати доступ до GitHub. Повторіть спробу пізніше."</string>
+    <string name="up_to_date" formatted="false">"В актуальному стані. Встановлена версія"</string>
+    <string name="new_version" formatted="false">"Доступна нова версія"</string>
+    <string name="release_intro" formatted="false">"Це відкриває випуск на GitHub. Установіть APK поверх поточної версії, щоб зберегти ваші дані."</string>
+    <string name="open_github" formatted="false">"Відкрийте GitHub"</string>
+    <string name="later" formatted="false">"Пізніше"</string>
+    <string name="hide_version" formatted="false">"Сховати до наступної версії"</string>
+    <string name="update_now" formatted="false">"Оновлення на GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Сховище Android недоступне. Розблокуйте телефон і повторіть спробу."</string>
+    <string name="account_connected" formatted="false">"Обліковий запис підключено"</string>
+    <string name="usage_note" formatted="false">"Для редагування та перекладу тексту використовуйте ваш план ChatGPT або доступні кредити."</string>
+    <string name="done" formatted="false">"Готово"</string>
+    <string name="limits" formatted="false">"Межі"</string>
+    <string name="settings" formatted="false">"Налаштування"</string>
+    <string name="complete_login" formatted="false">"Завершіть вхід через браузер протягом п’яти хвилин."</string>
+    <string name="cancel_login" formatted="false">"Скасувати вхід"</string>
+    <string name="dictation" formatted="false">"Диктант"</string>
+    <string name="conversation" formatted="false">"Розмова"</string>
+    <string name="full_required" formatted="false">"Потрібна повна версія"</string>
+    <string name="missing_model" formatted="false">"Для цього невеликого оновлення потрібні наявні мовні файли. Установіть повний APK тієї ж або новішої версії, не видаляючи програму."</string>
+    <string name="open_releases" formatted="false">"Переглянути випуски"</string>
+    <string name="preparing_model" formatted="false">"Підготовка до розпізнавання мовлення…"</string>
+    <string name="model_failed" formatted="false">"Не вдалося встановити модель мовлення"</string>
+    <string name="model_space" formatted="false">"Для розпакування моделі потрібно 250 МБ вільного місця."</string>
+    <string name="retry" formatted="false">"Спробуйте знову"</string>
+    <string name="mic_access" formatted="false">"Доступ до мікрофона"</string>
+    <string name="mic_note" formatted="false">"Запис починається, коли ви торкаєтесь мікрофона."</string>
+    <string name="grant_access" formatted="false">"Дозволити доступ"</string>
+    <string name="voice_input" formatted="false">"Голосове введення"</string>
+    <string name="enable_note" formatted="false">"Увімкніть Диктовку 27 в налаштуваннях доступності Android. Над клавіатурою з'явиться мікрофон."</string>
+    <string name="enable_service" formatted="false">"Увімкнути службу"</string>
+    <string name="android_setup" formatted="false">"Налаштування Android"</string>
+    <string name="editing" formatted="false">"Редагування тексту"</string>
+    <string name="editing_note" formatted="false">"ChatGPT отримує текст для редагування. Аудіо залишається на телефоні."</string>
+    <string name="sign_in" formatted="false">"Увійдіть у ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Диктуйте офлайн"</string>
+    <string name="ready" formatted="false">"Готовий"</string>
+    <string name="try_dictation" formatted="false">"Спробуйте диктант"</string>
+    <string name="no_edit" formatted="false">"Без редагування"</string>
+    <string name="with_chatgpt" formatted="false">"З ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Редагувати за допомогою ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT отримує розпізнаний текст для редагування. Аудіо залишається на телефоні."</string>
+    <string name="login" formatted="false">"Увійдіть"</string>
+    <string name="cancel" formatted="false">"Скасувати"</string>
+    <string name="chatgpt_style" formatted="false">"Стиль ChatGPT"</string>
+    <string name="style" formatted="false">"Стиль"</string>
+    <string name="message_style" formatted="false">"Стиль повідомлення"</string>
+    <string name="vocabulary" formatted="false">"Вибір слова"</string>
+    <string name="stop_recording" formatted="false">"Зупинити запис"</string>
+    <string name="pause_short" formatted="false">"Пауза 1,5 с"</string>
+    <string name="pause_long" formatted="false">"3 с пауза"</string>
+    <string name="manual" formatted="false">"Вручну"</string>
+    <string name="close" formatted="false">"Закрити"</string>
+    <string name="switch_sound" formatted="false">"Перемикання звуку"</string>
+    <string name="accounts" formatted="false">"Облікові записи"</string>
+    <string name="model" formatted="false">"Модель"</string>
+    <string name="choose" formatted="false">"Виберіть"</string>
+    <string name="loading_models" formatted="false">"Завантаження моделей…"</string>
+    <string name="usage" formatted="false">"Використання та обмеження"</string>
+    <string name="test_style" formatted="false">"Тестовий стиль і зв'язок"</string>
+    <string name="how_to" formatted="false">"Як використовувати"</string>
+    <string name="check_now" formatted="false">"Перевірте"</string>
+    <string name="checking_updates" formatted="false">"Перевірка оновлень…"</string>
+    <string name="about" formatted="false">"про"</string>
+    <string name="style_words" formatted="false">"Стиль і вибір слова"</string>
+    <string name="test_cost" formatted="false">"Лише цей зразок буде надіслано в ChatGPT. Для цього використовується один запит із вашого плану."</string>
+    <string name="working_sample" formatted="false">"Редагування зразка…"</string>
+    <string name="manual_settings" formatted="false">"Відкрийте налаштування вручну."</string>
+    <string name="instructions" formatted="false">"Диктант\nТоркніться мікрофона над клавіатурою. Натисніть знову, щоб зупинити, або утримуйте, щоб скасувати. Запис може тривати до 30 секунд.\n\nТримайте мікрофон перед записом, щоб перемістити його в іншу сторону.\n\nРедагування\nЯкщо з’єднання розривається, у вас є 15 секунд, щоб вставити оригінальний текст. Перевірте імена та номери перед відправкою.\n\nРозмова\nВиберіть дві мови. Торкніться мікрофона збоку від того, хто говорить. Для перекладу потрібен ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Увімкніть Диктовку 27 в налаштуваннях доступності Android. Залишити поточну клавіатуру.\n\nЯкщо Android обмежує доступ, відкрийте екран інформації про програму. Дозволити обмежені параметри можуть з’являтися у верхньому правому меню. Надавайте доступ лише додаткам, яким довіряєте.\n\nЯкщо мікрофон зникає після блокування телефону, перевірте автоматичний запуск, фонову активність і налаштування акумулятора."</string>
+    <string name="app_info" formatted="false">"Інформація про додаток"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Голосове введення та переклад мовлення.\n\nДиктант\nРосійська мова розпізнається на вашому пристрої. Програма перевіряє один символ з обох боків від курсора на наявність пробілів. Він не надсилає вашу історію розмов.\n\nРозмова\nAndroid розпізнає інші мови. Для онлайн-розпізнавання мовлення потрібен окремий дозвіл. Відтворення мовлення залежить від встановлених голосів.\n\nдані\nЛише поточний текст та інструкції надходять до OpenAI для редагування чи перекладу. Програма не зберігає аудіо та історію на диск. Android Keystore захищає дані для входу.\n\nОновлення\nПід час відкриття програма перевіряє GitHub на наявність останньої версії. Ці перевірки не включають текст, аудіо та дані для входу.\n\nРозпізнавання мовлення базується на Govorun 2 версії 2.3.2, © 2025–2026 Дмитро Кисельов, MIT. GigaAM v4 і Silero VAD. Ліцензії включені."</string>
+    <string name="choose_model" formatted="false">"Виберіть модель"</string>
+    <string name="saving" formatted="false">"Збереження…"</string>
+    <string name="unfinished_login" formatted="false">"Вхід не завершено"</string>
+    <string name="new_account" formatted="false">"Додайте інший обліковий запис"</string>
+    <string name="chatgpt_accounts" formatted="false">"Облікові записи ChatGPT"</string>
+    <string name="select_account" formatted="false">"Виберіть обліковий запис"</string>
+    <string name="login_again" formatted="false">"Увійдіть знову"</string>
+    <string name="sign_out" formatted="false">"Вийти"</string>
+    <string name="signing_out" formatted="false">"Вихід…"</string>
+    <string name="signed_out" formatted="false">"Вийшов."</string>
+    <string name="signed_out_local" formatted="false">"Ви вийшли з облікового запису на цьому пристрої. Перевірте доступ у налаштуваннях ChatGPT."</string>
+    <string name="connecting" formatted="false">"Підключення…"</string>
+    <string name="signing_in" formatted="false">"Вхід у ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Перевірка доступу…"</string>
+    <string name="login_cancelled" formatted="false">"Вхід скасовано. Для входу використовуйте системний браузер."</string>
+    <string name="back" formatted="false">"Назад"</string>
+    <string name="no_mic" formatted="false">"Не знайдено жодного мікрофона, що підтримує 16 кГц."</string>
+    <string name="mic_busy" formatted="false">"Мікрофон зайнятий або вимкнений."</string>
+    <string name="recording" formatted="false">"Запис"</string>
+    <string name="recording_error" formatted="false">"Запис несподівано зупинився. Перевірте мікрофон."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Мовлення не виявлено. Перевірте доступ до мікрофона та повторіть спробу."</string>
+    <string name="recognizing" formatted="false">"Розпізнавання мови"</string>
+    <string name="unclear" formatted="false">"Не міг зрозуміти фразу. Будь ласка, повторіть це."</string>
+    <string name="record_failed" formatted="false">"Не вдалося записати. Перевірте доступ до мікрофона та фонові обмеження."</string>
+    <string name="recognize_failed" formatted="false">"Помилка розпізнавання мовлення. Перевірте вільне місце та перезапустіть програму."</string>
+    <string name="editing_status" formatted="false">"Редагування"</string>
+    <string name="timeout" formatted="false">"Час очікування минув."</string>
+    <string name="editor_changed" formatted="false">"Змінено поле введення або курсор. Диктант скасовано."</string>
+    <string name="dictation_cancelled" formatted="false">"Диктант скасовано."</string>
+    <string name="overlay_failed" formatted="false">"Не вдалося показати мікрофон. Перевірте налаштування доступності."</string>
+    <string name="start_dictation" formatted="false">"Почати диктант. Утримуйте, щоб рухатися."</string>
+    <string name="hold_cancel" formatted="false">"Утримуйте, щоб скасувати."</string>
+    <string name="start" formatted="false">"старт"</string>
+    <string name="finishing" formatted="false">"Оздоблення"</string>
+    <string name="deselect" formatted="false">"Зніміть вибір перед диктуванням."</string>
+    <string name="mic_permission" formatted="false">"Дозволити доступ до мікрофона для Діктовка 27."</string>
+    <string name="select_again" formatted="false">"Знову виберіть поле введення."</string>
+    <string name="starting" formatted="false">"Початок..."</string>
+    <string name="insert_original" formatted="false">"Вставити без редагування"</string>
+    <string name="insert_failed" formatted="false">"Додаток не прийняв текст."</string>
+    <string name="test_dictation" formatted="false">"Контрольний диктант"</string>
+    <string name="tap_mic" formatted="false">"Торкніться мікрофона над клавіатурою"</string>
+    <string name="timed_out" formatted="false">"Час очікування минув. Спробуйте знову."</string>
+    <string name="enter_text" formatted="false">"Введіть текст"</string>
+    <string name="listen" formatted="false">"Слухай"</string>
+    <string name="swap" formatted="false">"Поміняти мови"</string>
+    <string name="clear_both" formatted="false">"Очистіть обидві фрази"</string>
+    <string name="choose_language" formatted="false">"Виберіть мову"</string>
+    <string name="your_phrase" formatted="false">"Ваша фраза"</string>
+    <string name="their_phrase" formatted="false">"Інша фраза оратора"</string>
+    <string name="stop" formatted="false">"Стоп"</string>
+    <string name="abort" formatted="false">"Скасувати"</string>
+    <string name="speak_language" formatted="false">"говорити"</string>
+    <string name="select_mic" formatted="false">"Виберіть мікрофон"</string>
+    <string name="login_translate" formatted="false">"Увійдіть, щоб перекласти"</string>
+    <string name="speaker_language" formatted="false">"Мова спікера"</string>
+    <string name="enter_phrase" formatted="false">"Введіть фразу"</string>
+    <string name="translate" formatted="false">"Перекласти"</string>
+    <string name="recognizing_wait" formatted="false">"Розпізнавання мови…"</string>
+    <string name="record_interrupted" formatted="false">"Запис перервано."</string>
+    <string name="preparing" formatted="false">"Підготовка…"</string>
+    <string name="no_recognizer" formatted="false">"Немає служби розпізнавання мовлення. Натомість введіть текст."</string>
+    <string name="recognition" formatted="false">"Розпізнавання мовлення"</string>
+    <string name="cloud_permission" formatted="false">"Розпізнавання на пристрої недоступне. Android може надсилати аудіо постачальнику послуг мовлення. Дозволити це для однієї фрази?"</string>
+    <string name="allow" formatted="false">"Дозволити"</string>
+    <string name="speak_now" formatted="false">"Говоріть зараз"</string>
+    <string name="listening" formatted="false">"Запис..."</string>
+    <string name="try_again" formatted="false">"Не міг зрозуміти фразу. Спробуйте знову."</string>
+    <string name="allow_mic" formatted="false">"Дозволити доступ до мікрофона."</string>
+    <string name="no_result" formatted="false">"Мовлення не розпізнано. Перевірте мовний пакет або введіть текст."</string>
+    <string name="repeat_phrase" formatted="false">"Повторіть фразу."</string>
+    <string name="type_instead" formatted="false">"Розпізнавання мовлення недоступне. Натомість введіть текст."</string>
+    <string name="translating" formatted="false">"Переклад…"</string>
+    <string name="tts_too_long" formatted="false">"Ця фраза задовга, щоб читати її вголос."</string>
+    <string name="check_voices" formatted="false">"Перевірте голоси, встановлені на Android."</string>
+    <string name="login_success" formatted="false">"Отримано відповідь. Поверніться до програми, щоб завершити вхід."</string>
+    <string name="login_failed" formatted="false">"Помилка входу. Поверніться до програми та повторіть спробу."</string>
+    <string name="login_timeout" formatted="false">"Час очікування входу минув. Спробуйте знову."</string>
+    <string name="code_expired" formatted="false">"Термін дії коду входу минув. Виберіть обліковий запис і ввійдіть знову."</string>
+    <string name="chatgpt_account" formatted="false">"Обліковий запис ChatGPT"</string>
+    <string name="no_plan" formatted="false">"Ви ввійшли без доступу до плану. Дозвольте програмі використовувати ваш план ChatGPT."</string>
+    <string name="refresh_models" formatted="false">"Оновіть список моделей."</string>
+    <string name="connect_account" formatted="false">"Підключіть ChatGPT в налаштуваннях програми."</string>
+    <string name="key_unavailable" formatted="false">"Ключ Android недоступний. Розблокуйте пристрій і повторіть спробу."</string>
+    <string name="save_failed" formatted="false">"Не вдалося зберегти ваш вхід на цьому пристрої."</string>
+    <string name="invalid_response" formatted="false">"Не вдалося перевірити відповідь OpenAI. Увійдіть знову."</string>
+    <string name="permission_denied" formatted="false">"Дозвіл не надано. Увійдіть ще раз або скористайтеся офлайн-диктуванням."</string>
+    <string name="no_models" formatted="false">"OpenAI не повернув доступні моделі. Перевірте дозвіл на використання вашого плану."</string>
+    <string name="answer_long" formatted="false">"Відповідь задовга."</string>
+    <string name="refusal" formatted="false">"ChatGPT відхилив запит."</string>
+    <string name="answer_large" formatted="false">"Завелика відповідь."</string>
+    <string name="interrupted" formatted="false">"Обробку перервано."</string>
+    <string name="invalid_text" formatted="false">"Неможливо вставити відповідь."</string>
+    <string name="not_finished" formatted="false">"ChatGPT не завершив обробку."</string>
+    <string name="incomplete" formatted="false">"З'єднання втрачено. Неповна відповідь не була вставлена."</string>
+    <string name="reauthorize" formatted="false">"Знову ввійдіть у ChatGPT у налаштуваннях програми."</string>
+    <string name="access_denied" formatted="false">"OpenAI заборонив доступ. Перевірте доступність дозволів, регіону та плану."</string>
+    <string name="usage_limit" formatted="false">"Досягнуто ліміту ChatGPT. Відкрийте «Використання та обмеження» в налаштуваннях."</string>
+    <string name="openai_error" formatted="false">"Помилка OpenAI"</string>
+    <string name="check_account" formatted="false">"Перевірте свій вхід і вибрану модель."</string>
+    <string name="network_timeout" formatted="false">"Час очікування минув. Перевірте підключення до Інтернету."</string>
+    <string name="no_connection" formatted="false">"Не вдалося отримати доступ до OpenAI. Перевірте підключення до Інтернету."</string>
+    <string name="verify_failed" formatted="false">"Не вдалося перевірити відповідь. Перевірте дату й час і увійдіть знову."</string>
+    <string name="large_response" formatted="false">"Відповідь OpenAI завелика."</string>
+    <string name="app_language" formatted="false">"Мова програми"</string>
+    <string name="original_style" formatted="false">"Як говориться"</string>
+    <string name="friendly" formatted="false">"дружній"</string>
+    <string name="business" formatted="false">"професійний"</string>
+    <string name="technical" formatted="false">"технічний"</string>
+    <string name="brief" formatted="false">"Лаконічний"</string>
+    <string name="gen_z" formatted="false">"Сленг покоління Z"</string>
+    <string name="no_swearing" formatted="false">"Жодної ненормативної лексики"</string>
+    <string name="swearing" formatted="false">"З ненормативною лексикою"</string>
+    <string name="why" formatted="false">"Цей сервіс показує мікрофон над клавіатурою та вставляє текст у вибране поле. Торкніться, щоб записати. Коли редагування ввімкнено, текст надходить до ChatGPT. Додаток не надсилає повідомлення."</string>
+</resources>

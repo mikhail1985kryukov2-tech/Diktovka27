@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"به روز رسانی ها"</string>
+    <string name="update_failed" formatted="false">"دسترسی به GitHub ممکن نیست. بعداً دوباره امتحان کنید."</string>
+    <string name="up_to_date" formatted="false">"به روز. نسخه نصب شده"</string>
+    <string name="new_version" formatted="false">"نسخه جدید موجود است"</string>
+    <string name="release_intro" formatted="false">"این نسخه را در GitHub باز می کند. برای حفظ اطلاعات خود، APK را روی نسخه فعلی نصب کنید."</string>
+    <string name="open_github" formatted="false">"GitHub را باز کنید"</string>
+    <string name="later" formatted="false">"بعدا"</string>
+    <string name="hide_version" formatted="false">"تا نسخه بعدی مخفی کنید"</string>
+    <string name="update_now" formatted="false">"به روز رسانی در GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"حافظه Android در دسترس نیست. قفل گوشی خود را باز کنید و دوباره امتحان کنید."</string>
+    <string name="account_connected" formatted="false">"حساب متصل شد"</string>
+    <string name="usage_note" formatted="false">"برای ویرایش و ترجمه متن از کمک هزینه طرح ChatGPT یا اعتبارات موجود استفاده کنید."</string>
+    <string name="done" formatted="false">"انجام شد"</string>
+    <string name="limits" formatted="false">"محدودیت ها"</string>
+    <string name="settings" formatted="false">"تنظیمات"</string>
+    <string name="complete_login" formatted="false">"ورود به سیستم را از طریق مرورگر خود در عرض پنج دقیقه تمام کنید."</string>
+    <string name="cancel_login" formatted="false">"لغو ورود به سیستم"</string>
+    <string name="dictation" formatted="false">"دیکته"</string>
+    <string name="conversation" formatted="false">"گفتگو"</string>
+    <string name="full_required" formatted="false">"نسخه کامل مورد نیاز است"</string>
+    <string name="missing_model" formatted="false">"این به‌روزرسانی کوچک به فایل‌های گفتاری موجود نیاز دارد. APK کامل همان نسخه یا نسخه جدیدتر را بدون حذف نصب برنامه نصب کنید."</string>
+    <string name="open_releases" formatted="false">"مشاهده انتشارات"</string>
+    <string name="preparing_model" formatted="false">"در حال آماده سازی تشخیص گفتار…"</string>
+    <string name="model_failed" formatted="false">"مدل گفتار نصب نشد"</string>
+    <string name="model_space" formatted="false">"برای باز کردن بسته بندی مدل به 250 مگابایت فضای خالی نیاز دارید."</string>
+    <string name="retry" formatted="false">"دوباره امتحان کنید"</string>
+    <string name="mic_access" formatted="false">"دسترسی به میکروفون"</string>
+    <string name="mic_note" formatted="false">"ضبط با ضربه زدن روی میکروفون شروع می شود."</string>
+    <string name="grant_access" formatted="false">"اجازه دسترسی"</string>
+    <string name="voice_input" formatted="false">"ورودی صوتی"</string>
+    <string name="enable_note" formatted="false">"Diktovka 27 را در تنظیمات دسترس‌پذیری Android فعال کنید. میکروفون بالای صفحه کلید ظاهر می شود."</string>
+    <string name="enable_service" formatted="false">"سرویس را فعال کنید"</string>
+    <string name="android_setup" formatted="false">"راه اندازی اندروید"</string>
+    <string name="editing" formatted="false">"ویرایش متن"</string>
+    <string name="editing_note" formatted="false">"ChatGPT متن را برای ویرایش دریافت می کند. صدا در گوشی شما باقی می ماند."</string>
+    <string name="sign_in" formatted="false">"وارد ChatGPT شوید"</string>
+    <string name="dictate_offline" formatted="false">"دیکته آفلاین"</string>
+    <string name="ready" formatted="false">"آماده است"</string>
+    <string name="try_dictation" formatted="false">"دیکته را امتحان کنید"</string>
+    <string name="no_edit" formatted="false">"بدون ویرایش"</string>
+    <string name="with_chatgpt" formatted="false">"با ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"با ChatGPT ویرایش کنید"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT متن شناسایی شده را برای ویرایش دریافت می کند. صدا در گوشی شما باقی می ماند."</string>
+    <string name="login" formatted="false">"وارد شوید"</string>
+    <string name="cancel" formatted="false">"لغو کنید"</string>
+    <string name="chatgpt_style" formatted="false">"سبک ChatGPT"</string>
+    <string name="style" formatted="false">"سبک"</string>
+    <string name="message_style" formatted="false">"سبک پیام"</string>
+    <string name="vocabulary" formatted="false">"انتخاب کلمه"</string>
+    <string name="stop_recording" formatted="false">"ضبط را متوقف کنید"</string>
+    <string name="pause_short" formatted="false">"مکث 1.5 ثانیه"</string>
+    <string name="pause_long" formatted="false">"مکث 3 ثانیه"</string>
+    <string name="manual" formatted="false">"به صورت دستی"</string>
+    <string name="close" formatted="false">"بستن"</string>
+    <string name="switch_sound" formatted="false">"صدای سوئیچینگ"</string>
+    <string name="accounts" formatted="false">"حساب ها"</string>
+    <string name="model" formatted="false">"مدل"</string>
+    <string name="choose" formatted="false">"انتخاب کنید"</string>
+    <string name="loading_models" formatted="false">"در حال بارگیری مدل ها…"</string>
+    <string name="usage" formatted="false">"استفاده و محدودیت ها"</string>
+    <string name="test_style" formatted="false">"تست سبک و اتصال"</string>
+    <string name="how_to" formatted="false">"نحوه استفاده"</string>
+    <string name="check_now" formatted="false">"بررسی کنید"</string>
+    <string name="checking_updates" formatted="false">"در حال بررسی به‌روزرسانی‌ها…"</string>
+    <string name="about" formatted="false">"درباره"</string>
+    <string name="style_words" formatted="false">"سبک و انتخاب کلمه"</string>
+    <string name="test_cost" formatted="false">"فقط این نمونه به ChatGPT ارسال خواهد شد. این از یک درخواست از طرح شما استفاده می کند."</string>
+    <string name="working_sample" formatted="false">"در حال ویرایش نمونه…"</string>
+    <string name="manual_settings" formatted="false">"تنظیمات را به صورت دستی باز کنید."</string>
+    <string name="instructions" formatted="false">"دیکته\nروی میکروفون بالای صفحه کلید ضربه بزنید. برای توقف دوباره ضربه بزنید یا برای لغو نگه دارید. یک ضبط می تواند تا 30 ثانیه طول بکشد.\n\nقبل از ضبط میکروفون را نگه دارید تا آن را به طرف دیگر منتقل کنید.\n\nدر حال ویرایش\nاگر اتصال قطع شد، 15 ثانیه فرصت دارید تا متن اصلی را وارد کنید. قبل از ارسال نام و شماره را بررسی کنید.\n\nگفتگو\nدو زبان را انتخاب کنید روی میکروفون کنار فردی که صحبت می کند ضربه بزنید. ترجمه به ChatGPT نیاز دارد."</string>
+    <string name="setup_text" formatted="false">"Diktovka 27 را در تنظیمات دسترس‌پذیری Android فعال کنید. صفحه کلید فعلی خود را نگه دارید.\n\nاگر Android دسترسی را محدود کرد، صفحه اطلاعات برنامه را باز کنید. ممکن است تنظیمات محدود مجاز در منوی بالا سمت راست ظاهر شود. فقط به برنامه هایی که به آنها اعتماد دارید اجازه دسترسی بدهید.\n\nاگر پس از قفل کردن تلفن، میکروفون ناپدید شد، راه‌اندازی خودکار، فعالیت پس‌زمینه و تنظیمات باتری را بررسی کنید."</string>
+    <string name="app_info" formatted="false">"اطلاعات برنامه"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"ورودی صدا و ترجمه گفتار.\n\nدیکته\nگفتار روسی در دستگاه شما شناسایی می شود. برنامه یک کاراکتر را در دو طرف مکان نما از نظر فاصله بررسی می کند. سابقه مکالمه شما را ارسال نمی کند.\n\nگفتگو\nاندروید زبان های دیگر را می شناسد. تشخیص گفتار آنلاین نیاز به مجوز جداگانه دارد. پخش گفتار به صداهای نصب شده بستگی دارد.\n\nداده ها\nفقط متن و دستورالعمل های فعلی برای ویرایش یا ترجمه به OpenAI می روند. برنامه صدا یا تاریخچه را روی دیسک ذخیره نمی کند. Android Keystore از داده های ورود به سیستم محافظت می کند.\n\nبه روز رسانی ها\nاین برنامه پس از باز شدن، GitHub را برای آخرین نسخه بررسی می کند. این بررسی‌ها شامل متن، صدا یا داده‌های ورود به سیستم نمی‌شود.\n\nتشخیص گفتار بر اساس Govorun 2 نسخه 2.3.2، © 2025–2026 Dmitrii Kiselev، MIT است. GigaAM v4 و Silero VAD. مجوزها گنجانده شده است."</string>
+    <string name="choose_model" formatted="false">"یک مدل انتخاب کنید"</string>
+    <string name="saving" formatted="false">"در حال ذخیره…"</string>
+    <string name="unfinished_login" formatted="false">"ورود به سیستم ناقص است"</string>
+    <string name="new_account" formatted="false">"یک حساب دیگر اضافه کنید"</string>
+    <string name="chatgpt_accounts" formatted="false">"حساب های ChatGPT"</string>
+    <string name="select_account" formatted="false">"حساب را انتخاب کنید"</string>
+    <string name="login_again" formatted="false">"دوباره وارد شوید"</string>
+    <string name="sign_out" formatted="false">"از سیستم خارج شوید"</string>
+    <string name="signing_out" formatted="false">"خروج از سیستم…"</string>
+    <string name="signed_out" formatted="false">"از سیستم خارج شد."</string>
+    <string name="signed_out_local" formatted="false">"در این دستگاه از سیستم خارج شده‌اید. دسترسی را در تنظیمات ChatGPT بررسی کنید."</string>
+    <string name="connecting" formatted="false">"در حال اتصال…"</string>
+    <string name="signing_in" formatted="false">"ورود به ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"در حال بررسی دسترسی…"</string>
+    <string name="login_cancelled" formatted="false">"ورود به سیستم لغو شد. برای ورود به سیستم از مرورگر سیستم استفاده کنید."</string>
+    <string name="back" formatted="false">"برگشت"</string>
+    <string name="no_mic" formatted="false">"هیچ میکروفونی با فرکانس ۱۶ کیلوهرتز یافت نشد."</string>
+    <string name="mic_busy" formatted="false">"میکروفون مشغول یا غیرفعال است."</string>
+    <string name="recording" formatted="false">"در حال ضبط"</string>
+    <string name="recording_error" formatted="false">"ضبط به طور غیرمنتظره ای متوقف شد. میکروفون را بررسی کنید."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"گفتاری شناسایی نشد. دسترسی میکروفون را بررسی کنید و دوباره امتحان کنید."</string>
+    <string name="recognizing" formatted="false">"تشخیص گفتار"</string>
+    <string name="unclear" formatted="false">"نتوانست عبارت را بفهمد. لطفا آن را تکرار کنید."</string>
+    <string name="record_failed" formatted="false">"ضبط نشد. دسترسی میکروفون و محدودیت های پس زمینه را بررسی کنید."</string>
+    <string name="recognize_failed" formatted="false">"تشخیص گفتار ناموفق بود. فضای خالی را بررسی کنید و برنامه را مجددا راه اندازی کنید."</string>
+    <string name="editing_status" formatted="false">"در حال ویرایش"</string>
+    <string name="timeout" formatted="false">"زمان تمام شد."</string>
+    <string name="editor_changed" formatted="false">"فیلد ورودی یا مکان نما تغییر کرد. دیکته لغو شد."</string>
+    <string name="dictation_cancelled" formatted="false">"دیکته لغو شد."</string>
+    <string name="overlay_failed" formatted="false">"نمی توان میکروفون را نشان داد. تنظیمات دسترسی را بررسی کنید."</string>
+    <string name="start_dictation" formatted="false">"دیکته را شروع کنید نگه دارید تا حرکت کنید."</string>
+    <string name="hold_cancel" formatted="false">"برای لغو نگه دارید."</string>
+    <string name="start" formatted="false">"شروع کنید"</string>
+    <string name="finishing" formatted="false">"در حال اتمام"</string>
+    <string name="deselect" formatted="false">"قبل از دیکته، انتخاب را پاک کنید."</string>
+    <string name="mic_permission" formatted="false">"اجازه دسترسی به میکروفون برای Diktovka 27."</string>
+    <string name="select_again" formatted="false">"دوباره فیلد ورودی را انتخاب کنید."</string>
+    <string name="starting" formatted="false">"شروع…"</string>
+    <string name="insert_original" formatted="false">"درج بدون ویرایش"</string>
+    <string name="insert_failed" formatted="false">"برنامه متن را نپذیرفت."</string>
+    <string name="test_dictation" formatted="false">"تست دیکته"</string>
+    <string name="tap_mic" formatted="false">"روی میکروفون بالای صفحه کلید ضربه بزنید"</string>
+    <string name="timed_out" formatted="false">"زمان تمام شد. دوباره امتحان کنید."</string>
+    <string name="enter_text" formatted="false">"متن را تایپ کنید"</string>
+    <string name="listen" formatted="false">"گوش کن"</string>
+    <string name="swap" formatted="false">"تعویض زبان"</string>
+    <string name="clear_both" formatted="false">"هر دو عبارت را پاک کنید"</string>
+    <string name="choose_language" formatted="false">"زبان را انتخاب کنید"</string>
+    <string name="your_phrase" formatted="false">"عبارت شما"</string>
+    <string name="their_phrase" formatted="false">"عبارت گوینده دیگر"</string>
+    <string name="stop" formatted="false">"توقف کنید"</string>
+    <string name="abort" formatted="false">"لغو کنید"</string>
+    <string name="speak_language" formatted="false">"صحبت کن"</string>
+    <string name="select_mic" formatted="false">"یک میکروفون انتخاب کنید"</string>
+    <string name="login_translate" formatted="false">"برای ترجمه وارد شوید"</string>
+    <string name="speaker_language" formatted="false">"زبان گوینده"</string>
+    <string name="enter_phrase" formatted="false">"عبارتی را وارد کنید"</string>
+    <string name="translate" formatted="false">"ترجمه کنید"</string>
+    <string name="recognizing_wait" formatted="false">"تشخیص گفتار…"</string>
+    <string name="record_interrupted" formatted="false">"ضبط قطع شد"</string>
+    <string name="preparing" formatted="false">"در حال آماده سازی…"</string>
+    <string name="no_recognizer" formatted="false">"بدون سرویس تشخیص گفتار به جای آن متن را تایپ کنید."</string>
+    <string name="recognition" formatted="false">"تشخیص گفتار"</string>
+    <string name="cloud_permission" formatted="false">"تشخیص روی دستگاه در دسترس نیست. Android ممکن است صدا را به ارائه دهنده خدمات گفتار ارسال کند. این را برای یک عبارت مجاز می دانید؟"</string>
+    <string name="allow" formatted="false">"اجازه دهید"</string>
+    <string name="speak_now" formatted="false">"حالا حرف بزن"</string>
+    <string name="listening" formatted="false">"در حال ضبط…"</string>
+    <string name="try_again" formatted="false">"نتوانست عبارت را بفهمد. دوباره امتحان کنید."</string>
+    <string name="allow_mic" formatted="false">"اجازه دسترسی به میکروفون."</string>
+    <string name="no_result" formatted="false">"گفتار شناسایی نشد بسته زبان را بررسی کنید یا متن را تایپ کنید."</string>
+    <string name="repeat_phrase" formatted="false">"عبارت را تکرار کنید."</string>
+    <string name="type_instead" formatted="false">"تشخیص گفتار در دسترس نیست. به جای آن متن را تایپ کنید."</string>
+    <string name="translating" formatted="false">"در حال ترجمه…"</string>
+    <string name="tts_too_long" formatted="false">"این عبارت برای خواندن با صدای بلند خیلی طولانی است."</string>
+    <string name="check_voices" formatted="false">"صداهای نصب شده در اندروید را بررسی کنید."</string>
+    <string name="login_success" formatted="false">"پاسخ دریافت شد. برای تکمیل ورود به برنامه به برنامه برگردید."</string>
+    <string name="login_failed" formatted="false">"ورود به سیستم انجام نشد. به برنامه برگردید و دوباره امتحان کنید."</string>
+    <string name="login_timeout" formatted="false">"زمان ورود به سیستم تمام شد. دوباره امتحان کنید."</string>
+    <string name="code_expired" formatted="false">"کد ورود به سیستم منقضی شده است. یک حساب کاربری انتخاب کنید و دوباره وارد شوید."</string>
+    <string name="chatgpt_account" formatted="false">"حساب ChatGPT"</string>
+    <string name="no_plan" formatted="false">"بدون دسترسی به طرح به سیستم وارد شده است. به برنامه اجازه دهید از طرح ChatGPT شما استفاده کند."</string>
+    <string name="refresh_models" formatted="false">"لیست مدل ها را تازه کنید."</string>
+    <string name="connect_account" formatted="false">"ChatGPT را در تنظیمات برنامه وصل کنید."</string>
+    <string name="key_unavailable" formatted="false">"کلید Android در دسترس نیست. قفل دستگاه خود را باز کنید و دوباره امتحان کنید."</string>
+    <string name="save_failed" formatted="false">"ورود به سیستم شما در این دستگاه ذخیره نشد."</string>
+    <string name="invalid_response" formatted="false">"نمی‌توان پاسخ OpenAI را تأیید کرد. دوباره وارد شوید."</string>
+    <string name="permission_denied" formatted="false">"اجازه داده نشد. دوباره وارد سیستم شوید یا از دیکته آفلاین استفاده کنید."</string>
+    <string name="no_models" formatted="false">"OpenAI هیچ مدل موجودی را برگرداند. مجوز استفاده از طرح خود را بررسی کنید."</string>
+    <string name="answer_long" formatted="false">"پاسخ بیش از حد طولانی است."</string>
+    <string name="refusal" formatted="false">"ChatGPT این درخواست را رد کرد."</string>
+    <string name="answer_large" formatted="false">"پاسخ خیلی بزرگ است."</string>
+    <string name="interrupted" formatted="false">"پردازش قطع شد."</string>
+    <string name="invalid_text" formatted="false">"پاسخ را نمی توان درج کرد."</string>
+    <string name="not_finished" formatted="false">"پردازش ChatGPT تمام نشد."</string>
+    <string name="incomplete" formatted="false">"اتصال قطع شد. پاسخ ناقص درج نشد."</string>
+    <string name="reauthorize" formatted="false">"در تنظیمات برنامه دوباره وارد ChatGPT شوید."</string>
+    <string name="access_denied" formatted="false">"OpenAI دسترسی را رد کرد. مجوزها، منطقه و در دسترس بودن طرح را بررسی کنید."</string>
+    <string name="usage_limit" formatted="false">"به محدودیت ChatGPT رسیده است. Usage and limits را در تنظیمات باز کنید."</string>
+    <string name="openai_error" formatted="false">"خطای OpenAI"</string>
+    <string name="check_account" formatted="false">"ورود به سیستم و مدل انتخابی خود را بررسی کنید."</string>
+    <string name="network_timeout" formatted="false">"زمان تمام شد. اتصال اینترنت خود را بررسی کنید."</string>
+    <string name="no_connection" formatted="false">"دسترسی به OpenAI امکان پذیر نیست. اتصال اینترنت خود را بررسی کنید."</string>
+    <string name="verify_failed" formatted="false">"نمی توان پاسخ را تأیید کرد. تاریخ و زمان را بررسی کنید و دوباره وارد شوید."</string>
+    <string name="large_response" formatted="false">"پاسخ OpenAI خیلی بزرگ است."</string>
+    <string name="app_language" formatted="false">"زبان برنامه"</string>
+    <string name="original_style" formatted="false">"همانطور که گفته می شود"</string>
+    <string name="friendly" formatted="false">"دوستانه"</string>
+    <string name="business" formatted="false">"حرفه ای"</string>
+    <string name="technical" formatted="false">"فنی"</string>
+    <string name="brief" formatted="false">"مختصر"</string>
+    <string name="gen_z" formatted="false">"زبان عامیانه Gen Z"</string>
+    <string name="no_swearing" formatted="false">"بدون فحاشی"</string>
+    <string name="swearing" formatted="false">"با فحاشی"</string>
+    <string name="why" formatted="false">"این سرویس یک میکروفون را در بالای صفحه کلید نشان می دهد و متن را در قسمت انتخاب شده درج می کند. برای ضبط ضربه بزنید. وقتی ویرایش فعال است، متن به ChatGPT می رود. برنامه پیامی ارسال نمی کند."</string>
+</resources>

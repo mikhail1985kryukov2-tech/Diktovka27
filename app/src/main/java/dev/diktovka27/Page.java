@@ -1,5 +1,7 @@
 package dev.diktovka27;
 
+import static dev.diktovka27.Ui.t;
+
 import android.app.*;
 import android.content.res.ColorStateList;
 import android.graphics.*;
@@ -85,15 +87,15 @@ abstract class Page extends Activity {
     }
     void header(String value,Runnable back,Runnable settings){
         LinearLayout top=row(body,2);
-        if(back!=null)icon(top,R.drawable.back,"Назад",true,back);
+        if(back!=null)icon(top,R.drawable.back,t(R.string.back),true,back);
         TextView t=label(top,value,back==null?25:22,NAVY,true,0);
         t.setLayoutParams(weight());t.setGravity(Gravity.CENTER_VERTICAL);
         t.setAccessibilityHeading(true);t.setLetterSpacing(-.026f);
         if(back==null){
-            t.setCompoundDrawables(glyph(R.drawable.mark,37,0),null,null,null);
+            t.setCompoundDrawablesRelative(glyph(R.drawable.mark,37,0),null,null,null);
             t.setCompoundDrawablePadding(dp(9));
         }else t.setPaddingRelative(dp(12),0,0,0);
-        if(settings!=null)icon(top,R.drawable.controls,"Настройки",true,settings);
+        if(settings!=null)icon(top,R.drawable.controls,t(R.string.settings),true,settings);
     }
     void h(LinearLayout p,String text){label(p,text,18,NAVY,true,0).setAccessibilityHeading(true);}
     void desc(LinearLayout p,String text){label(p,text,16,GRAY,false,8);}
@@ -135,8 +137,9 @@ abstract class Page extends Activity {
             v.setGravity(Gravity.CENTER);v.setPadding(dp(3),dp(8),dp(3),dp(8));
             v.setMinimumHeight(dp(48));v.setMinHeight(dp(48));
             v.setTypeface(Typeface.create("sans-serif-medium",Typeface.NORMAL));v.setChecked(selected);
-            if(tabs&&getResources().getConfiguration().fontScale<=1.12f&&getResources().getConfiguration().screenWidthDp>=344){
-                v.setCompoundDrawables(glyph(i==0?R.drawable.wave:R.drawable.chat,20,selected?WHITE:NAVY),null,null,null);
+            if(tabs&&getResources().getConfiguration().fontScale<=1.12f&&getResources().getConfiguration().screenWidthDp>=344
+                &&v.getPaint().measureText(values[i])<dp(getResources().getConfiguration().screenWidthDp/2-70)){
+                v.setCompoundDrawablesRelative(glyph(i==0?R.drawable.wave:R.drawable.chat,20,selected?WHITE:NAVY),null,null,null);
                 v.setCompoundDrawablePadding(dp(3));v.setPaddingRelative(dp(13),dp(8),dp(9),dp(8));
             }
             v.setBackground(selected?ripple(glass(Glass.BLUE,24)):ripple(new ColorDrawable(Color.TRANSPARENT)));
@@ -146,7 +149,7 @@ abstract class Page extends Activity {
         }
     }
     void message(String title,String content){
-        new AlertDialog.Builder(this).setTitle(title).setMessage(content).setPositiveButton("Закрыть",null).show();
+        new AlertDialog.Builder(this).setTitle(title).setMessage(content).setPositiveButton(t(R.string.close),null).show();
     }
     EditText input(LinearLayout parent,String hint,int lines,int limit){
         EditText e=new EditText(this);

@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.diktovka27"
-    android:versionCode="2" android:versionName="1.1">
+    android:versionCode="3" android:versionName="1.2">
     <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="36" />
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
     <uses-permission android:name="android.permission.INTERNET"/>
@@ -10,7 +10,8 @@
         <intent><action android:name="android.speech.action.RECOGNIZE_SPEECH"/></intent>
         <intent><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https"/></intent>
     </queries>
-    <application android:enableOnBackInvokedCallback="true" android:allowBackup="false" android:usesCleartextTraffic="false"
+    <application android:name=".Diktovka" android:localeConfig="@xml/locale_config"
+        android:enableOnBackInvokedCallback="true" android:allowBackup="false" android:usesCleartextTraffic="false"
         android:extractNativeLibs="false" android:theme="@style/AppTheme"
         android:icon="@drawable/mark" android:label="@string/app_name" android:supportsRtl="true">
         <activity android:name=".Home" android:exported="true" android:launchMode="singleTop"

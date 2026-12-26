@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"புதுப்பிப்புகள்"</string>
+    <string name="update_failed" formatted="false">"GitHub ஐ அடைய முடியவில்லை. பிறகு முயற்சிக்கவும்."</string>
+    <string name="up_to_date" formatted="false">"இன்றுவரை. நிறுவப்பட்ட பதிப்பு"</string>
+    <string name="new_version" formatted="false">"புதிய பதிப்பு கிடைக்கிறது"</string>
+    <string name="release_intro" formatted="false">"இது கிட்ஹப்பில் வெளியீட்டைத் திறக்கிறது. உங்கள் தரவை வைத்திருக்க தற்போதைய பதிப்பில் APK ஐ நிறுவவும்."</string>
+    <string name="open_github" formatted="false">"GitHub ஐத் திறக்கவும்"</string>
+    <string name="later" formatted="false">"பின்னர்"</string>
+    <string name="hide_version" formatted="false">"அடுத்த பதிப்பு வரை மறைக்கவும்"</string>
+    <string name="update_now" formatted="false">"GitHub இல் புதுப்பிக்கவும்"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android சேமிப்பிடம் இல்லை. உங்கள் மொபைலைத் திறந்து மீண்டும் முயலவும்."</string>
+    <string name="account_connected" formatted="false">"கணக்கு இணைக்கப்பட்டுள்ளது"</string>
+    <string name="usage_note" formatted="false">"உரையைத் திருத்துவதற்கும் மொழிபெயர்ப்பதற்கும் உங்கள் ChatGPT திட்டக் கொடுப்பனவு அல்லது கிடைக்கும் வரவுகளைப் பயன்படுத்தவும்."</string>
+    <string name="done" formatted="false">"முடிந்தது"</string>
+    <string name="limits" formatted="false">"வரம்புகள்"</string>
+    <string name="settings" formatted="false">"அமைப்புகள்"</string>
+    <string name="complete_login" formatted="false">"ஐந்து நிமிடங்களுக்குள் உங்கள் உலாவியில் உள்நுழைவதை முடிக்கவும்."</string>
+    <string name="cancel_login" formatted="false">"உள்நுழைவை ரத்துசெய்"</string>
+    <string name="dictation" formatted="false">"டிக்டேஷன்"</string>
+    <string name="conversation" formatted="false">"உரையாடல்"</string>
+    <string name="full_required" formatted="false">"முழு பதிப்பு தேவை"</string>
+    <string name="missing_model" formatted="false">"இந்த சிறிய புதுப்பிப்புக்கு ஏற்கனவே உள்ள பேச்சு கோப்புகள் தேவை. பயன்பாட்டை நிறுவல் நீக்காமல் அதே அல்லது புதிய பதிப்பின் முழு APKஐ நிறுவவும்."</string>
+    <string name="open_releases" formatted="false">"வெளியீடுகளைக் காண்க"</string>
+    <string name="preparing_model" formatted="false">"பேச்சு அங்கீகாரத்தைத் தயாரிக்கிறது…"</string>
+    <string name="model_failed" formatted="false">"பேச்சு மாதிரியை நிறுவ முடியவில்லை"</string>
+    <string name="model_space" formatted="false">"மாடலைத் திறக்க உங்களுக்கு 250 எம்பி இலவச இடம் தேவை."</string>
+    <string name="retry" formatted="false">"மீண்டும் முயற்சிக்கவும்"</string>
+    <string name="mic_access" formatted="false">"மைக்ரோஃபோன் அணுகல்"</string>
+    <string name="mic_note" formatted="false">"மைக்ரோஃபோனைத் தட்டும்போது பதிவு தொடங்குகிறது."</string>
+    <string name="grant_access" formatted="false">"அணுகலை அனுமதிக்கவும்"</string>
+    <string name="voice_input" formatted="false">"குரல் உள்ளீடு"</string>
+    <string name="enable_note" formatted="false">"Android அணுகல்தன்மை அமைப்புகளில் Diktovka 27 ஐ இயக்கவும். விசைப்பலகைக்கு மேலே மைக்ரோஃபோன் தோன்றும்."</string>
+    <string name="enable_service" formatted="false">"சேவையை இயக்கு"</string>
+    <string name="android_setup" formatted="false">"Android அமைப்பு"</string>
+    <string name="editing" formatted="false">"உரை திருத்துதல்"</string>
+    <string name="editing_note" formatted="false">"ChatGPT திருத்துவதற்கான உரையைப் பெறுகிறது. ஆடியோ உங்கள் மொபைலில் இருக்கும்."</string>
+    <string name="sign_in" formatted="false">"ChatGPT இல் உள்நுழையவும்"</string>
+    <string name="dictate_offline" formatted="false">"ஆஃப்லைனில் கட்டளையிடவும்"</string>
+    <string name="ready" formatted="false">"தயார்"</string>
+    <string name="try_dictation" formatted="false">"டிக்டேஷனை முயற்சிக்கவும்"</string>
+    <string name="no_edit" formatted="false">"எடிட்டிங் இல்லை"</string>
+    <string name="with_chatgpt" formatted="false">"ChatGPT உடன்"</string>
+    <string name="edit_chatgpt" formatted="false">"ChatGPT மூலம் திருத்தவும்"</string>
+    <string name="edit_permission" formatted="false">"திருத்துவதற்காக அங்கீகரிக்கப்பட்ட உரையை ChatGPT பெறுகிறது. ஆடியோ உங்கள் மொபைலில் இருக்கும்."</string>
+    <string name="login" formatted="false">"உள்நுழைக"</string>
+    <string name="cancel" formatted="false">"ரத்து செய்"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT பாணி"</string>
+    <string name="style" formatted="false">"உடை"</string>
+    <string name="message_style" formatted="false">"செய்தி பாணி"</string>
+    <string name="vocabulary" formatted="false">"வார்த்தை தேர்வு"</string>
+    <string name="stop_recording" formatted="false">"பதிவு செய்வதை நிறுத்து"</string>
+    <string name="pause_short" formatted="false">"1.5 வினாடி இடைநிறுத்தம்"</string>
+    <string name="pause_long" formatted="false">"3 வினாடிகள் இடைநிறுத்தம்"</string>
+    <string name="manual" formatted="false">"கைமுறையாக"</string>
+    <string name="close" formatted="false">"மூடு"</string>
+    <string name="switch_sound" formatted="false">"ஒலியை மாற்றுகிறது"</string>
+    <string name="accounts" formatted="false">"கணக்குகள்"</string>
+    <string name="model" formatted="false">"மாதிரி"</string>
+    <string name="choose" formatted="false">"தேர்வு செய்யவும்"</string>
+    <string name="loading_models" formatted="false">"மாடல்களை ஏற்றுகிறது…"</string>
+    <string name="usage" formatted="false">"பயன்பாடு மற்றும் வரம்புகள்"</string>
+    <string name="test_style" formatted="false">"சோதனை நடை மற்றும் இணைப்பு"</string>
+    <string name="how_to" formatted="false">"எப்படி பயன்படுத்துவது"</string>
+    <string name="check_now" formatted="false">"சரிபார்க்கவும்"</string>
+    <string name="checking_updates" formatted="false">"புதுப்பிப்புகளைச் சரிபார்க்கிறது…"</string>
+    <string name="about" formatted="false">"பற்றி"</string>
+    <string name="style_words" formatted="false">"நடை மற்றும் சொல் தேர்வு"</string>
+    <string name="test_cost" formatted="false">"இந்த மாதிரி மட்டுமே ChatGPTக்கு அனுப்பப்படும். இது உங்கள் திட்டத்திலிருந்து ஒரு கோரிக்கையைப் பயன்படுத்துகிறது."</string>
+    <string name="working_sample" formatted="false">"மாதிரியைத் திருத்துகிறது…"</string>
+    <string name="manual_settings" formatted="false">"அமைப்புகளை கைமுறையாக திறக்கவும்."</string>
+    <string name="instructions" formatted="false">"டிக்டேஷன்\nவிசைப்பலகைக்கு மேலே உள்ள மைக்ரோஃபோனைத் தட்டவும். நிறுத்த மீண்டும் தட்டவும் அல்லது ரத்து செய்யப் பிடிக்கவும். ஒரு பதிவு 30 வினாடிகள் வரை நீடிக்கும்.\n\nமைக்ரோஃபோனை மறுபக்கத்திற்கு நகர்த்துவதற்கு பதிவு செய்வதற்கு முன் அதை அழுத்திப் பிடிக்கவும்.\n\nஎடிட்டிங்\nஇணைப்பு துண்டிக்கப்பட்டால், அசல் உரையைச் செருக உங்களுக்கு 15 வினாடிகள் உள்ளன. அனுப்பும் முன் பெயர்களையும் எண்களையும் சரிபார்க்கவும்.\n\nஉரையாடல்\nஇரண்டு மொழிகளைத் தேர்ந்தெடுக்கவும். பேசும் நபரின் பக்கத்தில் உள்ள மைக்ரோஃபோனைத் தட்டவும். மொழிபெயர்ப்புக்கு ChatGPT தேவை."</string>
+    <string name="setup_text" formatted="false">"Android அணுகல்தன்மை அமைப்புகளில் Diktovka 27 ஐ இயக்கவும். உங்கள் தற்போதைய விசைப்பலகையை வைத்திருங்கள்.\n\nAndroid அணுகலைக் கட்டுப்படுத்தினால், பயன்பாட்டுத் தகவல் திரையைத் திறக்கவும். தடைசெய்யப்பட்ட அமைப்புகள் மேல் வலது மெனுவில் தோன்றக்கூடும். நீங்கள் நம்பும் பயன்பாடுகளுக்கு மட்டுமே அணுகலை வழங்கவும்.\n\nஃபோனைப் பூட்டிய பிறகு மைக்ரோஃபோன் மறைந்துவிட்டால், தானியங்கி தொடக்கம், பின்னணி செயல்பாடு மற்றும் பேட்டரி அமைப்புகளைச் சரிபார்க்கவும்."</string>
+    <string name="app_info" formatted="false">"பயன்பாட்டுத் தகவல்"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"குரல் உள்ளீடு மற்றும் பேச்சு மொழிபெயர்ப்பு.\n\nடிக்டேஷன்\nஉங்கள் சாதனத்தில் ரஷ்ய பேச்சு அங்கீகரிக்கப்பட்டுள்ளது. ஆப்ஸ் கர்சரின் இருபுறமும் ஒரு எழுத்தை இடைவெளிக்காகச் சரிபார்க்கிறது. இது உங்கள் உரையாடல் வரலாற்றை அனுப்பாது.\n\nஉரையாடல்\nஆண்ட்ராய்டு மற்ற மொழிகளை அங்கீகரிக்கிறது. ஆன்லைன் பேச்சு அங்கீகாரத்திற்கு தனி அனுமதி தேவை. பேச்சின் பின்னணி நிறுவப்பட்ட குரல்களைப் பொறுத்தது.\n\nதரவு\nதற்போதைய உரை மற்றும் வழிமுறைகள் மட்டுமே எடிட்டிங் அல்லது மொழிபெயர்ப்பிற்காக OpenAI க்கு செல்லும். ஆப்ஸ் ஆடியோ அல்லது வரலாற்றை வட்டில் சேமிக்காது. Android Keystore உள்நுழைவு தரவைப் பாதுகாக்கிறது.\n\nபுதுப்பிப்புகள்\nஆப்ஸ் திறக்கும் போது சமீபத்திய வெளியீட்டிற்காக GitHub ஐச் சரிபார்க்கிறது. இந்த சரிபார்ப்புகளில் உரை, ஆடியோ அல்லது உள்நுழைவு தரவு இல்லை.\n\nபேச்சு அங்கீகாரம் Govorun 2 பதிப்பு 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT ஐ அடிப்படையாகக் கொண்டது. GigaAM v4 மற்றும் Silero VAD. உரிமங்கள் சேர்க்கப்பட்டுள்ளன."</string>
+    <string name="choose_model" formatted="false">"ஒரு மாதிரியைத் தேர்வுசெய்க"</string>
+    <string name="saving" formatted="false">"சேமிக்கிறது…"</string>
+    <string name="unfinished_login" formatted="false">"உள்நுழைவு முழுமையடையவில்லை"</string>
+    <string name="new_account" formatted="false">"மற்றொரு கணக்கைச் சேர்க்கவும்"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT கணக்குகள்"</string>
+    <string name="select_account" formatted="false">"கணக்கைத் தேர்ந்தெடுக்கவும்"</string>
+    <string name="login_again" formatted="false">"மீண்டும் உள்நுழையவும்"</string>
+    <string name="sign_out" formatted="false">"வெளியேறு"</string>
+    <string name="signing_out" formatted="false">"வெளியேறுகிறது…"</string>
+    <string name="signed_out" formatted="false">"வெளியேறினார்."</string>
+    <string name="signed_out_local" formatted="false">"இந்தச் சாதனத்தில் இருந்து வெளியேறியது. ChatGPT அமைப்புகளில் அணுகலைச் சரிபார்க்கவும்."</string>
+    <string name="connecting" formatted="false">"இணைக்கிறது…"</string>
+    <string name="signing_in" formatted="false">"ChatGPT இல் உள்நுழைகிறது…"</string>
+    <string name="checking_access" formatted="false">"அணுகலைச் சரிபார்க்கிறது…"</string>
+    <string name="login_cancelled" formatted="false">"உள்நுழைவு ரத்து செய்யப்பட்டது. உள்நுழைய கணினி உலாவியைப் பயன்படுத்தவும்."</string>
+    <string name="back" formatted="false">"மீண்டும்"</string>
+    <string name="no_mic" formatted="false">"16 kHz ஐ ஆதரிக்கும் மைக்ரோஃபோன் எதுவும் இல்லை."</string>
+    <string name="mic_busy" formatted="false">"மைக்ரோஃபோன் பிஸியாக உள்ளது அல்லது முடக்கப்பட்டுள்ளது."</string>
+    <string name="recording" formatted="false">"பதிவு செய்தல்"</string>
+    <string name="recording_error" formatted="false">"எதிர்பாராத விதமாக பதிவு நிறுத்தப்பட்டது. மைக்ரோஃபோனைச் சரிபார்க்கவும்."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"பேச்சு எதுவும் கண்டறியப்படவில்லை. மைக்ரோஃபோன் அணுகலைச் சரிபார்த்து, மீண்டும் முயலவும்."</string>
+    <string name="recognizing" formatted="false">"பேச்சு அங்கீகாரம்"</string>
+    <string name="unclear" formatted="false">"சொற்றொடரைப் புரிந்து கொள்ள முடியவில்லை. தயவுசெய்து அதை மீண்டும் செய்யவும்."</string>
+    <string name="record_failed" formatted="false">"பதிவு செய்ய முடியவில்லை. மைக்ரோஃபோன் அணுகல் மற்றும் பின்னணி கட்டுப்பாடுகளை சரிபார்க்கவும்."</string>
+    <string name="recognize_failed" formatted="false">"பேச்சு அங்கீகாரம் தோல்வியடைந்தது. இலவச இடத்தைச் சரிபார்த்து, பயன்பாட்டை மறுதொடக்கம் செய்யுங்கள்."</string>
+    <string name="editing_status" formatted="false">"எடிட்டிங்"</string>
+    <string name="timeout" formatted="false">"நேரம் முடிந்தது."</string>
+    <string name="editor_changed" formatted="false">"உள்ளீட்டு புலம் அல்லது கர்சர் மாற்றப்பட்டது. டிக்டேஷன் ரத்து செய்யப்பட்டது."</string>
+    <string name="dictation_cancelled" formatted="false">"டிக்டேஷன் ரத்து செய்யப்பட்டது."</string>
+    <string name="overlay_failed" formatted="false">"மைக்ரோஃபோனைக் காட்ட முடியவில்லை. அணுகல்தன்மை அமைப்புகளைச் சரிபார்க்கவும்."</string>
+    <string name="start_dictation" formatted="false">"டிக்டேஷன் தொடங்கவும். நகர்த்த பிடி."</string>
+    <string name="hold_cancel" formatted="false">"ரத்துசெய்ய பிடி."</string>
+    <string name="start" formatted="false">"தொடங்கு"</string>
+    <string name="finishing" formatted="false">"முடித்தல்"</string>
+    <string name="deselect" formatted="false">"ஆணையிடுவதற்கு முன் தேர்வை அழிக்கவும்."</string>
+    <string name="mic_permission" formatted="false">"Diktovka 27க்கு மைக்ரோஃபோன் அணுகலை அனுமதிக்கவும்."</string>
+    <string name="select_again" formatted="false">"உள்ளீட்டு புலத்தை மீண்டும் தேர்ந்தெடுக்கவும்."</string>
+    <string name="starting" formatted="false">"தொடங்குகிறது…"</string>
+    <string name="insert_original" formatted="false">"திருத்தாமல் செருகவும்"</string>
+    <string name="insert_failed" formatted="false">"பயன்பாடு உரையை ஏற்கவில்லை."</string>
+    <string name="test_dictation" formatted="false">"டிக்டேஷன் சோதனை"</string>
+    <string name="tap_mic" formatted="false">"விசைப்பலகைக்கு மேலே உள்ள மைக்ரோஃபோனைத் தட்டவும்"</string>
+    <string name="timed_out" formatted="false">"நேரம் முடிந்தது. மீண்டும் முயற்சிக்கவும்."</string>
+    <string name="enter_text" formatted="false">"உரையை உள்ளிடவும்"</string>
+    <string name="listen" formatted="false">"கேள்"</string>
+    <string name="swap" formatted="false">"மொழிகளை மாற்றவும்"</string>
+    <string name="clear_both" formatted="false">"இரண்டு சொற்றொடர்களையும் அழிக்கவும்"</string>
+    <string name="choose_language" formatted="false">"மொழியை தேர்வு செய்யவும்"</string>
+    <string name="your_phrase" formatted="false">"உங்கள் சொற்றொடர்"</string>
+    <string name="their_phrase" formatted="false">"மற்ற பேச்சாளரின் சொற்றொடர்"</string>
+    <string name="stop" formatted="false">"நிறுத்து"</string>
+    <string name="abort" formatted="false">"ரத்து செய்"</string>
+    <string name="speak_language" formatted="false">"பேசு"</string>
+    <string name="select_mic" formatted="false">"மைக்ரோஃபோனைத் தேர்ந்தெடுக்கவும்"</string>
+    <string name="login_translate" formatted="false">"மொழிபெயர்க்க உள்நுழைக"</string>
+    <string name="speaker_language" formatted="false">"பேச்சாளர் மொழி"</string>
+    <string name="enter_phrase" formatted="false">"ஒரு சொற்றொடரை உள்ளிடவும்"</string>
+    <string name="translate" formatted="false">"மொழிபெயர்"</string>
+    <string name="recognizing_wait" formatted="false">"பேச்சை அங்கீகரிக்கிறது..."</string>
+    <string name="record_interrupted" formatted="false">"பதிவு தடைபட்டது."</string>
+    <string name="preparing" formatted="false">"தயாராகிறது…"</string>
+    <string name="no_recognizer" formatted="false">"பேச்சு அங்கீகார சேவை இல்லை. அதற்கு பதிலாக உரையை உள்ளிடவும்."</string>
+    <string name="recognition" formatted="false">"பேச்சு அங்கீகாரம்"</string>
+    <string name="cloud_permission" formatted="false">"சாதனத்தில் அங்கீகாரம் கிடைக்கவில்லை. பேச்சு சேவை வழங்குநருக்கு Android ஆடியோவை அனுப்பலாம். ஒரு சொற்றொடருக்கு இதை அனுமதிக்கவா?"</string>
+    <string name="allow" formatted="false">"அனுமதி"</string>
+    <string name="speak_now" formatted="false">"இப்போது பேசு"</string>
+    <string name="listening" formatted="false">"பதிவு செய்கிறது…"</string>
+    <string name="try_again" formatted="false">"சொற்றொடரைப் புரிந்து கொள்ள முடியவில்லை. மீண்டும் முயற்சிக்கவும்."</string>
+    <string name="allow_mic" formatted="false">"மைக்ரோஃபோன் அணுகலை அனுமதிக்கவும்."</string>
+    <string name="no_result" formatted="false">"பேச்சு அங்கீகரிக்கப்படவில்லை. மொழித் தொகுப்பைச் சரிபார்க்கவும் அல்லது உரையைத் தட்டச்சு செய்யவும்."</string>
+    <string name="repeat_phrase" formatted="false">"சொற்றொடரை மீண்டும் செய்யவும்."</string>
+    <string name="type_instead" formatted="false">"பேச்சு அங்கீகாரம் கிடைக்கவில்லை. அதற்கு பதிலாக உரையை உள்ளிடவும்."</string>
+    <string name="translating" formatted="false">"மொழிபெயர்க்கிறது…"</string>
+    <string name="tts_too_long" formatted="false">"இந்த சொற்றொடர் சத்தமாக வாசிக்க மிகவும் நீளமாக உள்ளது."</string>
+    <string name="check_voices" formatted="false">"Android இல் நிறுவப்பட்ட குரல்களைச் சரிபார்க்கவும்."</string>
+    <string name="login_success" formatted="false">"பதில் கிடைத்தது. உள்நுழைவை முடிக்க, பயன்பாட்டிற்குத் திரும்பவும்."</string>
+    <string name="login_failed" formatted="false">"உள்நுழைவு தோல்வியடைந்தது. பயன்பாட்டிற்குத் திரும்பி, மீண்டும் முயற்சிக்கவும்."</string>
+    <string name="login_timeout" formatted="false">"உள்நுழைவு நேரம் முடிந்தது. மீண்டும் முயற்சிக்கவும்."</string>
+    <string name="code_expired" formatted="false">"உள்நுழைவு குறியீடு காலாவதியானது. ஒரு கணக்கைத் தேர்ந்தெடுத்து மீண்டும் உள்நுழையவும்."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT கணக்கு"</string>
+    <string name="no_plan" formatted="false">"திட்ட அணுகல் இல்லாமல் உள்நுழைந்துள்ளார். உங்கள் ChatGPT திட்டத்தைப் பயன்படுத்த பயன்பாட்டை அனுமதிக்கவும்."</string>
+    <string name="refresh_models" formatted="false">"மாடல்களின் பட்டியலைப் புதுப்பிக்கவும்."</string>
+    <string name="connect_account" formatted="false">"ஆப்ஸ் அமைப்புகளில் ChatGPTஐ இணைக்கவும்."</string>
+    <string name="key_unavailable" formatted="false">"Android விசை கிடைக்கவில்லை. உங்கள் சாதனத்தைத் திறந்து மீண்டும் முயலவும்."</string>
+    <string name="save_failed" formatted="false">"இந்தச் சாதனத்தில் உங்கள் உள்நுழைவைச் சேமிக்க முடியவில்லை."</string>
+    <string name="invalid_response" formatted="false">"OpenAI பதிலைச் சரிபார்க்க முடியவில்லை. மீண்டும் உள்நுழையவும்."</string>
+    <string name="permission_denied" formatted="false">"அனுமதி வழங்கப்படவில்லை. மீண்டும் உள்நுழையவும் அல்லது ஆஃப்லைன் டிக்டேஷனைப் பயன்படுத்தவும்."</string>
+    <string name="no_models" formatted="false">"OpenAI கிடைக்கக்கூடிய மாதிரிகள் எதுவும் இல்லை. உங்கள் திட்டத்தைப் பயன்படுத்துவதற்கான அனுமதியைச் சரிபார்க்கவும்."</string>
+    <string name="answer_long" formatted="false">"பதில் மிக நீண்டது."</string>
+    <string name="refusal" formatted="false">"ChatGPT கோரிக்கையை நிராகரித்தது."</string>
+    <string name="answer_large" formatted="false">"பதில் மிகவும் பெரியது."</string>
+    <string name="interrupted" formatted="false">"செயலாக்கம் தடைபட்டது."</string>
+    <string name="invalid_text" formatted="false">"பதிலைச் செருக முடியாது."</string>
+    <string name="not_finished" formatted="false">"ChatGPT செயலாக்கத்தை முடிக்கவில்லை."</string>
+    <string name="incomplete" formatted="false">"இணைப்பு துண்டிக்கப்பட்டது. முழுமையற்ற பதில் செருகப்படவில்லை."</string>
+    <string name="reauthorize" formatted="false">"ஆப்ஸ் அமைப்புகளில் மீண்டும் ChatGPT இல் உள்நுழையவும்."</string>
+    <string name="access_denied" formatted="false">"OpenAI அணுகலை மறுத்தது. அனுமதிகள், மண்டலம் மற்றும் திட்டம் கிடைப்பதைச் சரிபார்க்கவும்."</string>
+    <string name="usage_limit" formatted="false">"ChatGPT வரம்பை அடைந்துவிட்டது. அமைப்புகளில் பயன்பாடு மற்றும் வரம்புகளைத் திறக்கவும்."</string>
+    <string name="openai_error" formatted="false">"OpenAI பிழை"</string>
+    <string name="check_account" formatted="false">"உங்கள் உள்நுழைவு மற்றும் தேர்ந்தெடுக்கப்பட்ட மாதிரியைச் சரிபார்க்கவும்."</string>
+    <string name="network_timeout" formatted="false">"நேரம் முடிந்தது. உங்கள் இணைய இணைப்பைச் சரிபார்க்கவும்."</string>
+    <string name="no_connection" formatted="false">"OpenAI ஐ அடைய முடியவில்லை. உங்கள் இணைய இணைப்பைச் சரிபார்க்கவும்."</string>
+    <string name="verify_failed" formatted="false">"பதிலைச் சரிபார்க்க முடியவில்லை. தேதி மற்றும் நேரத்தை சரிபார்த்து மீண்டும் உள்நுழையவும்."</string>
+    <string name="large_response" formatted="false">"OpenAI பதில் மிகவும் பெரியது."</string>
+    <string name="app_language" formatted="false">"பயன்பாட்டு மொழி"</string>
+    <string name="original_style" formatted="false">"பேசியபடி"</string>
+    <string name="friendly" formatted="false">"நட்பு"</string>
+    <string name="business" formatted="false">"தொழில்முறை"</string>
+    <string name="technical" formatted="false">"தொழில்நுட்பம்"</string>
+    <string name="brief" formatted="false">"சுருக்கமான"</string>
+    <string name="gen_z" formatted="false">"ஜெனரல் இசட் ஸ்லாங்"</string>
+    <string name="no_swearing" formatted="false">"அவதூறு இல்லை"</string>
+    <string name="swearing" formatted="false">"அவதூறுடன்"</string>
+    <string name="why" formatted="false">"இந்த சேவை விசைப்பலகைக்கு மேலே மைக்ரோஃபோனைக் காட்டுகிறது மற்றும் தேர்ந்தெடுக்கப்பட்ட புலத்தில் உரையைச் செருகுகிறது. பதிவு செய்ய தட்டவும். திருத்துதல் இயக்கப்பட்டால், உரை ChatGPTக்கு செல்லும். பயன்பாடு செய்திகளை அனுப்பாது."</string>
+</resources>

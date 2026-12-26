@@ -1,5 +1,7 @@
 package dev.diktovka27;
 
+import static dev.diktovka27.Ui.t;
+
 import android.content.Context;
 import org.json.*;
 import java.util.*;
@@ -36,19 +38,19 @@ final class Account {
         }
         JSONObject t;
         try{t=Network.token(login.exchange(params));}
-        catch(Problem e){if(e.status==400)throw new Problem("Код входа истёк. Выберите аккаунт и войдите повторно.");throw e;}
+        catch(Problem e){if(e.status==400)throw new Problem(t(R.string.code_expired));throw e;}
         String jwt=t.getString("id_token");
         JSONObject claims=validate(jwt,Network.keys(),id,login.nonce,now());
         String sub=claims.getString("sub");
         if(old!=null && old.has("sub")) check(sub.equals(old.getString("sub")));
         if(login.cancelled){Network.revoke(id,t.optString("refresh_token"));return;}
-        JSONObject user=new JSONObject().put("sub",sub).put("email",claims.optString("email","Аккаунт ChatGPT"))
+        JSONObject user=new JSONObject().put("sub",sub).put("email",claims.optString("email",t(R.string.chatgpt_account)))
             .put("id_token",jwt);
         store(user,t);
         v.users.put(id,user);
         if(Vault.signed(user))v.root.put("active",id);
         v.save();
-        if(!Vault.signed(user))throw new Problem("Вход выполнен без доступа к плану. Подтвердите разрешение на использование ChatGPT.");
+        if(!Vault.signed(user))throw new Problem(t(R.string.no_plan));
         catalog(c);
     }
     static synchronized void choose(Context c,String id) throws Exception {
@@ -111,15 +113,12 @@ final class Account {
             if(!slug.equals(choices.getJSONObject(i).getString("slug")))continue;
             v.selected().put("model",slug);v.save();return;
         }
-        throw new Problem("Обновите список моделей.");
-    }
-    static String correct(Context c,String raw,AtomicBoolean cancel) throws Exception {
-        return process(c,raw,PROMPT,cancel);
+        throw new Problem(t(R.string.refresh_models));
     }
     static synchronized String process(Context c,String raw,String instructions,AtomicBoolean cancel) throws Exception {
         if(cancel.get())return "";
         Vault v=new Vault(c);
-        if(!Vault.signed(v.selected()))throw new Problem("Подключите ChatGPT в настройках приложения.");
+        if(!Vault.signed(v.selected()))throw new Problem(t(R.string.connect_account));
         if(v.selected().optString("model").isEmpty()){
             catalog(c);v=new Vault(c);
         }

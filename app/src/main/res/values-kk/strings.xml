@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Жаңартулар"</string>
+    <string name="update_failed" formatted="false">"GitHub-қа қол жеткізу мүмкін болмады. Әрекетті кейінірек қайталаңыз."</string>
+    <string name="up_to_date" formatted="false">"Жаңартылған. Орнатылған нұсқа"</string>
+    <string name="new_version" formatted="false">"Жаңа нұсқасы қолжетімді"</string>
+    <string name="release_intro" formatted="false">"Бұл GitHub ішіндегі шығарылымды ашады. Деректерді сақтау үшін APK нұсқасын ағымдағы нұсқаның үстіне орнатыңыз."</string>
+    <string name="open_github" formatted="false">"GitHub ашыңыз"</string>
+    <string name="later" formatted="false">"Кейінірек"</string>
+    <string name="hide_version" formatted="false">"Келесі нұсқаға дейін жасырыңыз"</string>
+    <string name="update_now" formatted="false">"GitHub жүйесінде жаңарту"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android жады қолжетімсіз. Телефон құлпын ашып, әрекетті қайталаңыз."</string>
+    <string name="account_connected" formatted="false">"Есептік жазба қосылды"</string>
+    <string name="usage_note" formatted="false">"Мәтінді өңдеу және аудару үшін ChatGPT жоспарының жәрдемақысы немесе қолжетімді несиелер пайдаланылады."</string>
+    <string name="done" formatted="false">"Дайын"</string>
+    <string name="limits" formatted="false">"Шектеулер"</string>
+    <string name="settings" formatted="false">"Параметрлер"</string>
+    <string name="complete_login" formatted="false">"Бес минут ішінде браузер арқылы кіруді аяқтаңыз."</string>
+    <string name="cancel_login" formatted="false">"Жүйеге кіруден бас тарту"</string>
+    <string name="dictation" formatted="false">"Диктант"</string>
+    <string name="conversation" formatted="false">"Әңгімелесу"</string>
+    <string name="full_required" formatted="false">"Толық нұсқасы қажет"</string>
+    <string name="missing_model" formatted="false">"Бұл шағын жаңарту бар сөйлеу файлдарын қажет етеді. Қолданбаны жоймай, бірдей немесе жаңарақ нұсқаның толық APK нұсқасын орнатыңыз."</string>
+    <string name="open_releases" formatted="false">"Шығарылымдарды көру"</string>
+    <string name="preparing_model" formatted="false">"Дауысты тану дайындалуда…"</string>
+    <string name="model_failed" formatted="false">"Сөйлеу үлгісін орнату мүмкін болмады"</string>
+    <string name="model_space" formatted="false">"Үлгіні қаптамадан шығару үшін сізге 250 МБ бос орын қажет."</string>
+    <string name="retry" formatted="false">"Қайталап көріңіз"</string>
+    <string name="mic_access" formatted="false">"Микрофонға қол жеткізу"</string>
+    <string name="mic_note" formatted="false">"Жазу микрофонды түрткен кезде басталады."</string>
+    <string name="grant_access" formatted="false">"Қол жеткізу"</string>
+    <string name="voice_input" formatted="false">"Дауыс енгізу"</string>
+    <string name="enable_note" formatted="false">"Android арнайы мүмкіндіктер параметрлерінде Диктовка 27 қосыңыз. Микрофон пернетақтаның үстінде пайда болады."</string>
+    <string name="enable_service" formatted="false">"Қызметті қосыңыз"</string>
+    <string name="android_setup" formatted="false">"Android орнату"</string>
+    <string name="editing" formatted="false">"Мәтінді өңдеу"</string>
+    <string name="editing_note" formatted="false">"ChatGPT мәтінді өңдеу үшін алады. Дыбыс телефонда сақталады."</string>
+    <string name="sign_in" formatted="false">"ChatGPT жүйесіне кіріңіз"</string>
+    <string name="dictate_offline" formatted="false">"Офлайн режимде жазу"</string>
+    <string name="ready" formatted="false">"Дайын"</string>
+    <string name="try_dictation" formatted="false">"Диктант жазып көріңіз"</string>
+    <string name="no_edit" formatted="false">"Өңдеу жоқ"</string>
+    <string name="with_chatgpt" formatted="false">"ChatGPT көмегімен"</string>
+    <string name="edit_chatgpt" formatted="false">"ChatGPT көмегімен өңдеу"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT өңдеу үшін танылған мәтінді алады. Дыбыс телефонда сақталады."</string>
+    <string name="login" formatted="false">"Жүйеге кіру"</string>
+    <string name="cancel" formatted="false">"Болдырмау"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT стилі"</string>
+    <string name="style" formatted="false">"Стиль"</string>
+    <string name="message_style" formatted="false">"Хабарлама стилі"</string>
+    <string name="vocabulary" formatted="false">"Сөз таңдау"</string>
+    <string name="stop_recording" formatted="false">"Жазуды тоқтату"</string>
+    <string name="pause_short" formatted="false">"1,5 с үзіліс"</string>
+    <string name="pause_long" formatted="false">"3 с үзіліс"</string>
+    <string name="manual" formatted="false">"Қолмен"</string>
+    <string name="close" formatted="false">"Жабу"</string>
+    <string name="switch_sound" formatted="false">"Дыбысты ауыстыру"</string>
+    <string name="accounts" formatted="false">"Есептік жазбалар"</string>
+    <string name="model" formatted="false">"Үлгі"</string>
+    <string name="choose" formatted="false">"таңдаңыз"</string>
+    <string name="loading_models" formatted="false">"Үлгілер жүктелуде…"</string>
+    <string name="usage" formatted="false">"Қолдану және шектеулер"</string>
+    <string name="test_style" formatted="false">"Сынақ стилі және қосылым"</string>
+    <string name="how_to" formatted="false">"Қалай пайдалануға болады"</string>
+    <string name="check_now" formatted="false">"Тексеру"</string>
+    <string name="checking_updates" formatted="false">"Жаңартулар тексерілуде…"</string>
+    <string name="about" formatted="false">"туралы"</string>
+    <string name="style_words" formatted="false">"Стиль және сөз таңдау"</string>
+    <string name="test_cost" formatted="false">"Тек осы үлгі ChatGPT қызметіне жіберіледі. Бұл сіздің жоспарыңыздан бір сұрауды пайдаланады."</string>
+    <string name="working_sample" formatted="false">"Үлгіні өңдеу…"</string>
+    <string name="manual_settings" formatted="false">"Параметрлерді қолмен ашыңыз."</string>
+    <string name="instructions" formatted="false">"Диктант\nПернетақтаның үстіндегі микрофонды түртіңіз. Тоқтату үшін қайта түртіңіз немесе бас тарту үшін басып тұрыңыз. Жазба 30 секундқа дейін созылуы мүмкін.\n\nЖазу алдында микрофонды басқа жаққа жылжыту үшін ұстап тұрыңыз.\n\nӨңдеу\nБайланыс үзілсе, түпнұсқа мәтінді енгізуге 15 секундыңыз бар. Жібермес бұрын атаулар мен нөмірлерді тексеріңіз.\n\nӘңгімелесу\nЕкі тілді таңдаңыз. Сөйлеп тұрған адамның бүйіріндегі микрофонды түртіңіз. Аударма үшін ChatGPT қажет."</string>
+    <string name="setup_text" formatted="false">"Android арнайы мүмкіндіктер параметрлерінде Диктовка 27 қосыңыз. Ағымдағы пернетақтаны сақтаңыз.\n\nЕгер Android кіруді шектесе, қолданба туралы ақпарат экранын ашыңыз. Рұқсат ету шектеулі параметрлері жоғарғы оң жақ мәзірде пайда болуы мүмкін. Сенімді қолданбаларға ғана рұқсат беріңіз.\n\nТелефонды құлыптағаннан кейін микрофон жоғалып кетсе, автоматты іске қосуды, фондық әрекетті және батарея параметрлерін тексеріңіз."</string>
+    <string name="app_info" formatted="false">"Қолданба ақпараты"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Дауыспен енгізу және сөйлеуді аудару.\n\nДиктант\nҚұрылғыңызда орыс тілі танылады. Қолданба курсордың екі жағындағы бір таңбаны аралықты тексереді. Ол сөйлесу тарихын жібермейді.\n\nӘңгімелесу\nAndroid басқа тілдерді таниды. Онлайн сөйлеуді тану бөлек рұқсатты қажет етеді. Сөйлеуді ойнату орнатылған дауыстарға байланысты.\n\nДеректер\nТек ағымдағы мәтін мен нұсқаулар өңдеу немесе аудару үшін OpenAI жүйесіне өтеді. Қолданба дыбысты немесе тарихты дискіге сақтамайды. Android Keystore жүйеге кіру деректерін қорғайды.\n\nЖаңартулар\nҚолданба ашылған кезде GitHub соңғы шығарылымын тексереді. Бұл тексерулер мәтінді, дыбысты немесе жүйеге кіру деректерін қамтымайды.\n\nСөйлеуді тану Govorun 2 2.3.2 нұсқасына негізделген, © 2025–2026 Дмитрий Киселев, MIT. GigaAM v4 және Silero VAD. Лицензиялар кіреді."</string>
+    <string name="choose_model" formatted="false">"Үлгіні таңдаңыз"</string>
+    <string name="saving" formatted="false">"Сақталуда…"</string>
+    <string name="unfinished_login" formatted="false">"Жүйеге кіру аяқталмады"</string>
+    <string name="new_account" formatted="false">"Басқа есептік жазба қосыңыз"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT тіркелгілері"</string>
+    <string name="select_account" formatted="false">"Есептік жазбаны таңдаңыз"</string>
+    <string name="login_again" formatted="false">"Жүйеге қайта кіріңіз"</string>
+    <string name="sign_out" formatted="false">"Шығу"</string>
+    <string name="signing_out" formatted="false">"Шығу…"</string>
+    <string name="signed_out" formatted="false">"Шыққан."</string>
+    <string name="signed_out_local" formatted="false">"Осы құрылғыда жүйеден шықтыңыз. ChatGPT параметрлерінде кіру мүмкіндігін тексеріңіз."</string>
+    <string name="connecting" formatted="false">"Қосылуда…"</string>
+    <string name="signing_in" formatted="false">"ChatGPT жүйесіне кіру…"</string>
+    <string name="checking_access" formatted="false">"Кіру рұқсаты тексерілуде…"</string>
+    <string name="login_cancelled" formatted="false">"Жүйеге кіру тоқтатылды. Жүйеге кіру үшін жүйелік шолғышты пайдаланыңыз."</string>
+    <string name="back" formatted="false">"Артқа"</string>
+    <string name="no_mic" formatted="false">"16 кГц қолдайтын микрофон табылмады."</string>
+    <string name="mic_busy" formatted="false">"Микрофон бос емес немесе өшірілген."</string>
+    <string name="recording" formatted="false">"Жазылу"</string>
+    <string name="recording_error" formatted="false">"Жазу күтпеген жерден тоқтатылды. Микрофонды тексеріңіз."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Сөйлеу анықталмады. Микрофонға қолжетімділікті тексеріп, әрекетті қайталаңыз."</string>
+    <string name="recognizing" formatted="false">"Сөйлеуді тану"</string>
+    <string name="unclear" formatted="false">"Сөзді түсіне алмадым. Қайталаңыз."</string>
+    <string name="record_failed" formatted="false">"Жазу мүмкін болмады. Микрофонға қол жеткізуді және фондық шектеулерді тексеріңіз."</string>
+    <string name="recognize_failed" formatted="false">"Сөйлеуді тану сәтсіз аяқталды. Бос орынды тексеріп, қолданбаны қайта іске қосыңыз."</string>
+    <string name="editing_status" formatted="false">"Өңдеу"</string>
+    <string name="timeout" formatted="false">"Уақыт бітті."</string>
+    <string name="editor_changed" formatted="false">"Енгізу өрісі немесе курсор өзгерді. Диктант тоқтатылды."</string>
+    <string name="dictation_cancelled" formatted="false">"Диктант тоқтатылды."</string>
+    <string name="overlay_failed" formatted="false">"Микрофонды көрсету мүмкін болмады. Арнайы мүмкіндіктер параметрлерін тексеріңіз."</string>
+    <string name="start_dictation" formatted="false">"Диктант жазуды бастау. Қозғалыс үшін басып тұрыңыз."</string>
+    <string name="hold_cancel" formatted="false">"Бас тарту үшін басып тұрыңыз."</string>
+    <string name="start" formatted="false">"Бастау"</string>
+    <string name="finishing" formatted="false">"Аяқтау"</string>
+    <string name="deselect" formatted="false">"Диктант жасамас бұрын таңдауды өшіріңіз."</string>
+    <string name="mic_permission" formatted="false">"Диктовка 27 үшін микрофонға рұқсат беріңіз."</string>
+    <string name="select_again" formatted="false">"Енгізу өрісін қайтадан таңдаңыз."</string>
+    <string name="starting" formatted="false">"Басталуда…"</string>
+    <string name="insert_original" formatted="false">"Өңдеусіз енгізу"</string>
+    <string name="insert_failed" formatted="false">"Қолданба мәтінді қабылдамады."</string>
+    <string name="test_dictation" formatted="false">"Диктант тесті"</string>
+    <string name="tap_mic" formatted="false">"Пернетақтаның үстіндегі микрофонды түртіңіз"</string>
+    <string name="timed_out" formatted="false">"Уақыт бітті. Қайтадан байқап көріңіз."</string>
+    <string name="enter_text" formatted="false">"Мәтінді теріңіз"</string>
+    <string name="listen" formatted="false">"Тыңда"</string>
+    <string name="swap" formatted="false">"Тілдерді ауыстыру"</string>
+    <string name="clear_both" formatted="false">"Екі сөз тіркесін де тазалаңыз"</string>
+    <string name="choose_language" formatted="false">"Тілді таңдаңыз"</string>
+    <string name="your_phrase" formatted="false">"Сіздің сөйлеміңіз"</string>
+    <string name="their_phrase" formatted="false">"Басқа сөйлеушінің сөйлемі"</string>
+    <string name="stop" formatted="false">"Тоқта"</string>
+    <string name="abort" formatted="false">"Болдырмау"</string>
+    <string name="speak_language" formatted="false">"Сөйлеу"</string>
+    <string name="select_mic" formatted="false">"Микрофонды таңдаңыз"</string>
+    <string name="login_translate" formatted="false">"Аудару үшін жүйеге кіріңіз"</string>
+    <string name="speaker_language" formatted="false">"Сөйлеушінің тілі"</string>
+    <string name="enter_phrase" formatted="false">"Сөз тіркесін енгізіңіз"</string>
+    <string name="translate" formatted="false">"Аудару"</string>
+    <string name="recognizing_wait" formatted="false">"Сөйлеу тану…"</string>
+    <string name="record_interrupted" formatted="false">"Жазу үзілді."</string>
+    <string name="preparing" formatted="false">"Дайындалуда…"</string>
+    <string name="no_recognizer" formatted="false">"Сөйлеуді тану қызметі жоқ. Оның орнына мәтінді теріңіз."</string>
+    <string name="recognition" formatted="false">"Сөйлеуді тану"</string>
+    <string name="cloud_permission" formatted="false">"Құрылғыда тану қолжетімсіз. Android дыбысты сөйлеу қызметінің провайдеріне жіберуі мүмкін. Бұған бір сөз тіркесі үшін рұқсат бересіз бе?"</string>
+    <string name="allow" formatted="false">"Рұқсат етіңіз"</string>
+    <string name="speak_now" formatted="false">"Қазір сөйле"</string>
+    <string name="listening" formatted="false">"Жазылуда…"</string>
+    <string name="try_again" formatted="false">"Сөзді түсіне алмадым. Қайтадан байқап көріңіз."</string>
+    <string name="allow_mic" formatted="false">"Микрофонға кіруге рұқсат беріңіз."</string>
+    <string name="no_result" formatted="false">"Сөйлеу танылмады. Тіл бумасын тексеріңіз немесе мәтінді теріңіз."</string>
+    <string name="repeat_phrase" formatted="false">"Фразаны қайталаңыз."</string>
+    <string name="type_instead" formatted="false">"Сөйлеуді тану қолжетімсіз. Оның орнына мәтінді теріңіз."</string>
+    <string name="translating" formatted="false">"Аударылуда…"</string>
+    <string name="tts_too_long" formatted="false">"Бұл фразаны дауыстап оқу үшін тым ұзақ."</string>
+    <string name="check_voices" formatted="false">"Android жүйесінде орнатылған дауыстарды тексеріңіз."</string>
+    <string name="login_success" formatted="false">"Жауап алынды. Жүйеге кіруді аяқтау үшін қолданбаға оралыңыз."</string>
+    <string name="login_failed" formatted="false">"Жүйеге кіру сәтсіз аяқталды. Қолданбаға оралып, әрекетті қайталаңыз."</string>
+    <string name="login_timeout" formatted="false">"Жүйеге кіру уақыты аяқталды. Қайтадан байқап көріңіз."</string>
+    <string name="code_expired" formatted="false">"Кіру кодының мерзімі аяқталды. Тіркелгіні таңдап, қайта кіріңіз."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT тіркелгісі"</string>
+    <string name="no_plan" formatted="false">"Жоспарға кіру рұқсатынсыз кірдіңіз. Қолданбаға ChatGPT жоспарыңызды пайдалануға рұқсат беріңіз."</string>
+    <string name="refresh_models" formatted="false">"Модельдер тізімін жаңартыңыз."</string>
+    <string name="connect_account" formatted="false">"Қолданба параметрлерінде ChatGPT қосыңыз."</string>
+    <string name="key_unavailable" formatted="false">"Android кілті қолжетімді емес. Құрылғының құлпын ашып, әрекетті қайталаңыз."</string>
+    <string name="save_failed" formatted="false">"Бұл құрылғыда жүйеге кіруді сақтау мүмкін болмады."</string>
+    <string name="invalid_response" formatted="false">"OpenAI жауабын тексеру мүмкін болмады. Жүйеге қайта кіріңіз."</string>
+    <string name="permission_denied" formatted="false">"Рұқсат берілмеді. Жүйеге қайта кіріңіз немесе желіден тыс диктантты пайдаланыңыз."</string>
+    <string name="no_models" formatted="false">"OpenAI қол жетімді үлгілерді қайтармады. Жоспарыңызды пайдалануға рұқсатты тексеріңіз."</string>
+    <string name="answer_long" formatted="false">"Жауап тым ұзақ."</string>
+    <string name="refusal" formatted="false">"ChatGPT сұрауды қабылдамады."</string>
+    <string name="answer_large" formatted="false">"Жауап тым үлкен."</string>
+    <string name="interrupted" formatted="false">"Өңдеу үзілді."</string>
+    <string name="invalid_text" formatted="false">"Жауапты енгізу мүмкін емес."</string>
+    <string name="not_finished" formatted="false">"ChatGPT өңдеуді аяқтамады."</string>
+    <string name="incomplete" formatted="false">"Байланыс жоғалды. Толық емес жауап енгізілмеді."</string>
+    <string name="reauthorize" formatted="false">"Қолданба параметрлерінде ChatGPT жүйесіне қайта кіріңіз."</string>
+    <string name="access_denied" formatted="false">"OpenAI кіруден бас тартты. Рұқсаттарды, аймақты және жоспардың қолжетімділігін тексеріңіз."</string>
+    <string name="usage_limit" formatted="false">"ChatGPT шегіне жетті. Параметрлерде «Пайдалану және шектеулер» бөлімін ашыңыз."</string>
+    <string name="openai_error" formatted="false">"OpenAI қатесі"</string>
+    <string name="check_account" formatted="false">"Жүйеге кіруді және таңдалған үлгіні тексеріңіз."</string>
+    <string name="network_timeout" formatted="false">"Уақыт бітті. Интернет байланысын тексеріңіз."</string>
+    <string name="no_connection" formatted="false">"OpenAI-ге қол жеткізу мүмкін болмады. Интернет байланысын тексеріңіз."</string>
+    <string name="verify_failed" formatted="false">"Жауапты тексеру мүмкін болмады. Күн мен уақытты тексеріп, жүйеге қайта кіріңіз."</string>
+    <string name="large_response" formatted="false">"OpenAI жауабы тым үлкен."</string>
+    <string name="app_language" formatted="false">"Қолданба тілі"</string>
+    <string name="original_style" formatted="false">"Айтылғандай"</string>
+    <string name="friendly" formatted="false">"Достық"</string>
+    <string name="business" formatted="false">"Кәсіби"</string>
+    <string name="technical" formatted="false">"Техникалық"</string>
+    <string name="brief" formatted="false">"Қысқа"</string>
+    <string name="gen_z" formatted="false">"Gen Z жаргоны"</string>
+    <string name="no_swearing" formatted="false">"Балағат сөздер жоқ"</string>
+    <string name="swearing" formatted="false">"Балағат сөздермен"</string>
+    <string name="why" formatted="false">"Бұл қызмет пернетақтаның үстінде микрофонды көрсетеді және таңдалған өріске мәтінді кірістіреді. Жазу үшін түртіңіз. Өңдеу қосулы кезде, мәтін ChatGPT қызметіне өтеді. Қолданба хабарлама жібермейді."</string>
+</resources>

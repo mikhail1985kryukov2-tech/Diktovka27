@@ -1,5 +1,7 @@
 package dev.diktovka27;
 
+import static dev.diktovka27.Ui.t;
+
 import android.accessibilityservice.AccessibilityService;
 import android.accessibilityservice.InputMethod;
 import android.app.KeyguardManager;
@@ -27,9 +29,10 @@ public final class Dictation extends AccessibilityService implements Engine.List
     private Engine.Take current;
     private String fallback;
     private String stage="";
+    private boolean recording;
     private final Runnable redraw=this::place;
     private final Runnable expire=()->{if(fallback!=null)reset();};
-    private final Runnable timeout=()->{if(current!=null){reset();toast("Время ожидания истекло.");}};
+    private final Runnable timeout=()->{if(current!=null){reset();toast(t(R.string.timeout));}};
     private static final int FLAGS=FLAG_NOT_FOCUSABLE|FLAG_NOT_TOUCH_MODAL|FLAG_ALT_FOCUSABLE_IM|FLAG_LAYOUT_IN_SCREEN;
     private int dp(int d){return Math.round(d*getResources().getDisplayMetrics().density);}
     private SharedPreferences prefs(){return getSharedPreferences("prefs",MODE_PRIVATE);}
@@ -59,7 +62,7 @@ public final class Dictation extends AccessibilityService implements Engine.List
     }
     private void changed(){
         revision++;
-        if(current!=null){reset();toast("Поле или курсор изменились. Диктовка отменена.");}
+        if(current!=null){reset();toast(t(R.string.editor_changed));}
     }
     @Override public void onAccessibilityEvent(AccessibilityEvent ignored){}
     @Override public void onInterrupt(){reset();}
@@ -70,7 +73,7 @@ public final class Dictation extends AccessibilityService implements Engine.List
             wm=getSystemService(WindowManager.class);
             left=prefs().getBoolean("left",false);
             params=new WindowManager.LayoutParams(1,1,TYPE_ACCESSIBILITY_OVERLAY,FLAGS|FLAG_NOT_TOUCHABLE,PixelFormat.TRANSLUCENT);
-            params.setTitle("Диктовка 27");
+            params.setTitle(t(R.string.app_name));
             params.setFitInsetsTypes(0);
             params.gravity=Gravity.LEFT|Gravity.BOTTOM;
             params.softInputMode=SOFT_INPUT_ADJUST_NOTHING;params.alpha=0f;
@@ -79,7 +82,7 @@ public final class Dictation extends AccessibilityService implements Engine.List
             button.setTextColor(Color.WHITE);button.setTextSize(14);button.setTypeface(Typeface.DEFAULT_BOLD);
             button.setOnClickListener(v->press());
             button.setOnLongClickListener(v->{
-                if(current!=null){reset();toast("Диктовка отменена.");}
+                if(current!=null){reset();toast(t(R.string.dictation_cancelled));}
                 else{left=!left;prefs().edit().putBoolean("left",left).apply();place();}
                 return true;
             });
@@ -88,20 +91,20 @@ public final class Dictation extends AccessibilityService implements Engine.List
             IntentFilter f=new IntentFilter(Intent.ACTION_SCREEN_OFF);f.addAction(Intent.ACTION_USER_PRESENT);
             registerReceiver(screen,f,RECEIVER_NOT_EXPORTED);
             connected=true;paint("");schedule();Home.serviceChanged();
-        }catch(RuntimeException ex){toast("Не удалось показать микрофон. Проверьте настройки специальных возможностей.");}
+        }catch(RuntimeException ex){toast(t(R.string.overlay_failed));}
     }
     private void schedule(){if(attached){button.removeCallbacks(redraw);button.post(redraw);}}
     private void paint(String msg) {
         stage=msg;
         if(!attached)return;
         boolean idle=current==null;
-        int color=idle?Glass.JADE:fallback!=null?Glass.AMBER:msg.startsWith("■") || msg.startsWith("●")?Glass.RECORD:Glass.NIGHT;
+        int color=idle?Glass.JADE:fallback!=null?Glass.AMBER:recording?Glass.RECORD:Glass.NIGHT;
         button.setBackground(new Glass(color,getResources().getDisplayMetrics().density,28));
         button.setShadowLayer(dp(2),0,dp(1),0x65051935);
         button.setText(msg);
         button.setCompoundDrawablesWithIntrinsicBounds(idle?R.drawable.microphone:0,0,0,0);
         button.setPadding(idle?dp(12):dp(4),0,idle?dp(12):dp(4),0);
-        button.setContentDescription(idle?"Начать диктовку. Удерживайте для перемещения.":msg+". Удерживайте для отмены.");
+        button.setContentDescription(idle?t(R.string.start_dictation):msg+". "+t(R.string.hold_cancel));
         schedule();
     }
     private void place(){
@@ -129,35 +132,38 @@ public final class Dictation extends AccessibilityService implements Engine.List
         if(!visible || !eligible || !unlocked())return;
         if(current!=null){
             if(fallback!=null){write(fallback);return;}
-            if(stage.startsWith("■") || stage.startsWith("●") || stage.startsWith("Старт")){
-                current.stop.set(true);paint("Завершение");
-            }else{reset();toast("Диктовка отменена.");}
+            if(recording){
+                recording=false;current.stop.set(true);paint(t(R.string.finishing));
+            }else{reset();toast(t(R.string.dictation_cancelled));}
             return;
         }
-        if(selected){toast("Снимите выделение перед диктовкой.");return;}
+        if(selected){toast(t(R.string.deselect));return;}
         if(checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)!=PackageManager.PERMISSION_GRANTED){
-            toast("Разрешите доступ к микрофону в «Диктовке 27».");return;
+            toast(t(R.string.mic_permission));return;
         }
         InputMethod im=getInputMethod();
         if(im==null || !Target.usable(im.getCurrentInputEditorInfo()) || (target=im.getCurrentInputConnection())==null){
-            toast("Повторно выберите поле ввода.");return;
+            toast(t(R.string.select_again));return;
         }
-        current=new Engine.Take(this);captured=revision;
-        paint("Старт…");button.postDelayed(timeout,100000);
+        current=new Engine.Take(this);captured=revision;recording=true;
+        paint(t(R.string.starting));button.postDelayed(timeout,100000);
         Engine.start(getApplicationContext(),current,this);
     }
     private void reset(){
         if(current!=null)current.cancel.set(true);
-        current=null;fallback=null;target=null;
+        recording=false;current=null;fallback=null;target=null;
         if(button!=null){button.removeCallbacks(expire);button.removeCallbacks(timeout);paint("");}
     }
-    @Override public void progress(Engine.Take t,String msg){if(t==current)paint(msg);}
+    @Override public void progress(Engine.Take t,boolean active,String msg){
+        if(t!=current || (active&&t.stop.get()))return;
+        recording=active;paint(msg);
+    }
     @Override public void result(Engine.Take t,String raw,String corrected,String error){
         if(t!=current)return;
         if(error!=null){
             toast(error);
             if(!raw.isEmpty()){
-                fallback=raw;paint("Вставить без правки");button.postDelayed(expire,15000);
+                fallback=raw;paint(t(R.string.insert_original));button.postDelayed(expire,15000);
             }else reset();
         }else write(corrected);
     }
@@ -184,7 +190,7 @@ public final class Dictation extends AccessibilityService implements Engine.List
                 }
                 if(unlocked())target.commitText(toCommit,1,null);
             }
-        }catch(RuntimeException ex){toast("Приложение не приняло текст.");}
+        }catch(RuntimeException ex){toast(t(R.string.insert_failed));}
         finally{reset();}
     }
     @Override public void onDestroy(){

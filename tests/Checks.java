@@ -64,8 +64,8 @@ public final class Checks {
         yes(permitted(SCOPE));yes(!permitted("openid email"));yes(!permitted("resource.invoke chatgpt.tokens.use.direct.unknown"));
         JSONArray m=models(new JSONObject("{\"models\":[{\"slug\":\"hide\"},{\"visibility\":\"list\",\"slug\":\"fast\",\"display_name\":\"Fast\"}]}"));
         yes(m.length()==1 && m.getJSONObject(0).getString("name").equals("Fast"));
-        String sample="мне надо 1,88 Ом";
-        JSONObject body=new JSONObject(payload("fast",sample));
+        String sample=Options.SAMPLE;
+        JSONObject body=new JSONObject(payload("fast",sample,Options.editing(0,0)));
         yes(!body.getBoolean("store") && body.getBoolean("stream") && body.getJSONArray("input").getJSONObject(0).getString("content").equals(sample));
         yes(body.length()==5);
         String part=event("response.output_text.delta","delta","Миша, ")+event("response.output_text.delta","delta","привет!");
@@ -90,16 +90,20 @@ public final class Checks {
         yes(Target.spacing("Да",'«','»').equals("Да"));
         yes(Target.spacing("!",'а',null).equals("!"));
         yes(Options.STYLES.length==6 && Options.WORDS.length==3 && Options.LANG.length==18);
-        yes(Options.editing(0,0).equals(PROMPT));
-        yes(Options.editing(-1,37).equals(PROMPT));
+        yes(Options.editing(0,0).contains("минимальную вычитку"));
+        yes(Options.editing(-1,37).equals(Options.editing(0,0)));
         Set<String> instructions=new HashSet<>(), tags=new HashSet<>();
         for(int i=0;i<Options.STYLES.length;i++)for(int j=0;j<Options.WORDS.length;j++){
             String edit=Options.editing(i,j);
             yes(instructions.add(edit));
-            if(i+j>0)yes(edit.contains(Options.EDIT[i]) && edit.contains(Options.LEX[j]));
+            yes(edit.contains(Options.EDIT[i]) && edit.contains(Options.LEX[j]));
+            yes(edit.contains("«"+Options.STYLES[i]+"»"));
+            yes(edit.contains("отрицания") && edit.contains("единицы") && edit.contains("числа"));
+            yes(edit.contains("Измени лексику")==(i!=0));
             JSONObject request=new JSONObject(payload("fast",sample,edit));
             yes(request.getString("instructions").equals(edit) && !edit.contains(sample));
             yes(request.getJSONArray("input").length()==1 && !request.getBoolean("store"));
+            yes(request.getJSONArray("input").getJSONObject(0).getString("content").equals(sample));
         }
         no(()->Options.translation(-1,0));no(()->Options.translation(1,Options.LANG.length));
         for(int a=0;a<Options.LANG.length;a++){
@@ -117,6 +121,36 @@ public final class Checks {
             }
         }
         yes(instructions.size()==324);
-        System.out.println("OK • "+count+" protocol, style, translation and editor assertions");
+        yes(Releases.newer("v1.10","1.9"));
+        yes(Releases.newer("2.0","1.99.9"));
+        yes(Releases.newer("v1.2.1","1.2"));
+        yes(!Releases.newer("v1.2","1.2.0"));
+        yes(!Releases.newer("v1.2.0","1.2"));
+        yes(!Releases.newer("v1.1","1.2"));
+        yes(!Releases.newer("v1.3-beta","1.2"));
+        yes(!Releases.newer("v111111111111111111.3","1.2"));
+        yes(!Releases.newer(null,"1.2"));
+        yes(Releases.due(500L,200L) && !Releases.due(500L,1000L));
+        yes(Releases.due(20L,Releases.INTERVAL+1000L));
+        yes(Releases.page("v1.3").endsWith("/releases/tag/v1.3"));
+        yes(Releases.page("../x").equals(Releases.LATEST));
+        JSONObject asset=new JSONObject().put("name","Diktovka27-1.3-arm64-v8a.apk").put("state","uploaded")
+            .put("size",123).put("browser_download_url","https://example.org/");
+        JSONObject release=new JSONObject().put("draft",false).put("prerelease",false).put("tag_name","v1.3")
+            .put("assets",new JSONArray().put(asset));
+        yes(Releases.published(release.toString()).equals("v1.3"));
+        yes(Releases.published(release.put("draft",true).toString()).isEmpty());
+        yes(Releases.published(release.put("draft",false).put("prerelease",true).toString()).isEmpty());
+        release.put("prerelease",false);
+        asset.put("state","starter");
+        yes(Releases.published(release.toString()).isEmpty());
+        asset.put("state","uploaded").put("size",0);
+        yes(Releases.published(release.toString()).isEmpty());
+        asset.put("size",123).put("name","SHA256SUMS.txt");
+        yes(Releases.published(release.toString()).isEmpty());
+        no(()->Releases.published(release.put("tag_name","v1.3/../../").toString()));
+        no(()->Releases.published("invalid"));
+        no(()->Releases.published("{}"));
+        System.out.println("OK • "+count+" protocol, style, translation, release and editor assertions");
     }
 }

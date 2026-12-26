@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Värskendused"</string>
+    <string name="update_failed" formatted="false">"GitHubiga ei saanud ühendust. Proovige hiljem uuesti."</string>
+    <string name="up_to_date" formatted="false">"Ajakohane. Installitud versioon"</string>
+    <string name="new_version" formatted="false">"Uus versioon saadaval"</string>
+    <string name="release_intro" formatted="false">"See avab GitHubi versiooni. Andmete säilitamiseks installige APK praegusele versioonile."</string>
+    <string name="open_github" formatted="false">"Avage GitHub"</string>
+    <string name="later" formatted="false">"Hiljem"</string>
+    <string name="hide_version" formatted="false">"Peida kuni järgmise versioonini"</string>
+    <string name="update_now" formatted="false">"Värskendus GitHubis"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Androidi salvestusruum pole saadaval. Avage telefon ja proovige uuesti."</string>
+    <string name="account_connected" formatted="false">"Konto on ühendatud"</string>
+    <string name="usage_note" formatted="false">"Teksti redigeerimiseks ja tõlkimiseks kasutage oma ChatGPT-plaani toetust või saadaolevaid krediite."</string>
+    <string name="done" formatted="false">"Valmis"</string>
+    <string name="limits" formatted="false">"Piirid"</string>
+    <string name="settings" formatted="false">"Seaded"</string>
+    <string name="complete_login" formatted="false">"Lõpetage oma brauseri kaudu sisselogimine viie minuti jooksul."</string>
+    <string name="cancel_login" formatted="false">"Tühista sisselogimine"</string>
+    <string name="dictation" formatted="false">"Dikteerimine"</string>
+    <string name="conversation" formatted="false">"Vestlus"</string>
+    <string name="full_required" formatted="false">"Nõutav täisversioon"</string>
+    <string name="missing_model" formatted="false">"See väike värskendus nõuab olemasolevaid kõnefaile. Installige sama või uuema versiooni täielik APK ilma rakendust desinstallimata."</string>
+    <string name="open_releases" formatted="false">"Vaadake väljalaseid"</string>
+    <string name="preparing_model" formatted="false">"Kõnetuvastuse ettevalmistamine…"</string>
+    <string name="model_failed" formatted="false">"Kõnemudelit ei saanud installida"</string>
+    <string name="model_space" formatted="false">"Mudeli lahtipakkimiseks vajate 250 MB vaba ruumi."</string>
+    <string name="retry" formatted="false">"Proovi uuesti"</string>
+    <string name="mic_access" formatted="false">"Mikrofoni juurdepääs"</string>
+    <string name="mic_note" formatted="false">"Salvestamine algab mikrofoni puudutamisel."</string>
+    <string name="grant_access" formatted="false">"Luba juurdepääs"</string>
+    <string name="voice_input" formatted="false">"Häälsisend"</string>
+    <string name="enable_note" formatted="false">"Lubage Diktovka 27 Androidi juurdepääsetavuse seadetes. Mikrofon ilmub klaviatuuri kohale."</string>
+    <string name="enable_service" formatted="false">"Luba teenus"</string>
+    <string name="android_setup" formatted="false">"Androidi seadistamine"</string>
+    <string name="editing" formatted="false">"Teksti redigeerimine"</string>
+    <string name="editing_note" formatted="false">"ChatGPT saab teksti redigeerimiseks. Heli jääb teie telefoni."</string>
+    <string name="sign_in" formatted="false">"Logige sisse ChatGPT-sse"</string>
+    <string name="dictate_offline" formatted="false">"Dikteeri võrguühenduseta"</string>
+    <string name="ready" formatted="false">"Valmis"</string>
+    <string name="try_dictation" formatted="false">"Proovi dikteerimist"</string>
+    <string name="no_edit" formatted="false">"Redigeerimist ei tehta"</string>
+    <string name="with_chatgpt" formatted="false">"ChatGPT-ga"</string>
+    <string name="edit_chatgpt" formatted="false">"Redigeerige ChatGPT-ga"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT saab tuvastatud teksti redigeerimiseks. Heli jääb teie telefoni."</string>
+    <string name="login" formatted="false">"Logi sisse"</string>
+    <string name="cancel" formatted="false">"Tühista"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT stiil"</string>
+    <string name="style" formatted="false">"Stiil"</string>
+    <string name="message_style" formatted="false">"Sõnumi stiil"</string>
+    <string name="vocabulary" formatted="false">"Sõna valik"</string>
+    <string name="stop_recording" formatted="false">"Lõpetage salvestamine"</string>
+    <string name="pause_short" formatted="false">"1,5 s paus"</string>
+    <string name="pause_long" formatted="false">"3 s paus"</string>
+    <string name="manual" formatted="false">"Käsitsi"</string>
+    <string name="close" formatted="false">"Sule"</string>
+    <string name="switch_sound" formatted="false">"Lülitusheli"</string>
+    <string name="accounts" formatted="false">"Kontod"</string>
+    <string name="model" formatted="false">"Mudel"</string>
+    <string name="choose" formatted="false">"Vali"</string>
+    <string name="loading_models" formatted="false">"Mudelite laadimine…"</string>
+    <string name="usage" formatted="false">"Kasutamine ja piirangud"</string>
+    <string name="test_style" formatted="false">"Testi stiil ja ühendus"</string>
+    <string name="how_to" formatted="false">"Kuidas kasutada"</string>
+    <string name="check_now" formatted="false">"Kontrollige"</string>
+    <string name="checking_updates" formatted="false">"Värskenduste otsimine…"</string>
+    <string name="about" formatted="false">"Umbes"</string>
+    <string name="style_words" formatted="false">"Stiil ja sõnavalik"</string>
+    <string name="test_cost" formatted="false">"Ainult see näidis saadetakse ChatGPT-le. See kasutab ühte teie plaani taotlust."</string>
+    <string name="working_sample" formatted="false">"Näidise redigeerimine…"</string>
+    <string name="manual_settings" formatted="false">"Avage seaded käsitsi."</string>
+    <string name="instructions" formatted="false">"Dikteerimine\nPuudutage klaviatuuri kohal olevat mikrofoni. Peatamiseks puudutage uuesti või tühistamiseks hoidke all. Salvestus võib kesta kuni 30 sekundit.\n\nHoidke mikrofoni enne salvestamist, et see teisele poole liigutada.\n\nRedigeerimine\nKui ühendus katkeb, on teil algteksti sisestamiseks aega 15 sekundit. Enne saatmist kontrollige nimesid ja numbreid.\n\nVestlus\nValige kaks keelt. Puudutage kõneleja küljel olevat mikrofoni. Tõlkimine nõuab ChatGPT-d."</string>
+    <string name="setup_text" formatted="false">"Lubage Diktovka 27 Androidi juurdepääsetavuse seadetes. Hoidke oma praegune klaviatuur alles.\n\nKui Android piirab juurdepääsu, avage rakenduse teabeekraan. Luba piiratud seaded võivad ilmuda paremas ülanurgas menüüs. Andke juurdepääs ainult rakendustele, mida usaldate.\n\nKui mikrofon kaob pärast telefoni lukustamist, kontrollige automaatset käivitamist, taustategevust ja aku seadeid."</string>
+    <string name="app_info" formatted="false">"Rakenduse teave"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Häälsisend ja kõne tõlkimine.\n\nDikteerimine\nTeie seade tuvastab vene keele kõne. Rakendus kontrollib kursori mõlemal küljel ühe tähemärgi vahekaugust. See ei saada teie vestluste ajalugu.\n\nVestlus\nAndroid tunneb ära teisi keeli. Interneti-kõnetuvastus nõuab eraldi luba. Kõne taasesitus sõltub installitud häältest.\n\nAndmed\nAinult praegune tekst ja juhised lähevad OpenAI-sse redigeerimiseks või tõlkimiseks. Rakendus ei salvesta heli ega ajalugu kettale. Android Keystore kaitseb sisselogimisandmeid.\n\nVärskendused\nRakendus kontrollib avamisel GitHubi uusimat versiooni. Need kontrollid ei hõlma teksti, heli ega sisselogimisandmeid.\n\nKõnetuvastus põhineb Govorun 2 versioonil 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 ja Silero VAD. Litsentsid on kaasas."</string>
+    <string name="choose_model" formatted="false">"Valige mudel"</string>
+    <string name="saving" formatted="false">"Salvestamine…"</string>
+    <string name="unfinished_login" formatted="false">"Sisselogimine on puudulik"</string>
+    <string name="new_account" formatted="false">"Lisage veel üks konto"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT kontod"</string>
+    <string name="select_account" formatted="false">"Valige konto"</string>
+    <string name="login_again" formatted="false">"Logige uuesti sisse"</string>
+    <string name="sign_out" formatted="false">"Logi välja"</string>
+    <string name="signing_out" formatted="false">"Väljalogimine…"</string>
+    <string name="signed_out" formatted="false">"Välja logitud."</string>
+    <string name="signed_out_local" formatted="false">"Selles seadmes välja logitud. Kontrollige juurdepääsu ChatGPT seadetes."</string>
+    <string name="connecting" formatted="false">"Ühendamine…"</string>
+    <string name="signing_in" formatted="false">"ChatGPT-sse sisselogimine…"</string>
+    <string name="checking_access" formatted="false">"Juurdepääsu kontrollimine…"</string>
+    <string name="login_cancelled" formatted="false">"Sisselogimine tühistati. Kasutage sisselogimiseks süsteemibrauserit."</string>
+    <string name="back" formatted="false">"Tagasi"</string>
+    <string name="no_mic" formatted="false">"16 kHz toetavat mikrofoni ei leitud."</string>
+    <string name="mic_busy" formatted="false">"Mikrofon on hõivatud või keelatud."</string>
+    <string name="recording" formatted="false">"Salvestamine"</string>
+    <string name="recording_error" formatted="false">"Salvestamine katkes ootamatult. Kontrollige mikrofoni."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Kõnet ei tuvastatud. Kontrollige juurdepääsu mikrofonile ja proovige uuesti."</string>
+    <string name="recognizing" formatted="false">"Kõne äratundmine"</string>
+    <string name="unclear" formatted="false">"Ei saanud fraasist aru. Palun korrake seda."</string>
+    <string name="record_failed" formatted="false">"Ei saanud salvestada. Kontrollige juurdepääsu mikrofonile ja taustapiiranguid."</string>
+    <string name="recognize_failed" formatted="false">"Kõnetuvastus ebaõnnestus. Kontrollige vaba ruumi ja taaskäivitage rakendus."</string>
+    <string name="editing_status" formatted="false">"Redigeerimine"</string>
+    <string name="timeout" formatted="false">"Aeg läbi."</string>
+    <string name="editor_changed" formatted="false">"Sisestusväli või kursor on muutunud. Dikteerimine tühistatud."</string>
+    <string name="dictation_cancelled" formatted="false">"Dikteerimine tühistatud."</string>
+    <string name="overlay_failed" formatted="false">"Mikrofoni ei saanud näidata. Kontrollige juurdepääsetavuse seadeid."</string>
+    <string name="start_dictation" formatted="false">"Alustage dikteerimist. Hoidke liigutamiseks."</string>
+    <string name="hold_cancel" formatted="false">"Tühistamiseks hoidke all."</string>
+    <string name="start" formatted="false">"Alusta"</string>
+    <string name="finishing" formatted="false">"Viimistlemine"</string>
+    <string name="deselect" formatted="false">"Enne dikteerimist tühjendage valik."</string>
+    <string name="mic_permission" formatted="false">"Luba juurdepääs mikrofonile Diktovka 27 jaoks."</string>
+    <string name="select_again" formatted="false">"Valige uuesti sisestusväli."</string>
+    <string name="starting" formatted="false">"Alustatakse…"</string>
+    <string name="insert_original" formatted="false">"Sisesta ilma muutmiseta"</string>
+    <string name="insert_failed" formatted="false">"Rakendus ei võtnud teksti vastu."</string>
+    <string name="test_dictation" formatted="false">"Dikteerimise test"</string>
+    <string name="tap_mic" formatted="false">"Puudutage klaviatuuri kohal olevat mikrofoni"</string>
+    <string name="timed_out" formatted="false">"Aeg läbi. Proovi uuesti."</string>
+    <string name="enter_text" formatted="false">"Sisestage tekst"</string>
+    <string name="listen" formatted="false">"Kuulake"</string>
+    <string name="swap" formatted="false">"Vahetage keeli"</string>
+    <string name="clear_both" formatted="false">"Tühjendage mõlemad fraasid"</string>
+    <string name="choose_language" formatted="false">"Valige keel"</string>
+    <string name="your_phrase" formatted="false">"Sinu fraas"</string>
+    <string name="their_phrase" formatted="false">"Teise kõneleja fraas"</string>
+    <string name="stop" formatted="false">"Peatus"</string>
+    <string name="abort" formatted="false">"Tühista"</string>
+    <string name="speak_language" formatted="false">"Rääkige"</string>
+    <string name="select_mic" formatted="false">"Valige mikrofon"</string>
+    <string name="login_translate" formatted="false">"Tõlkimiseks logige sisse"</string>
+    <string name="speaker_language" formatted="false">"Kõneleja keel"</string>
+    <string name="enter_phrase" formatted="false">"Sisestage fraas"</string>
+    <string name="translate" formatted="false">"Tõlgi"</string>
+    <string name="recognizing_wait" formatted="false">"Kõne tuvastamine…"</string>
+    <string name="record_interrupted" formatted="false">"Salvestamine katkestati."</string>
+    <string name="preparing" formatted="false">"Ettevalmistus…"</string>
+    <string name="no_recognizer" formatted="false">"Kõnetuvastusteenus puudub. Tippige selle asemel tekst."</string>
+    <string name="recognition" formatted="false">"Kõnetuvastus"</string>
+    <string name="cloud_permission" formatted="false">"Seadmesisene tuvastamine pole saadaval. Android võib kõneteenuse pakkujale heli saata. Kas lubada see ühe fraasi jaoks?"</string>
+    <string name="allow" formatted="false">"Luba"</string>
+    <string name="speak_now" formatted="false">"Räägi nüüd"</string>
+    <string name="listening" formatted="false">"Salvestamine…"</string>
+    <string name="try_again" formatted="false">"Ei saanud fraasist aru. Proovi uuesti."</string>
+    <string name="allow_mic" formatted="false">"Luba juurdepääs mikrofonile."</string>
+    <string name="no_result" formatted="false">"Kõnet ei tuvastatud. Kontrollige keelepaketti või tippige tekst."</string>
+    <string name="repeat_phrase" formatted="false">"Korrake fraasi."</string>
+    <string name="type_instead" formatted="false">"Kõnetuvastus pole saadaval. Tippige selle asemel tekst."</string>
+    <string name="translating" formatted="false">"Tõlkimine…"</string>
+    <string name="tts_too_long" formatted="false">"See fraas on liiga pikk, et ette lugeda."</string>
+    <string name="check_voices" formatted="false">"Kontrollige Androidi installitud hääli."</string>
+    <string name="login_success" formatted="false">"Vastus saadud. Sisselogimise lõpetamiseks naaske rakendusse."</string>
+    <string name="login_failed" formatted="false">"Sisselogimine ebaõnnestus. Naaske rakendusse ja proovige uuesti."</string>
+    <string name="login_timeout" formatted="false">"Sisselogimine aegus. Proovi uuesti."</string>
+    <string name="code_expired" formatted="false">"Sisselogimiskood aegus. Valige konto ja logige uuesti sisse."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT konto"</string>
+    <string name="no_plan" formatted="false">"Sisse logitud ilma paketi juurdepääsuta. Lubage rakendusel kasutada teie ChatGPT-paketti."</string>
+    <string name="refresh_models" formatted="false">"Värskendage mudelite loendit."</string>
+    <string name="connect_account" formatted="false">"Ühendage rakenduse seadetes ChatGPT."</string>
+    <string name="key_unavailable" formatted="false">"Androidi võti pole saadaval. Avage seade ja proovige uuesti."</string>
+    <string name="save_failed" formatted="false">"Teie sisselogimist ei saanud sellesse seadmesse salvestada."</string>
+    <string name="invalid_response" formatted="false">"OpenAI vastust ei saanud kontrollida. Logige uuesti sisse."</string>
+    <string name="permission_denied" formatted="false">"Luba ei antud. Logige uuesti sisse või kasutage võrguühenduseta dikteerimist."</string>
+    <string name="no_models" formatted="false">"OpenAI ei tagastanud ühtegi saadaolevat mudelit. Kontrollige oma plaani kasutamise luba."</string>
+    <string name="answer_long" formatted="false">"Vastus on liiga pikk."</string>
+    <string name="refusal" formatted="false">"ChatGPT lükkas taotluse tagasi."</string>
+    <string name="answer_large" formatted="false">"Vastus on liiga suur."</string>
+    <string name="interrupted" formatted="false">"Töötlemine katkestati."</string>
+    <string name="invalid_text" formatted="false">"Vastust ei saa sisestada."</string>
+    <string name="not_finished" formatted="false">"ChatGPT ei lõpetanud töötlemist."</string>
+    <string name="incomplete" formatted="false">"Ühendus katkes. Mittetäielikku vastust ei sisestatud."</string>
+    <string name="reauthorize" formatted="false">"Logige rakenduse seadetes uuesti ChatGPT-sse sisse."</string>
+    <string name="access_denied" formatted="false">"OpenAI keelas juurdepääsu. Kontrollige lubade, piirkonna ja plaani saadavust."</string>
+    <string name="usage_limit" formatted="false">"ChatGPT limiit on täis. Avage seadetes jaotis Kasutus ja piirangud."</string>
+    <string name="openai_error" formatted="false">"OpenAI viga"</string>
+    <string name="check_account" formatted="false">"Kontrollige oma sisselogimist ja valitud mudelit."</string>
+    <string name="network_timeout" formatted="false">"Aeg läbi. Kontrollige oma Interneti-ühendust."</string>
+    <string name="no_connection" formatted="false">"OpenAI-ga ei saanud ühendust. Kontrollige oma Interneti-ühendust."</string>
+    <string name="verify_failed" formatted="false">"Vastust ei saanud kontrollida. Kontrollige kuupäeva ja kellaaega ning logige uuesti sisse."</string>
+    <string name="large_response" formatted="false">"OpenAI vastus on liiga suur."</string>
+    <string name="app_language" formatted="false">"Rakenduse keel"</string>
+    <string name="original_style" formatted="false">"Nagu räägitud"</string>
+    <string name="friendly" formatted="false">"Sõbralik"</string>
+    <string name="business" formatted="false">"Professionaalne"</string>
+    <string name="technical" formatted="false">"Tehniline"</string>
+    <string name="brief" formatted="false">"Kokkuvõtlik"</string>
+    <string name="gen_z" formatted="false">"Gen Z släng"</string>
+    <string name="no_swearing" formatted="false">"Ei mingit roppust"</string>
+    <string name="swearing" formatted="false">"Roppusega"</string>
+    <string name="why" formatted="false">"See teenus kuvab klaviatuuri kohal mikrofoni ja lisab teksti valitud väljale. Puudutage salvestamiseks. Kui redigeerimine on lubatud, suunatakse tekst ChatGPT-sse. Rakendus ei saada sõnumeid."</string>
+</resources>

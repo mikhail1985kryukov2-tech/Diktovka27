@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Uppfærslur"</string>
+    <string name="update_failed" formatted="false">"Ekki tókst að ná í GitHub. Reyndu aftur síðar."</string>
+    <string name="up_to_date" formatted="false">"Uppfært. Uppsett útgáfa"</string>
+    <string name="new_version" formatted="false">"Ný útgáfa í boði"</string>
+    <string name="release_intro" formatted="false">"Þetta opnar útgáfuna á GitHub. Settu upp APK yfir núverandi útgáfu til að halda gögnunum þínum."</string>
+    <string name="open_github" formatted="false">"Opnaðu GitHub"</string>
+    <string name="later" formatted="false">"Seinna"</string>
+    <string name="hide_version" formatted="false">"Fela þangað til í næstu útgáfu"</string>
+    <string name="update_now" formatted="false">"Uppfærsla á GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android geymsla er ekki tiltæk. Opnaðu símann þinn og reyndu aftur."</string>
+    <string name="account_connected" formatted="false">"Reikningur tengdur"</string>
+    <string name="usage_note" formatted="false">"Til að breyta og þýða texta notaðu ChatGPT áætlunargreiðsluna þína eða tiltæka inneign."</string>
+    <string name="done" formatted="false">"Búið"</string>
+    <string name="limits" formatted="false">"Takmörk"</string>
+    <string name="settings" formatted="false">"Stillingar"</string>
+    <string name="complete_login" formatted="false">"Ljúktu við að skrá þig inn í gegnum vafrann þinn innan fimm mínútna."</string>
+    <string name="cancel_login" formatted="false">"Hætta við innskráningu"</string>
+    <string name="dictation" formatted="false">"Einræði"</string>
+    <string name="conversation" formatted="false">"Samtal"</string>
+    <string name="full_required" formatted="false">"Full útgáfa krafist"</string>
+    <string name="missing_model" formatted="false">"Þessi litla uppfærsla krefst fyrirliggjandi talskráa. Settu upp allan APK af sömu eða nýrri útgáfu án þess að fjarlægja forritið."</string>
+    <string name="open_releases" formatted="false">"Skoða útgáfur"</string>
+    <string name="preparing_model" formatted="false">"Undirbýr talgreiningu..."</string>
+    <string name="model_failed" formatted="false">"Ekki tókst að setja upp tallíkanið"</string>
+    <string name="model_space" formatted="false">"Þú þarft 250 MB af lausu plássi til að taka líkanið upp."</string>
+    <string name="retry" formatted="false">"Reyndu aftur"</string>
+    <string name="mic_access" formatted="false">"Aðgangur að hljóðnema"</string>
+    <string name="mic_note" formatted="false">"Upptaka hefst þegar þú pikkar á hljóðnemann."</string>
+    <string name="grant_access" formatted="false">"Leyfa aðgang"</string>
+    <string name="voice_input" formatted="false">"Raddinntak"</string>
+    <string name="enable_note" formatted="false">"Virkjaðu Diktovka 27 í Android aðgengisstillingum. Hljóðneminn mun birtast fyrir ofan lyklaborðið."</string>
+    <string name="enable_service" formatted="false">"Virkja þjónustu"</string>
+    <string name="android_setup" formatted="false">"Android uppsetning"</string>
+    <string name="editing" formatted="false">"Textavinnsla"</string>
+    <string name="editing_note" formatted="false">"ChatGPT tekur á móti textanum til að breyta. Hljóð er áfram í símanum þínum."</string>
+    <string name="sign_in" formatted="false">"Skráðu þig inn á ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Fyrirmæli án nettengingar"</string>
+    <string name="ready" formatted="false">"Tilbúið"</string>
+    <string name="try_dictation" formatted="false">"Prófaðu einræði"</string>
+    <string name="no_edit" formatted="false">"Engin klipping"</string>
+    <string name="with_chatgpt" formatted="false">"Með ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Breyttu með ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT tekur á móti viðurkenndum texta til að breyta. Hljóð er áfram í símanum þínum."</string>
+    <string name="login" formatted="false">"Skráðu þig inn"</string>
+    <string name="cancel" formatted="false">"Hætta við"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT stíll"</string>
+    <string name="style" formatted="false">"Stíll"</string>
+    <string name="message_style" formatted="false">"Skilaboðastíll"</string>
+    <string name="vocabulary" formatted="false">"Orðaval"</string>
+    <string name="stop_recording" formatted="false">"Hættu að taka upp"</string>
+    <string name="pause_short" formatted="false">"1,5 sek. hlé"</string>
+    <string name="pause_long" formatted="false">"3 s hlé"</string>
+    <string name="manual" formatted="false">"Handvirkt"</string>
+    <string name="close" formatted="false">"Loka"</string>
+    <string name="switch_sound" formatted="false">"Skiptir um hljóð"</string>
+    <string name="accounts" formatted="false">"Reikningar"</string>
+    <string name="model" formatted="false">"Fyrirmynd"</string>
+    <string name="choose" formatted="false">"Veldu"</string>
+    <string name="loading_models" formatted="false">"Hleður módel…"</string>
+    <string name="usage" formatted="false">"Notkun og takmörk"</string>
+    <string name="test_style" formatted="false">"Prófa stíl og tengingu"</string>
+    <string name="how_to" formatted="false">"Hvernig á að nota"</string>
+    <string name="check_now" formatted="false">"Athugaðu"</string>
+    <string name="checking_updates" formatted="false">"Leitar að uppfærslum..."</string>
+    <string name="about" formatted="false">"Um"</string>
+    <string name="style_words" formatted="false">"Stíll og orðaval"</string>
+    <string name="test_cost" formatted="false">"Aðeins þetta sýnishorn verður sent til ChatGPT. Þetta notar eina beiðni úr áætluninni þinni."</string>
+    <string name="working_sample" formatted="false">"Breytir sýnishorninu..."</string>
+    <string name="manual_settings" formatted="false">"Opnaðu stillingar handvirkt."</string>
+    <string name="instructions" formatted="false">"Einræði\nBankaðu á hljóðnemann fyrir ofan lyklaborðið. Pikkaðu aftur til að stöðva eða haltu inni til að hætta við. Upptaka getur varað í allt að 30 sekúndur.\n\nHaltu í hljóðnemanum áður en þú tekur upp til að færa hann á hina hliðina.\n\nKlippingu\nEf tengingin rofnar hefurðu 15 sekúndur til að setja upprunalega textann inn. Athugaðu nöfn og númer áður en þú sendir.\n\nSamtal\nVeldu tvö tungumál. Bankaðu á hljóðnemann á hlið þess sem talar. Þýðing krefst ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Virkjaðu Diktovka 27 í Android aðgengisstillingum. Haltu núverandi lyklaborði þínu.\n\nEf Android takmarkar aðgang skaltu opna upplýsingaskjá forritsins. Leyfa takmarkaðar stillingar gætu birst í valmyndinni efst til hægri. Veittu aðeins aðgang að forritum sem þú treystir.\n\nEf hljóðneminn hverfur eftir að símanum hefur verið læst skaltu athuga sjálfvirka ræsingu, bakgrunnsvirkni og rafhlöðustillingar."</string>
+    <string name="app_info" formatted="false">"App upplýsingar"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Raddinntak og talþýðing.\n\nEinræði\nRússneska tal er þekkt í tækinu þínu. Forritið athugar einn staf sitt hvoru megin við bendilinn fyrir bil. Það sendir ekki samtalsferil þinn.\n\nSamtal\nAndroid þekkir önnur tungumál. Talgreining á netinu þarf sérstakt leyfi. Talspilun fer eftir uppsettum röddum.\n\nGögn\nAðeins núverandi texti og leiðbeiningar fara í OpenAI til að breyta eða þýða. Forritið vistar ekki hljóð eða sögu á disk. Android Keystore verndar innskráningargögn.\n\nUppfærslur\nForritið athugar GitHub fyrir nýjustu útgáfuna þegar það er opnað. Þessar athuganir innihalda ekki texta, hljóð eða innskráningargögn.\n\nTalgreining er byggð á Govorun 2 útgáfu 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 og Silero VAD. Leyfi fylgja með."</string>
+    <string name="choose_model" formatted="false">"Veldu fyrirmynd"</string>
+    <string name="saving" formatted="false">"Vistar..."</string>
+    <string name="unfinished_login" formatted="false">"Innskráningu ólokið"</string>
+    <string name="new_account" formatted="false">"Bættu við öðrum reikningi"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT reikningar"</string>
+    <string name="select_account" formatted="false">"Veldu reikning"</string>
+    <string name="login_again" formatted="false">"Skráðu þig inn aftur"</string>
+    <string name="sign_out" formatted="false">"Skráðu þig út"</string>
+    <string name="signing_out" formatted="false">"Skráir þig út..."</string>
+    <string name="signed_out" formatted="false">"Skráði þig út."</string>
+    <string name="signed_out_local" formatted="false">"Skráði þig út á þessu tæki. Athugaðu aðgang í ChatGPT stillingum."</string>
+    <string name="connecting" formatted="false">"Tengist…"</string>
+    <string name="signing_in" formatted="false">"Skráir sig inn á ChatGPT..."</string>
+    <string name="checking_access" formatted="false">"Athugar aðgang..."</string>
+    <string name="login_cancelled" formatted="false">"Hætt við innskráningu. Notaðu kerfisvafra til að skrá þig inn."</string>
+    <string name="back" formatted="false">"Til baka"</string>
+    <string name="no_mic" formatted="false">"Enginn hljóðnemi sem styður 16 kHz fannst."</string>
+    <string name="mic_busy" formatted="false">"Hljóðneminn er upptekinn eða óvirkur."</string>
+    <string name="recording" formatted="false">"Upptaka"</string>
+    <string name="recording_error" formatted="false">"Upptaka stöðvaðist óvænt. Athugaðu hljóðnemann."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Ekkert tal fannst. Athugaðu aðgang hljóðnema og reyndu aftur."</string>
+    <string name="recognizing" formatted="false">"Að þekkja tal"</string>
+    <string name="unclear" formatted="false">"Skildi ekki setninguna. Endilega endurtaktu það."</string>
+    <string name="record_failed" formatted="false">"Gat ekki tekið upp. Athugaðu aðgang að hljóðnema og bakgrunnstakmarkanir."</string>
+    <string name="recognize_failed" formatted="false">"Talgreining mistókst. Athugaðu laust pláss og endurræstu forritið."</string>
+    <string name="editing_status" formatted="false">"Klippingu"</string>
+    <string name="timeout" formatted="false">"Tími liðinn."</string>
+    <string name="editor_changed" formatted="false">"Innsláttarreiturinn eða bendillinn breyttist. Hætt við einræði."</string>
+    <string name="dictation_cancelled" formatted="false">"Hætt við einræði."</string>
+    <string name="overlay_failed" formatted="false">"Gat ekki sýnt hljóðnemann. Athugaðu aðgengisstillingar."</string>
+    <string name="start_dictation" formatted="false">"Byrjaðu á einræði. Haltu til að hreyfa þig."</string>
+    <string name="hold_cancel" formatted="false">"Haltu til að hætta við."</string>
+    <string name="start" formatted="false">"Byrjaðu"</string>
+    <string name="finishing" formatted="false">"Frágangur"</string>
+    <string name="deselect" formatted="false">"Hreinsaðu valið áður en þú segir."</string>
+    <string name="mic_permission" formatted="false">"Leyfa aðgang að hljóðnema fyrir Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Veldu innsláttarreitinn aftur."</string>
+    <string name="starting" formatted="false">"Er að byrja..."</string>
+    <string name="insert_original" formatted="false">"Settu inn án þess að breyta"</string>
+    <string name="insert_failed" formatted="false">"Forritið samþykkti ekki textann."</string>
+    <string name="test_dictation" formatted="false">"Einræðispróf"</string>
+    <string name="tap_mic" formatted="false">"Bankaðu á hljóðnemann fyrir ofan lyklaborðið"</string>
+    <string name="timed_out" formatted="false">"Tími liðinn. Reyndu aftur."</string>
+    <string name="enter_text" formatted="false">"Sláðu inn texta"</string>
+    <string name="listen" formatted="false">"Heyrðu"</string>
+    <string name="swap" formatted="false">"Skiptu um tungumál"</string>
+    <string name="clear_both" formatted="false">"Hreinsaðu báðar setningarnar"</string>
+    <string name="choose_language" formatted="false">"Veldu tungumál"</string>
+    <string name="your_phrase" formatted="false">"Þín setning"</string>
+    <string name="their_phrase" formatted="false">"Orð annars ræðumanns"</string>
+    <string name="stop" formatted="false">"Hættu"</string>
+    <string name="abort" formatted="false">"Hætta við"</string>
+    <string name="speak_language" formatted="false">"Talaðu"</string>
+    <string name="select_mic" formatted="false">"Veldu hljóðnema"</string>
+    <string name="login_translate" formatted="false">"Skráðu þig inn til að þýða"</string>
+    <string name="speaker_language" formatted="false">"Tungumál ræðumanns"</string>
+    <string name="enter_phrase" formatted="false">"Sláðu inn setningu"</string>
+    <string name="translate" formatted="false">"Þýða"</string>
+    <string name="recognizing_wait" formatted="false">"Kannast við tal..."</string>
+    <string name="record_interrupted" formatted="false">"Upptaka rofin."</string>
+    <string name="preparing" formatted="false">"Undirbýr..."</string>
+    <string name="no_recognizer" formatted="false">"Engin talgreiningarþjónusta. Sláðu inn textann í staðinn."</string>
+    <string name="recognition" formatted="false">"Talgreining"</string>
+    <string name="cloud_permission" formatted="false">"Greining í tæki er ekki tiltæk. Android gæti sent hljóð til talþjónustuveitunnar. Leyfa þetta fyrir eina setningu?"</string>
+    <string name="allow" formatted="false">"Leyfa"</string>
+    <string name="speak_now" formatted="false">"Talaðu núna"</string>
+    <string name="listening" formatted="false">"Tekur upp..."</string>
+    <string name="try_again" formatted="false">"Skildi ekki setninguna. Reyndu aftur."</string>
+    <string name="allow_mic" formatted="false">"Leyfa aðgang að hljóðnema."</string>
+    <string name="no_result" formatted="false">"Tal ekki þekkt. Athugaðu tungumálapakkann eða skrifaðu textann."</string>
+    <string name="repeat_phrase" formatted="false">"Endurtaktu setninguna."</string>
+    <string name="type_instead" formatted="false">"Talgreining ekki tiltæk. Sláðu inn textann í staðinn."</string>
+    <string name="translating" formatted="false">"Þýðir…"</string>
+    <string name="tts_too_long" formatted="false">"Þessi setning er of löng til að lesa upphátt."</string>
+    <string name="check_voices" formatted="false">"Athugaðu raddirnar sem eru uppsettar á Android."</string>
+    <string name="login_success" formatted="false">"Svar móttekið. Farðu aftur í appið til að ljúka innskráningu."</string>
+    <string name="login_failed" formatted="false">"Innskráning mistókst. Farðu aftur í appið og reyndu aftur."</string>
+    <string name="login_timeout" formatted="false">"Innskráning rann út. Reyndu aftur."</string>
+    <string name="code_expired" formatted="false">"Innskráningarkóði rann út. Veldu reikning og skráðu þig inn aftur."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT reikning"</string>
+    <string name="no_plan" formatted="false">"Innskráður án áætlunaraðgangs. Leyfðu forritinu að nota ChatGPT áætlunina þína."</string>
+    <string name="refresh_models" formatted="false">"Endurnýjaðu listann yfir módel."</string>
+    <string name="connect_account" formatted="false">"Tengdu ChatGPT í stillingum appsins."</string>
+    <string name="key_unavailable" formatted="false">"Android lykill ekki tiltækur. Opnaðu tækið þitt og reyndu aftur."</string>
+    <string name="save_failed" formatted="false">"Ekki tókst að vista innskráningu þína á þessu tæki."</string>
+    <string name="invalid_response" formatted="false">"Gat ekki staðfest OpenAI svarið. Skráðu þig inn aftur."</string>
+    <string name="permission_denied" formatted="false">"Leyfi var ekki veitt. Skráðu þig inn aftur eða notaðu ótengda uppskrift."</string>
+    <string name="no_models" formatted="false">"OpenAI skilaði engum tiltækum gerðum. Athugaðu leyfi til að nota áætlunina þína."</string>
+    <string name="answer_long" formatted="false">"Of langt svar."</string>
+    <string name="refusal" formatted="false">"ChatGPT hafnaði beiðninni."</string>
+    <string name="answer_large" formatted="false">"Of stórt svar."</string>
+    <string name="interrupted" formatted="false">"Vinnsla rofin."</string>
+    <string name="invalid_text" formatted="false">"Ekki er hægt að setja svarið inn."</string>
+    <string name="not_finished" formatted="false">"ChatGPT lauk ekki vinnslu."</string>
+    <string name="incomplete" formatted="false">"Tenging rofin. Ófullnægjandi svarið var ekki sett inn."</string>
+    <string name="reauthorize" formatted="false">"Skráðu þig aftur inn á ChatGPT í stillingum forritsins."</string>
+    <string name="access_denied" formatted="false">"OpenAI hafnaði aðgangi. Athugaðu heimildir, svæði og framboð á áætlun."</string>
+    <string name="usage_limit" formatted="false">"ChatGPT hámarki náð. Opnaðu Notkun og takmarkanir í stillingum."</string>
+    <string name="openai_error" formatted="false">"OpenAI villa"</string>
+    <string name="check_account" formatted="false">"Athugaðu innskráningu þína og valið líkan."</string>
+    <string name="network_timeout" formatted="false">"Tími liðinn. Athugaðu nettenginguna þína."</string>
+    <string name="no_connection" formatted="false">"Ekki tókst að ná í OpenAI. Athugaðu nettenginguna þína."</string>
+    <string name="verify_failed" formatted="false">"Ekki tókst að staðfesta svarið. Athugaðu dagsetningu og tíma og skráðu þig inn aftur."</string>
+    <string name="large_response" formatted="false">"OpenAI svar of stórt."</string>
+    <string name="app_language" formatted="false">"Tungumál apps"</string>
+    <string name="original_style" formatted="false">"Eins og talað er"</string>
+    <string name="friendly" formatted="false">"Vingjarnlegur"</string>
+    <string name="business" formatted="false">"Fagmaður"</string>
+    <string name="technical" formatted="false">"Tæknilegt"</string>
+    <string name="brief" formatted="false">"Hnitmiðað"</string>
+    <string name="gen_z" formatted="false">"Gen Z slangur"</string>
+    <string name="no_swearing" formatted="false">"Engin blótsyrði"</string>
+    <string name="swearing" formatted="false">"Með blótsyrðum"</string>
+    <string name="why" formatted="false">"Þessi þjónusta sýnir hljóðnema fyrir ofan lyklaborðið og setur texta inn í valinn reit. Pikkaðu til að taka upp. Þegar breyting er virkjuð fer textinn í ChatGPT. Forritið sendir ekki skilaboð."</string>
+</resources>

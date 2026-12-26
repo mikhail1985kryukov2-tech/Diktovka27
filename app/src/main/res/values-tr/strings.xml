@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Güncellemeler"</string>
+    <string name="update_failed" formatted="false">"GitHub'a ulaşılamadı. Daha sonra tekrar deneyin."</string>
+    <string name="up_to_date" formatted="false">"Güncel. Yüklü sürüm"</string>
+    <string name="new_version" formatted="false">"Yeni sürüm mevcut"</string>
+    <string name="release_intro" formatted="false">"Bu, GitHub'daki sürümü açar. Verilerinizi korumak için APK'yı mevcut sürümün üzerine yükleyin."</string>
+    <string name="open_github" formatted="false">"GitHub'u açın"</string>
+    <string name="later" formatted="false">"Daha sonra"</string>
+    <string name="hide_version" formatted="false">"Bir sonraki sürüme kadar gizle"</string>
+    <string name="update_now" formatted="false">"GitHub'da güncelleme"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android depolama alanı kullanılamıyor. Telefonunuzun kilidini açın ve tekrar deneyin."</string>
+    <string name="account_connected" formatted="false">"Hesap bağlandı"</string>
+    <string name="usage_note" formatted="false">"Metni düzenlemek ve tercüme etmek için ChatGPT planı ödeneğinizi veya mevcut kredilerinizi kullanın."</string>
+    <string name="done" formatted="false">"Bitti"</string>
+    <string name="limits" formatted="false">"Sınırlar"</string>
+    <string name="settings" formatted="false">"Ayarlar"</string>
+    <string name="complete_login" formatted="false">"Tarayıcınız üzerinden oturum açmayı beş dakika içinde tamamlayın."</string>
+    <string name="cancel_login" formatted="false">"Oturum açmayı iptal et"</string>
+    <string name="dictation" formatted="false">"Dikte"</string>
+    <string name="conversation" formatted="false">"Konuşma"</string>
+    <string name="full_required" formatted="false">"Tam sürüm gerekli"</string>
+    <string name="missing_model" formatted="false">"Bu küçük güncelleme mevcut konuşma dosyalarını gerektirir. Uygulamayı kaldırmadan aynı veya daha yeni bir sürümün tam APK'sını yükleyin."</string>
+    <string name="open_releases" formatted="false">"Sürümleri görüntüle"</string>
+    <string name="preparing_model" formatted="false">"Konuşma tanıma hazırlanıyor…"</string>
+    <string name="model_failed" formatted="false">"Konuşma modeli yüklenemedi"</string>
+    <string name="model_space" formatted="false">"Modeli paketinden çıkarmak için 250 MB boş alana ihtiyacınız var."</string>
+    <string name="retry" formatted="false">"Tekrar dene"</string>
+    <string name="mic_access" formatted="false">"Mikrofon erişimi"</string>
+    <string name="mic_note" formatted="false">"Mikrofona dokunduğunuzda kayıt başlar."</string>
+    <string name="grant_access" formatted="false">"Erişime izin ver"</string>
+    <string name="voice_input" formatted="false">"Ses girişi"</string>
+    <string name="enable_note" formatted="false">"Android erişilebilirlik ayarlarında Diktovka 27'yi etkinleştirin. Mikrofon klavyenin üzerinde görünecektir."</string>
+    <string name="enable_service" formatted="false">"Hizmeti etkinleştir"</string>
+    <string name="android_setup" formatted="false">"Android kurulumu"</string>
+    <string name="editing" formatted="false">"Metin düzenleme"</string>
+    <string name="editing_note" formatted="false">"ChatGPT düzenleme için metni alır. Ses telefonunuzda kalır."</string>
+    <string name="sign_in" formatted="false">"ChatGPT'de oturum açın"</string>
+    <string name="dictate_offline" formatted="false">"Çevrimdışı dikte et"</string>
+    <string name="ready" formatted="false">"Hazır"</string>
+    <string name="try_dictation" formatted="false">"Dikte etmeyi deneyin"</string>
+    <string name="no_edit" formatted="false">"Düzenleme yok"</string>
+    <string name="with_chatgpt" formatted="false">"ChatGPT ile"</string>
+    <string name="edit_chatgpt" formatted="false">"ChatGPT ile düzenleyin"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT, tanınan metni düzenleme için alır. Ses telefonunuzda kalır."</string>
+    <string name="login" formatted="false">"Oturum aç"</string>
+    <string name="cancel" formatted="false">"İptal"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT stili"</string>
+    <string name="style" formatted="false">"Stil"</string>
+    <string name="message_style" formatted="false">"Mesaj stili"</string>
+    <string name="vocabulary" formatted="false">"Kelime seçimi"</string>
+    <string name="stop_recording" formatted="false">"Kaydı durdur"</string>
+    <string name="pause_short" formatted="false">"1,5 saniyelik duraklama"</string>
+    <string name="pause_long" formatted="false">"3 sn duraklama"</string>
+    <string name="manual" formatted="false">"Manuel olarak"</string>
+    <string name="close" formatted="false">"Kapat"</string>
+    <string name="switch_sound" formatted="false">"Ses değiştiriliyor"</string>
+    <string name="accounts" formatted="false">"Hesaplar"</string>
+    <string name="model" formatted="false">"Modeli"</string>
+    <string name="choose" formatted="false">"Seç"</string>
+    <string name="loading_models" formatted="false">"Modeller yükleniyor…"</string>
+    <string name="usage" formatted="false">"Kullanım ve sınırlar"</string>
+    <string name="test_style" formatted="false">"Test stili ve bağlantı"</string>
+    <string name="how_to" formatted="false">"Nasıl kullanılır"</string>
+    <string name="check_now" formatted="false">"Kontrol et"</string>
+    <string name="checking_updates" formatted="false">"Güncellemeler kontrol ediliyor…"</string>
+    <string name="about" formatted="false">"Hakkında"</string>
+    <string name="style_words" formatted="false">"Stil ve kelime seçimi"</string>
+    <string name="test_cost" formatted="false">"Yalnızca bu örnek ChatGPT'ye gönderilecek. Bu, planınızdaki bir isteği kullanır."</string>
+    <string name="working_sample" formatted="false">"Örnek düzenleniyor…"</string>
+    <string name="manual_settings" formatted="false">"Ayarları manuel olarak açın."</string>
+    <string name="instructions" formatted="false">"Dikte\nKlavyenin üzerindeki mikrofona dokunun. Durdurmak için tekrar dokunun veya iptal etmek için basılı tutun. Bir kayıt 30 saniyeye kadar sürebilir.\n\nDiğer tarafa taşımak için kayıttan önce mikrofonu tutun.\n\nDüzenleme\nBağlantı kesilirse orijinal metni eklemek için 15 saniyeniz vardır. Göndermeden önce adları ve numaraları kontrol edin.\n\nKonuşma\nİki dil seçin. Konuşan kişinin yanındaki mikrofona dokunun. Çeviri ChatGPT gerektirir."</string>
+    <string name="setup_text" formatted="false">"Android erişilebilirlik ayarlarında Diktovka 27'yi etkinleştirin. Mevcut klavyenizi koruyun.\n\nAndroid erişimi kısıtlıyorsa uygulama bilgisi ekranını açın. Sağ üst menüde Kısıtlanmış ayarlara izin ver seçeneği görünebilir. Yalnızca güvendiğiniz uygulamalara erişim izni verin.\n\nTelefonu kilitledikten sonra mikrofon kaybolursa otomatik başlatmayı, arka plan etkinliğini ve pil ayarlarını kontrol edin."</string>
+    <string name="app_info" formatted="false">"Uygulama bilgisi"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Ses girişi ve konuşma çevirisi.\n\nDikte\nCihazınızda Rusça konuşma tanınır. Uygulama, boşluk için imlecin her iki tarafındaki bir karakteri kontrol eder. Konuşma geçmişinizi göndermez.\n\nKonuşma\nAndroid diğer dilleri tanır. Çevrimiçi konuşma tanıma ayrı bir izin gerektirir. Konuşmanın oynatılması, kurulu seslere bağlıdır.\n\nVeri\nYalnızca mevcut metin ve talimatlar düzenleme veya çeviri için OpenAI'ye gider. Uygulama sesi veya geçmişi diske kaydetmez. Android Anahtar Deposu oturum açma verilerini korur.\n\nGüncellemeler\nUygulama, açıldığında en son sürüm için GitHub'u kontrol eder. Bu kontroller metin, ses veya oturum açma verilerini içermez.\n\nKonuşma tanıma, Govorun 2 sürüm 2.3.2'ye dayanmaktadır, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 ve Silero VAD. Lisanslar dahildir."</string>
+    <string name="choose_model" formatted="false">"Bir model seçin"</string>
+    <string name="saving" formatted="false">"Kaydediliyor…"</string>
+    <string name="unfinished_login" formatted="false">"Oturum açma işlemi tamamlanmadı"</string>
+    <string name="new_account" formatted="false">"Başka bir hesap ekle"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT hesapları"</string>
+    <string name="select_account" formatted="false">"Hesap seçin"</string>
+    <string name="login_again" formatted="false">"Tekrar oturum açın"</string>
+    <string name="sign_out" formatted="false">"Oturumu kapat"</string>
+    <string name="signing_out" formatted="false">"Oturum kapatılıyor…"</string>
+    <string name="signed_out" formatted="false">"Oturumu kapattım."</string>
+    <string name="signed_out_local" formatted="false">"Bu cihazda oturum kapatıldı. ChatGPT ayarlarında erişimi kontrol edin."</string>
+    <string name="connecting" formatted="false">"Bağlanıyor…"</string>
+    <string name="signing_in" formatted="false">"ChatGPT'de oturum açılıyor…"</string>
+    <string name="checking_access" formatted="false">"Erişim kontrol ediliyor…"</string>
+    <string name="login_cancelled" formatted="false">"Oturum açma işlemi iptal edildi. Oturum açmak için bir sistem tarayıcısı kullanın."</string>
+    <string name="back" formatted="false">"Geri"</string>
+    <string name="no_mic" formatted="false">"16 kHz'i destekleyen mikrofon bulunamadı."</string>
+    <string name="mic_busy" formatted="false">"Mikrofon meşgul veya devre dışı."</string>
+    <string name="recording" formatted="false">"Kayıt"</string>
+    <string name="recording_error" formatted="false">"Kayıt beklenmedik bir şekilde durduruldu. Mikrofonu kontrol edin."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Konuşma algılanmadı. Mikrofon erişimini kontrol edip tekrar deneyin."</string>
+    <string name="recognizing" formatted="false">"Konuşmayı tanıma"</string>
+    <string name="unclear" formatted="false">"İfade anlaşılamadı. Lütfen tekrarlayın."</string>
+    <string name="record_failed" formatted="false">"Kayıt yapılamadı. Mikrofon erişimini ve arka plan kısıtlamalarını kontrol edin."</string>
+    <string name="recognize_failed" formatted="false">"Konuşma tanıma başarısız oldu. Boş alanı kontrol edin ve uygulamayı yeniden başlatın."</string>
+    <string name="editing_status" formatted="false">"Düzenleme"</string>
+    <string name="timeout" formatted="false">"Zaman aşımına uğradı."</string>
+    <string name="editor_changed" formatted="false">"Giriş alanı veya imleç değişti. Dikte iptal edildi."</string>
+    <string name="dictation_cancelled" formatted="false">"Dikte iptal edildi."</string>
+    <string name="overlay_failed" formatted="false">"Mikrofon gösterilemedi. Erişilebilirlik ayarlarını kontrol edin."</string>
+    <string name="start_dictation" formatted="false">"Dikteyi başlat. Taşımak için basılı tutun."</string>
+    <string name="hold_cancel" formatted="false">"İptal etmek için basılı tutun."</string>
+    <string name="start" formatted="false">"Başlat"</string>
+    <string name="finishing" formatted="false">"Bitirme"</string>
+    <string name="deselect" formatted="false">"Dikte etmeden önce seçimi temizleyin."</string>
+    <string name="mic_permission" formatted="false">"Diktovka 27 için mikrofon erişimine izin verin."</string>
+    <string name="select_again" formatted="false">"Giriş alanını tekrar seçin."</string>
+    <string name="starting" formatted="false">"Başlıyor…"</string>
+    <string name="insert_original" formatted="false">"Düzenlemeden ekle"</string>
+    <string name="insert_failed" formatted="false">"Uygulama metni kabul etmedi."</string>
+    <string name="test_dictation" formatted="false">"Dikte testi"</string>
+    <string name="tap_mic" formatted="false">"Klavyenin üzerindeki mikrofona dokunun"</string>
+    <string name="timed_out" formatted="false">"Zaman aşımına uğradı. Tekrar deneyin."</string>
+    <string name="enter_text" formatted="false">"Metni yazın"</string>
+    <string name="listen" formatted="false">"Dinle"</string>
+    <string name="swap" formatted="false">"Dilleri değiştir"</string>
+    <string name="clear_both" formatted="false">"Her iki ifadeyi de temizle"</string>
+    <string name="choose_language" formatted="false">"Dil seçin"</string>
+    <string name="your_phrase" formatted="false">"İfadeniz"</string>
+    <string name="their_phrase" formatted="false">"Diğer konuşmacının ifadesi"</string>
+    <string name="stop" formatted="false">"Durdur"</string>
+    <string name="abort" formatted="false">"İptal"</string>
+    <string name="speak_language" formatted="false">"Konuş"</string>
+    <string name="select_mic" formatted="false">"Bir mikrofon seçin"</string>
+    <string name="login_translate" formatted="false">"Çevirmek için oturum açın"</string>
+    <string name="speaker_language" formatted="false">"Konuşmacının dili"</string>
+    <string name="enter_phrase" formatted="false">"Bir ifade girin"</string>
+    <string name="translate" formatted="false">"Çevir"</string>
+    <string name="recognizing_wait" formatted="false">"Konuşmayı tanımak…"</string>
+    <string name="record_interrupted" formatted="false">"Kayıt kesildi."</string>
+    <string name="preparing" formatted="false">"Hazırlanıyor…"</string>
+    <string name="no_recognizer" formatted="false">"Konuşma tanıma hizmeti yok. Bunun yerine metni yazın."</string>
+    <string name="recognition" formatted="false">"Konuşma tanıma"</string>
+    <string name="cloud_permission" formatted="false">"Cihaz üzerinde tanıma kullanılamıyor. Android, konuşma servis sağlayıcısına ses gönderebilir. Buna bir cümle için izin verilsin mi?"</string>
+    <string name="allow" formatted="false">"İzin ver"</string>
+    <string name="speak_now" formatted="false">"Şimdi konuş"</string>
+    <string name="listening" formatted="false">"Kaydediliyor…"</string>
+    <string name="try_again" formatted="false">"İfade anlaşılamadı. Tekrar deneyin."</string>
+    <string name="allow_mic" formatted="false">"Mikrofon erişimine izin ver."</string>
+    <string name="no_result" formatted="false">"Konuşma tanınmadı. Dil paketini kontrol edin veya metni yazın."</string>
+    <string name="repeat_phrase" formatted="false">"İfadeyi tekrarlayın."</string>
+    <string name="type_instead" formatted="false">"Konuşma tanıma kullanılamıyor. Bunun yerine metni yazın."</string>
+    <string name="translating" formatted="false">"Çeviriliyor…"</string>
+    <string name="tts_too_long" formatted="false">"Bu cümle yüksek sesle okunamayacak kadar uzun."</string>
+    <string name="check_voices" formatted="false">"Android'de yüklü sesleri kontrol edin."</string>
+    <string name="login_success" formatted="false">"Yanıt alındı. Oturum açmayı tamamlamak için uygulamaya dönün."</string>
+    <string name="login_failed" formatted="false">"Oturum açma başarısız oldu. Uygulamaya dönüp tekrar deneyin."</string>
+    <string name="login_timeout" formatted="false">"Oturum açma zaman aşımına uğradı. Tekrar deneyin."</string>
+    <string name="code_expired" formatted="false">"Oturum açma kodunun süresi doldu. Bir hesap seçin ve tekrar oturum açın."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT hesabı"</string>
+    <string name="no_plan" formatted="false">"Plan erişimi olmadan oturum açıldı. Uygulamanın ChatGPT planınızı kullanmasına izin verin."</string>
+    <string name="refresh_models" formatted="false">"Model listesini yenileyin."</string>
+    <string name="connect_account" formatted="false">"Uygulama ayarlarında ChatGPT'yi bağlayın."</string>
+    <string name="key_unavailable" formatted="false">"Android anahtarı kullanılamıyor. Cihazınızın kilidini açın ve tekrar deneyin."</string>
+    <string name="save_failed" formatted="false">"Oturum açma bilgileriniz bu cihaza kaydedilemedi."</string>
+    <string name="invalid_response" formatted="false">"OpenAI yanıtı doğrulanamadı. Tekrar oturum açın."</string>
+    <string name="permission_denied" formatted="false">"İzin verilmedi. Tekrar oturum açın veya çevrimdışı dikteyi kullanın."</string>
+    <string name="no_models" formatted="false">"OpenAI mevcut model döndürmedi. Planınızı kullanma iznini kontrol edin."</string>
+    <string name="answer_long" formatted="false">"Yanıt çok uzun."</string>
+    <string name="refusal" formatted="false">"ChatGPT isteği reddetti."</string>
+    <string name="answer_large" formatted="false">"Yanıt çok büyük."</string>
+    <string name="interrupted" formatted="false">"İşleme kesintiye uğradı."</string>
+    <string name="invalid_text" formatted="false">"Yanıt eklenemiyor."</string>
+    <string name="not_finished" formatted="false">"ChatGPT'nin işlenmesi tamamlanmadı."</string>
+    <string name="incomplete" formatted="false">"Bağlantı kesildi. Eksik yanıt eklenmedi."</string>
+    <string name="reauthorize" formatted="false">"Uygulama ayarlarında ChatGPT'de tekrar oturum açın."</string>
+    <string name="access_denied" formatted="false">"OpenAI erişimi reddetti. İzinleri, bölgeyi ve plan kullanılabilirliğini kontrol edin."</string>
+    <string name="usage_limit" formatted="false">"ChatGPT sınırına ulaşıldı. Ayarlarda Kullanım ve sınırlar'ı açın."</string>
+    <string name="openai_error" formatted="false">"OpenAI hatası"</string>
+    <string name="check_account" formatted="false">"Oturum açma bilgilerinizi ve seçilen modeli kontrol edin."</string>
+    <string name="network_timeout" formatted="false">"Zaman aşımına uğradı. İnternet bağlantınızı kontrol edin."</string>
+    <string name="no_connection" formatted="false">"OpenAI'ye ulaşılamadı. İnternet bağlantınızı kontrol edin."</string>
+    <string name="verify_failed" formatted="false">"Yanıt doğrulanamadı. Tarih ve saati kontrol edip tekrar oturum açın."</string>
+    <string name="large_response" formatted="false">"OpenAI yanıtı çok büyük."</string>
+    <string name="app_language" formatted="false">"Uygulama dili"</string>
+    <string name="original_style" formatted="false">"Söylendiği gibi"</string>
+    <string name="friendly" formatted="false">"Dost canlısı"</string>
+    <string name="business" formatted="false">"Profesyonel"</string>
+    <string name="technical" formatted="false">"Teknik"</string>
+    <string name="brief" formatted="false">"Kısa"</string>
+    <string name="gen_z" formatted="false">"Z kuşağı argosu"</string>
+    <string name="no_swearing" formatted="false">"Küfür yok"</string>
+    <string name="swearing" formatted="false">"Küfür ile"</string>
+    <string name="why" formatted="false">"Bu hizmet, klavyenin üzerinde bir mikrofon gösterir ve seçilen alana metin ekler. Kaydetmek için dokunun. Düzenleme etkinleştirildiğinde metin ChatGPT'ye gider. Uygulama mesaj göndermiyor."</string>
+</resources>

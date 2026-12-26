@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Uppdateringar"</string>
+    <string name="update_failed" formatted="false">"Det gick inte att nå GitHub. Försök igen senare."</string>
+    <string name="up_to_date" formatted="false">"Upp till datum. Installerad version"</string>
+    <string name="new_version" formatted="false">"Ny version tillgänglig"</string>
+    <string name="release_intro" formatted="false">"Detta öppnar releasen på GitHub. Installera APK-filen över den aktuella versionen för att behålla dina data."</string>
+    <string name="open_github" formatted="false">"Öppna GitHub"</string>
+    <string name="later" formatted="false">"Senare"</string>
+    <string name="hide_version" formatted="false">"Göm till nästa version"</string>
+    <string name="update_now" formatted="false">"Uppdatering på GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android-lagring är inte tillgängligt. Lås upp telefonen och försök igen."</string>
+    <string name="account_connected" formatted="false">"Konto anslutet"</string>
+    <string name="usage_note" formatted="false">"Redigera och översätta text använd din ChatGPT-planersättning eller tillgängliga krediter."</string>
+    <string name="done" formatted="false">"Klart"</string>
+    <string name="limits" formatted="false">"Gränser"</string>
+    <string name="settings" formatted="false">"Inställningar"</string>
+    <string name="complete_login" formatted="false">"Slutför inloggningen via din webbläsare inom fem minuter."</string>
+    <string name="cancel_login" formatted="false">"Avbryt inloggning"</string>
+    <string name="dictation" formatted="false">"Diktering"</string>
+    <string name="conversation" formatted="false">"Konversation"</string>
+    <string name="full_required" formatted="false">"Full version krävs"</string>
+    <string name="missing_model" formatted="false">"Denna lilla uppdatering kräver befintliga talfiler. Installera hela APK-filen av samma eller en nyare version utan att avinstallera appen."</string>
+    <string name="open_releases" formatted="false">"Visa releaser"</string>
+    <string name="preparing_model" formatted="false">"Förbereder taligenkänning..."</string>
+    <string name="model_failed" formatted="false">"Det gick inte att installera talmodellen"</string>
+    <string name="model_space" formatted="false">"Du behöver 250 MB ledigt utrymme för att packa upp modellen."</string>
+    <string name="retry" formatted="false">"Försök igen"</string>
+    <string name="mic_access" formatted="false">"Mikrofonåtkomst"</string>
+    <string name="mic_note" formatted="false">"Inspelningen startar när du trycker på mikrofonen."</string>
+    <string name="grant_access" formatted="false">"Tillåt åtkomst"</string>
+    <string name="voice_input" formatted="false">"Röstinmatning"</string>
+    <string name="enable_note" formatted="false">"Aktivera Diktovka 27 i Androids tillgänglighetsinställningar. Mikrofonen visas ovanför tangentbordet."</string>
+    <string name="enable_service" formatted="false">"Aktivera tjänsten"</string>
+    <string name="android_setup" formatted="false">"Android-inställning"</string>
+    <string name="editing" formatted="false">"Textredigering"</string>
+    <string name="editing_note" formatted="false">"ChatGPT tar emot texten för redigering. Ljudet stannar kvar på din telefon."</string>
+    <string name="sign_in" formatted="false">"Logga in på ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Diktera offline"</string>
+    <string name="ready" formatted="false">"Klar"</string>
+    <string name="try_dictation" formatted="false">"Prova diktering"</string>
+    <string name="no_edit" formatted="false">"Ingen redigering"</string>
+    <string name="with_chatgpt" formatted="false">"Med ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Redigera med ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT tar emot den igenkända texten för redigering. Ljudet stannar kvar på din telefon."</string>
+    <string name="login" formatted="false">"Logga in"</string>
+    <string name="cancel" formatted="false">"Avbryt"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT-stil"</string>
+    <string name="style" formatted="false">"Stil"</string>
+    <string name="message_style" formatted="false">"Meddelande stil"</string>
+    <string name="vocabulary" formatted="false">"Ordval"</string>
+    <string name="stop_recording" formatted="false">"Sluta spela in"</string>
+    <string name="pause_short" formatted="false">"1,5 s paus"</string>
+    <string name="pause_long" formatted="false">"3 s paus"</string>
+    <string name="manual" formatted="false">"Manuellt"</string>
+    <string name="close" formatted="false">"Stäng"</string>
+    <string name="switch_sound" formatted="false">"Växla ljud"</string>
+    <string name="accounts" formatted="false">"konton"</string>
+    <string name="model" formatted="false">"Modell"</string>
+    <string name="choose" formatted="false">"Välj"</string>
+    <string name="loading_models" formatted="false">"Laddar modeller..."</string>
+    <string name="usage" formatted="false">"Användning och gränser"</string>
+    <string name="test_style" formatted="false">"Testa stil och anslutning"</string>
+    <string name="how_to" formatted="false">"Hur man använder"</string>
+    <string name="check_now" formatted="false">"Kontrollera"</string>
+    <string name="checking_updates" formatted="false">"Söker efter uppdateringar..."</string>
+    <string name="about" formatted="false">"Om"</string>
+    <string name="style_words" formatted="false">"Stil och ordval"</string>
+    <string name="test_cost" formatted="false">"Endast detta prov kommer att skickas till ChatGPT. Detta använder en begäran från din plan."</string>
+    <string name="working_sample" formatted="false">"Redigerar provet..."</string>
+    <string name="manual_settings" formatted="false">"Öppna inställningarna manuellt."</string>
+    <string name="instructions" formatted="false">"Diktering\nTryck på mikrofonen ovanför tangentbordet. Tryck igen för att stoppa eller håll ned för att avbryta. En inspelning kan ta upp till 30 sekunder.\n\nHåll i mikrofonen innan du spelar in för att flytta den till andra sidan.\n\nRedigering\nOm anslutningen avbryts har du 15 sekunder på dig att infoga originaltexten. Kontrollera namn och nummer innan du skickar.\n\nKonversation\nVälj två språk. Tryck på mikrofonen på sidan av personen som talar. Översättning kräver ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Aktivera Diktovka 27 i Androids tillgänglighetsinställningar. Behåll ditt nuvarande tangentbord.\n\nOm Android begränsar åtkomsten öppnar du informationsskärmen för appen. Tillåt begränsade inställningar kan visas i den övre högra menyn. Ge bara åtkomst till appar du litar på.\n\nOm mikrofonen försvinner efter att du har låst telefonen, kontrollera automatisk start, bakgrundsaktivitet och batteriinställningar."</string>
+    <string name="app_info" formatted="false">"App info"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Röstinmatning och talöversättning.\n\nDiktering\nRyska tal känns igen på din enhet. Appen kontrollerar ett tecken på vardera sidan av markören för mellanrum. Den skickar inte din konversationshistorik.\n\nKonversation\nAndroid känner igen andra språk. Taligenkänning online kräver separat tillstånd. Taluppspelning beror på installerade röster.\n\nData\nEndast den aktuella texten och instruktionerna går till OpenAI för redigering eller översättning. Appen sparar inte ljud eller historik på disken. Android Keystore skyddar inloggningsdata.\n\nUppdateringar\nAppen kontrollerar GitHub för den senaste versionen när den öppnas. Dessa kontroller inkluderar inte text, ljud eller inloggningsdata.\n\nTaligenkänning baseras på Govorun 2 version 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 och Silero VAD. Licenser ingår."</string>
+    <string name="choose_model" formatted="false">"Välj en modell"</string>
+    <string name="saving" formatted="false">"Sparar..."</string>
+    <string name="unfinished_login" formatted="false">"Inloggning ofullständig"</string>
+    <string name="new_account" formatted="false">"Lägg till ett annat konto"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT-konton"</string>
+    <string name="select_account" formatted="false">"Välj konto"</string>
+    <string name="login_again" formatted="false">"Logga in igen"</string>
+    <string name="sign_out" formatted="false">"Logga ut"</string>
+    <string name="signing_out" formatted="false">"Loggar ut..."</string>
+    <string name="signed_out" formatted="false">"Utloggad."</string>
+    <string name="signed_out_local" formatted="false">"Utloggad på den här enheten. Kontrollera åtkomsten i ChatGPT-inställningarna."</string>
+    <string name="connecting" formatted="false">"Ansluter..."</string>
+    <string name="signing_in" formatted="false">"Loggar in på ChatGPT..."</string>
+    <string name="checking_access" formatted="false">"Kontrollerar åtkomst..."</string>
+    <string name="login_cancelled" formatted="false">"Inloggningen avbröts. Använd en systemwebbläsare för att logga in."</string>
+    <string name="back" formatted="false">"Tillbaka"</string>
+    <string name="no_mic" formatted="false">"Ingen mikrofon som stöder 16 kHz hittades."</string>
+    <string name="mic_busy" formatted="false">"Mikrofonen är upptagen eller avaktiverad."</string>
+    <string name="recording" formatted="false">"Inspelning"</string>
+    <string name="recording_error" formatted="false">"Inspelningen avbröts oväntat. Kontrollera mikrofonen."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Inget tal upptäckt. Kontrollera mikrofonåtkomsten och försök igen."</string>
+    <string name="recognizing" formatted="false">"Att känna igen tal"</string>
+    <string name="unclear" formatted="false">"Kunde inte förstå frasen. Vänligen upprepa det."</string>
+    <string name="record_failed" formatted="false">"Kunde inte spela in. Kontrollera mikrofonåtkomst och bakgrundsbegränsningar."</string>
+    <string name="recognize_failed" formatted="false">"Taligenkänning misslyckades. Kontrollera ledigt utrymme och starta om appen."</string>
+    <string name="editing_status" formatted="false">"Redigering"</string>
+    <string name="timeout" formatted="false">"Timeout."</string>
+    <string name="editor_changed" formatted="false">"Inmatningsfältet eller markören ändrades. Dikteringen avbröts."</string>
+    <string name="dictation_cancelled" formatted="false">"Dikteringen avbröts."</string>
+    <string name="overlay_failed" formatted="false">"Det gick inte att visa mikrofonen. Kontrollera tillgänglighetsinställningarna."</string>
+    <string name="start_dictation" formatted="false">"Börja diktering. Håll för att flytta."</string>
+    <string name="hold_cancel" formatted="false">"Håll ned för att avbryta."</string>
+    <string name="start" formatted="false">"Starta"</string>
+    <string name="finishing" formatted="false">"Efterbehandling"</string>
+    <string name="deselect" formatted="false">"Rensa markeringen innan du dikterar."</string>
+    <string name="mic_permission" formatted="false">"Tillåt mikrofonåtkomst för Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Välj inmatningsfältet igen."</string>
+    <string name="starting" formatted="false">"Börjar..."</string>
+    <string name="insert_original" formatted="false">"Infoga utan redigering"</string>
+    <string name="insert_failed" formatted="false">"Appen accepterade inte texten."</string>
+    <string name="test_dictation" formatted="false">"Diktationsprov"</string>
+    <string name="tap_mic" formatted="false">"Tryck på mikrofonen ovanför tangentbordet"</string>
+    <string name="timed_out" formatted="false">"Timeout. Försök igen."</string>
+    <string name="enter_text" formatted="false">"Skriv text"</string>
+    <string name="listen" formatted="false">"Lyssna"</string>
+    <string name="swap" formatted="false">"Byt språk"</string>
+    <string name="clear_both" formatted="false">"Rensa båda fraserna"</string>
+    <string name="choose_language" formatted="false">"Välj språk"</string>
+    <string name="your_phrase" formatted="false">"Din fras"</string>
+    <string name="their_phrase" formatted="false">"Andra talares fras"</string>
+    <string name="stop" formatted="false">"Sluta"</string>
+    <string name="abort" formatted="false">"Avbryt"</string>
+    <string name="speak_language" formatted="false">"Tala"</string>
+    <string name="select_mic" formatted="false">"Välj en mikrofon"</string>
+    <string name="login_translate" formatted="false">"Logga in för att översätta"</string>
+    <string name="speaker_language" formatted="false">"Talarens språk"</string>
+    <string name="enter_phrase" formatted="false">"Ange en fras"</string>
+    <string name="translate" formatted="false">"Översätt"</string>
+    <string name="recognizing_wait" formatted="false">"Känner igen tal..."</string>
+    <string name="record_interrupted" formatted="false">"Inspelningen avbröts."</string>
+    <string name="preparing" formatted="false">"Förbereder..."</string>
+    <string name="no_recognizer" formatted="false">"Ingen taligenkänningstjänst. Skriv texten istället."</string>
+    <string name="recognition" formatted="false">"Taligenkänning"</string>
+    <string name="cloud_permission" formatted="false">"Identifiering på enheten är inte tillgänglig. Android kan skicka ljud till taltjänstleverantören. Tillåta detta för en fras?"</string>
+    <string name="allow" formatted="false">"Tillåt"</string>
+    <string name="speak_now" formatted="false">"Tala nu"</string>
+    <string name="listening" formatted="false">"Spelar in..."</string>
+    <string name="try_again" formatted="false">"Kunde inte förstå frasen. Försök igen."</string>
+    <string name="allow_mic" formatted="false">"Tillåt mikrofonåtkomst."</string>
+    <string name="no_result" formatted="false">"Talet känns inte igen. Kontrollera språkpaketet eller skriv in texten."</string>
+    <string name="repeat_phrase" formatted="false">"Upprepa frasen."</string>
+    <string name="type_instead" formatted="false">"Taligenkänning inte tillgänglig. Skriv texten istället."</string>
+    <string name="translating" formatted="false">"Översätter..."</string>
+    <string name="tts_too_long" formatted="false">"Den här frasen är för lång för att läsas upp."</string>
+    <string name="check_voices" formatted="false">"Kontrollera rösterna installerade på Android."</string>
+    <string name="login_success" formatted="false">"Svar mottaget. Gå tillbaka till appen för att slutföra inloggningen."</string>
+    <string name="login_failed" formatted="false">"Inloggningen misslyckades. Återgå till appen och försök igen."</string>
+    <string name="login_timeout" formatted="false">"Timeout för inloggningen. Försök igen."</string>
+    <string name="code_expired" formatted="false">"Inloggningskoden har upphört att gälla. Välj ett konto och logga in igen."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT-konto"</string>
+    <string name="no_plan" formatted="false">"Inloggad utan planåtkomst. Tillåt appen att använda din ChatGPT-plan."</string>
+    <string name="refresh_models" formatted="false">"Uppdatera listan över modeller."</string>
+    <string name="connect_account" formatted="false">"Anslut ChatGPT i appinställningarna."</string>
+    <string name="key_unavailable" formatted="false">"Android-nyckeln är inte tillgänglig. Lås upp enheten och försök igen."</string>
+    <string name="save_failed" formatted="false">"Det gick inte att spara din inloggning på den här enheten."</string>
+    <string name="invalid_response" formatted="false">"Det gick inte att verifiera OpenAI-svaret. Logga in igen."</string>
+    <string name="permission_denied" formatted="false">"Tillstånd gavs inte. Logga in igen eller använd offlinediktering."</string>
+    <string name="no_models" formatted="false">"OpenAI returnerade inga tillgängliga modeller. Kontrollera behörigheten att använda din plan."</string>
+    <string name="answer_long" formatted="false">"Svaret är för långt."</string>
+    <string name="refusal" formatted="false">"ChatGPT avvisade begäran."</string>
+    <string name="answer_large" formatted="false">"Svaret är för stort."</string>
+    <string name="interrupted" formatted="false">"Bearbetningen avbröts."</string>
+    <string name="invalid_text" formatted="false">"Svaret kan inte infogas."</string>
+    <string name="not_finished" formatted="false">"ChatGPT avslutade inte bearbetningen."</string>
+    <string name="incomplete" formatted="false">"Anslutning förlorad. Det ofullständiga svaret infogades inte."</string>
+    <string name="reauthorize" formatted="false">"Logga in på ChatGPT igen i appinställningarna."</string>
+    <string name="access_denied" formatted="false">"OpenAI nekad åtkomst. Kontrollera behörigheter, region och plan tillgänglighet."</string>
+    <string name="usage_limit" formatted="false">"ChatGPT-gränsen nådd. Öppna Användning och gränser i inställningarna."</string>
+    <string name="openai_error" formatted="false">"OpenAI-fel"</string>
+    <string name="check_account" formatted="false">"Kontrollera din inloggning och vald modell."</string>
+    <string name="network_timeout" formatted="false">"Timeout. Kontrollera din internetanslutning."</string>
+    <string name="no_connection" formatted="false">"Kunde inte nå OpenAI. Kontrollera din internetanslutning."</string>
+    <string name="verify_failed" formatted="false">"Det gick inte att verifiera svaret. Kontrollera datum och tid och logga in igen."</string>
+    <string name="large_response" formatted="false">"OpenAI-svaret är för stort."</string>
+    <string name="app_language" formatted="false">"Appens språk"</string>
+    <string name="original_style" formatted="false">"Som sagt"</string>
+    <string name="friendly" formatted="false">"Vänlig"</string>
+    <string name="business" formatted="false">"Professionell"</string>
+    <string name="technical" formatted="false">"Tekniska"</string>
+    <string name="brief" formatted="false">"Kortfattad"</string>
+    <string name="gen_z" formatted="false">"Gen Z slang"</string>
+    <string name="no_swearing" formatted="false">"Inga svordomar"</string>
+    <string name="swearing" formatted="false">"Med svordomar"</string>
+    <string name="why" formatted="false">"Den här tjänsten visar en mikrofon ovanför tangentbordet och infogar text i det valda fältet. Tryck för att spela in. När redigering är aktiverad går texten till ChatGPT. Appen skickar inga meddelanden."</string>
+</resources>

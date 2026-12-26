@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"อัพเดท"</string>
+    <string name="update_failed" formatted="false">"ไม่สามารถเข้าถึง GitHub ลองอีกครั้งในภายหลัง"</string>
+    <string name="up_to_date" formatted="false">"ถึงวันที่ เวอร์ชันที่ติดตั้ง"</string>
+    <string name="new_version" formatted="false">"มีเวอร์ชันใหม่แล้ว"</string>
+    <string name="release_intro" formatted="false">"นี่เป็นการเปิดการเปิดตัวบน GitHub ติดตั้ง APK บนเวอร์ชันปัจจุบันเพื่อเก็บข้อมูลของคุณ"</string>
+    <string name="open_github" formatted="false">"เปิด GitHub"</string>
+    <string name="later" formatted="false">"ต่อมา"</string>
+    <string name="hide_version" formatted="false">"ซ่อนไว้จนกว่าจะถึงเวอร์ชั่นถัดไป"</string>
+    <string name="update_now" formatted="false">"อัปเดตบน GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"ที่เก็บข้อมูล Android ไม่พร้อมใช้งาน ปลดล็อคโทรศัพท์ของคุณแล้วลองอีกครั้ง"</string>
+    <string name="account_connected" formatted="false">"เชื่อมต่อบัญชีแล้ว"</string>
+    <string name="usage_note" formatted="false">"การแก้ไขและการแปลข้อความใช้แผน ChatGPT ของคุณหรือเครดิตที่มีอยู่"</string>
+    <string name="done" formatted="false">"เสร็จแล้ว"</string>
+    <string name="limits" formatted="false">"ขีดจำกัด"</string>
+    <string name="settings" formatted="false">"การตั้งค่า"</string>
+    <string name="complete_login" formatted="false">"ลงชื่อเข้าใช้ผ่านเบราว์เซอร์ของคุณให้เสร็จสิ้นภายในห้านาที"</string>
+    <string name="cancel_login" formatted="false">"ยกเลิกการลงชื่อเข้าใช้"</string>
+    <string name="dictation" formatted="false">"การเขียนตามคำบอก"</string>
+    <string name="conversation" formatted="false">"การสนทนา"</string>
+    <string name="full_required" formatted="false">"จำเป็นต้องมีเวอร์ชันเต็ม"</string>
+    <string name="missing_model" formatted="false">"การอัปเดตขนาดเล็กนี้จำเป็นต้องมีไฟล์เสียงพูดที่มีอยู่ ติดตั้ง APK แบบเต็มของเวอร์ชันเดียวกันหรือใหม่กว่าโดยไม่ต้องถอนการติดตั้งแอป"</string>
+    <string name="open_releases" formatted="false">"ดูข่าวประชาสัมพันธ์"</string>
+    <string name="preparing_model" formatted="false">"กำลังเตรียมการรู้จำคำพูด..."</string>
+    <string name="model_failed" formatted="false">"ไม่สามารถติดตั้งโมเดลคำพูดได้"</string>
+    <string name="model_space" formatted="false">"คุณต้องมีพื้นที่ว่าง 250 MB เพื่อแกะโมเดล"</string>
+    <string name="retry" formatted="false">"ลองอีกครั้ง"</string>
+    <string name="mic_access" formatted="false">"การเข้าถึงไมโครโฟน"</string>
+    <string name="mic_note" formatted="false">"การบันทึกจะเริ่มขึ้นเมื่อคุณแตะไมโครโฟน"</string>
+    <string name="grant_access" formatted="false">"อนุญาตให้เข้าถึง"</string>
+    <string name="voice_input" formatted="false">"การป้อนข้อมูลด้วยเสียง"</string>
+    <string name="enable_note" formatted="false">"เปิดใช้งาน Diktovka 27 ในการตั้งค่าการเข้าถึงของ Android ไมโครโฟนจะปรากฏเหนือแป้นพิมพ์"</string>
+    <string name="enable_service" formatted="false">"เปิดใช้บริการ"</string>
+    <string name="android_setup" formatted="false">"การตั้งค่า Android"</string>
+    <string name="editing" formatted="false">"การแก้ไขข้อความ"</string>
+    <string name="editing_note" formatted="false">"ChatGPT รับข้อความสำหรับการแก้ไข เสียงจะยังคงอยู่ในโทรศัพท์ของคุณ"</string>
+    <string name="sign_in" formatted="false">"ลงชื่อเข้าใช้ ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"เขียนตามคำบอกออฟไลน์"</string>
+    <string name="ready" formatted="false">"พร้อม"</string>
+    <string name="try_dictation" formatted="false">"ลองเขียนตามคำบอก"</string>
+    <string name="no_edit" formatted="false">"ไม่มีการแก้ไข"</string>
+    <string name="with_chatgpt" formatted="false">"ด้วย ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"แก้ไขด้วย ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT ได้รับข้อความที่รู้จักสำหรับการแก้ไข เสียงจะยังคงอยู่ในโทรศัพท์ของคุณ"</string>
+    <string name="login" formatted="false">"เข้าสู่ระบบ"</string>
+    <string name="cancel" formatted="false">"ยกเลิก"</string>
+    <string name="chatgpt_style" formatted="false">"สไตล์ ChatGPT"</string>
+    <string name="style" formatted="false">"สไตล์"</string>
+    <string name="message_style" formatted="false">"สไตล์ข้อความ"</string>
+    <string name="vocabulary" formatted="false">"การเลือกคำ"</string>
+    <string name="stop_recording" formatted="false">"หยุดการบันทึก"</string>
+    <string name="pause_short" formatted="false">"หยุดชั่วคราว 1.5 วินาที"</string>
+    <string name="pause_long" formatted="false">"หยุดชั่วคราว 3 วินาที"</string>
+    <string name="manual" formatted="false">"ด้วยตนเอง"</string>
+    <string name="close" formatted="false">"ปิด"</string>
+    <string name="switch_sound" formatted="false">"การสลับเสียง"</string>
+    <string name="accounts" formatted="false">"บัญชี"</string>
+    <string name="model" formatted="false">"รุ่น"</string>
+    <string name="choose" formatted="false">"เลือก"</string>
+    <string name="loading_models" formatted="false">"กำลังโหลดโมเดล..."</string>
+    <string name="usage" formatted="false">"การใช้งานและข้อจำกัด"</string>
+    <string name="test_style" formatted="false">"ทดสอบสไตล์และการเชื่อมต่อ"</string>
+    <string name="how_to" formatted="false">"วิธีใช้"</string>
+    <string name="check_now" formatted="false">"ตรวจสอบ"</string>
+    <string name="checking_updates" formatted="false">"กำลังตรวจสอบการอัปเดต..."</string>
+    <string name="about" formatted="false">"เกี่ยวกับ"</string>
+    <string name="style_words" formatted="false">"การเลือกสไตล์และคำ"</string>
+    <string name="test_cost" formatted="false">"เฉพาะตัวอย่างนี้เท่านั้นที่จะถูกส่งไปยัง ChatGPT นี่ใช้หนึ่งคำขอจากแผนของคุณ"</string>
+    <string name="working_sample" formatted="false">"กำลังแก้ไขตัวอย่าง..."</string>
+    <string name="manual_settings" formatted="false">"เปิดการตั้งค่าด้วยตนเอง"</string>
+    <string name="instructions" formatted="false">"การเขียนตามคำบอก\nแตะไมโครโฟนเหนือคีย์บอร์ด แตะอีกครั้งเพื่อหยุดหรือกดค้างไว้เพื่อยกเลิก การบันทึกอาจใช้เวลานานถึง 30 วินาที\n\nถือไมโครโฟนก่อนบันทึกเพื่อเลื่อนไปอีกด้านหนึ่ง\n\nการแก้ไข\nหากการเชื่อมต่อหลุด คุณมีเวลา 15 วินาทีในการแทรกข้อความต้นฉบับ ตรวจสอบชื่อและหมายเลขก่อนส่ง\n\nการสนทนา\nเลือกสองภาษา แตะไมโครโฟนที่ด้านข้างของผู้พูด การแปลต้องใช้ ChatGPT"</string>
+    <string name="setup_text" formatted="false">"เปิดใช้งาน Diktovka 27 ในการตั้งค่าการเข้าถึงของ Android เก็บคีย์บอร์ดปัจจุบันของคุณไว้\n\nหาก Android จำกัดการเข้าถึง ให้เปิดหน้าจอข้อมูลแอป อนุญาตการตั้งค่าแบบจำกัดอาจปรากฏในเมนูด้านขวาบน ให้สิทธิ์การเข้าถึงเฉพาะแอปที่คุณเชื่อถือเท่านั้น\n\nหากไมโครโฟนหายไปหลังจากล็อคโทรศัพท์ ให้ตรวจสอบการเริ่มต้นอัตโนมัติ กิจกรรมในพื้นหลัง และการตั้งค่าแบตเตอรี่"</string>
+    <string name="app_info" formatted="false">"ข้อมูลแอพ"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"การป้อนข้อมูลด้วยเสียงและการแปลคำพูด\n\nการเขียนตามคำบอก\nอุปกรณ์ของคุณรู้จักคำพูดภาษารัสเซียแล้ว แอปจะตรวจสอบอักขระหนึ่งตัวที่ด้านใดด้านหนึ่งของเคอร์เซอร์เพื่อดูระยะห่าง มันไม่ได้ส่งประวัติการสนทนาของคุณ\n\nการสนทนา\nAndroid รู้จักภาษาอื่น การรู้จำเสียงออนไลน์ต้องได้รับอนุญาตแยกต่างหาก การเล่นเสียงพูดขึ้นอยู่กับเสียงที่ติดตั้ง\n\nข้อมูล\nเฉพาะข้อความและคำแนะนำปัจจุบันเท่านั้นที่จะไปที่ OpenAI เพื่อแก้ไขหรือแปล แอปไม่บันทึกเสียงหรือประวัติลงในดิสก์ Android Keystore ปกป้องข้อมูลการลงชื่อเข้าใช้\n\nอัพเดท\nแอปจะตรวจสอบ GitHub เพื่อดูรุ่นล่าสุดเมื่อเปิด การตรวจสอบเหล่านี้ไม่รวมข้อความ เสียง หรือข้อมูลการลงชื่อเข้าใช้\n\nการรู้จำเสียงอ้างอิงจาก Govorun 2 เวอร์ชัน 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT GigaAM v4 และ Silero VAD รวมใบอนุญาตแล้ว"</string>
+    <string name="choose_model" formatted="false">"เลือกรุ่น"</string>
+    <string name="saving" formatted="false">"กำลังบันทึก..."</string>
+    <string name="unfinished_login" formatted="false">"การลงชื่อเข้าใช้ไม่สมบูรณ์"</string>
+    <string name="new_account" formatted="false">"เพิ่มบัญชีอื่น"</string>
+    <string name="chatgpt_accounts" formatted="false">"บัญชี ChatGPT"</string>
+    <string name="select_account" formatted="false">"เลือกบัญชี"</string>
+    <string name="login_again" formatted="false">"ลงชื่อเข้าใช้อีกครั้ง"</string>
+    <string name="sign_out" formatted="false">"ออกจากระบบ"</string>
+    <string name="signing_out" formatted="false">"กำลังออกจากระบบ..."</string>
+    <string name="signed_out" formatted="false">"ออกจากระบบแล้ว"</string>
+    <string name="signed_out_local" formatted="false">"ออกจากระบบในอุปกรณ์นี้ ตรวจสอบการเข้าถึงในการตั้งค่า ChatGPT"</string>
+    <string name="connecting" formatted="false">"กำลังเชื่อมต่อ..."</string>
+    <string name="signing_in" formatted="false">"กำลังลงชื่อเข้าใช้ ChatGPT..."</string>
+    <string name="checking_access" formatted="false">"กำลังตรวจสอบการเข้าถึง..."</string>
+    <string name="login_cancelled" formatted="false">"การลงชื่อเข้าใช้ถูกยกเลิก ใช้เบราว์เซอร์ระบบเพื่อลงชื่อเข้าใช้"</string>
+    <string name="back" formatted="false">"กลับ"</string>
+    <string name="no_mic" formatted="false">"ไม่พบไมโครโฟนที่รองรับ 16 kHz"</string>
+    <string name="mic_busy" formatted="false">"ไมโครโฟนไม่ว่างหรือปิดใช้งาน"</string>
+    <string name="recording" formatted="false">"การบันทึก"</string>
+    <string name="recording_error" formatted="false">"การบันทึกหยุดลงกะทันหัน ตรวจสอบไมโครโฟน"</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"ไม่พบคำพูด ตรวจสอบการเข้าถึงไมโครโฟนแล้วลองอีกครั้ง"</string>
+    <string name="recognizing" formatted="false">"การรับรู้คำพูด"</string>
+    <string name="unclear" formatted="false">"ไม่สามารถเข้าใจวลีได้ กรุณาทำซ้ำ."</string>
+    <string name="record_failed" formatted="false">"ไม่สามารถบันทึกได้ ตรวจสอบข้อจำกัดการเข้าถึงไมโครโฟนและพื้นหลัง"</string>
+    <string name="recognize_failed" formatted="false">"การรู้จำเสียงล้มเหลว ตรวจสอบพื้นที่ว่างและรีสตาร์ทแอป"</string>
+    <string name="editing_status" formatted="false">"การแก้ไข"</string>
+    <string name="timeout" formatted="false">"หมดเวลาแล้ว"</string>
+    <string name="editor_changed" formatted="false">"ช่องป้อนข้อมูลหรือเคอร์เซอร์มีการเปลี่ยนแปลง ยกเลิกการป้อนตามคำบอกแล้ว"</string>
+    <string name="dictation_cancelled" formatted="false">"ยกเลิกการป้อนตามคำบอกแล้ว"</string>
+    <string name="overlay_failed" formatted="false">"ไม่สามารถแสดงไมโครโฟนได้ ตรวจสอบการตั้งค่าการเข้าถึง"</string>
+    <string name="start_dictation" formatted="false">"เริ่มเขียนตามคำบอก กดค้างไว้เพื่อย้าย"</string>
+    <string name="hold_cancel" formatted="false">"กดค้างไว้เพื่อยกเลิก"</string>
+    <string name="start" formatted="false">"เริ่ม"</string>
+    <string name="finishing" formatted="false">"จบ"</string>
+    <string name="deselect" formatted="false">"ล้างการเลือกก่อนที่จะเขียนตามคำบอก"</string>
+    <string name="mic_permission" formatted="false">"อนุญาตให้เข้าถึงไมโครโฟนสำหรับ Diktovka 27"</string>
+    <string name="select_again" formatted="false">"เลือกช่องป้อนข้อมูลอีกครั้ง"</string>
+    <string name="starting" formatted="false">"กำลังเริ่ม..."</string>
+    <string name="insert_original" formatted="false">"แทรกโดยไม่ต้องแก้ไข"</string>
+    <string name="insert_failed" formatted="false">"แอปไม่ยอมรับข้อความ"</string>
+    <string name="test_dictation" formatted="false">"การทดสอบการเขียนตามคำบอก"</string>
+    <string name="tap_mic" formatted="false">"แตะไมโครโฟนเหนือคีย์บอร์ด"</string>
+    <string name="timed_out" formatted="false">"หมดเวลาแล้ว ลองอีกครั้ง"</string>
+    <string name="enter_text" formatted="false">"พิมพ์ข้อความ"</string>
+    <string name="listen" formatted="false">"ฟังนะ"</string>
+    <string name="swap" formatted="false">"สลับภาษา"</string>
+    <string name="clear_both" formatted="false">"ล้างทั้งสองวลี"</string>
+    <string name="choose_language" formatted="false">"เลือกภาษา"</string>
+    <string name="your_phrase" formatted="false">"วลีของคุณ"</string>
+    <string name="their_phrase" formatted="false">"วลีของผู้พูดคนอื่น"</string>
+    <string name="stop" formatted="false">"หยุด"</string>
+    <string name="abort" formatted="false">"ยกเลิก"</string>
+    <string name="speak_language" formatted="false">"พูด"</string>
+    <string name="select_mic" formatted="false">"เลือกไมโครโฟน"</string>
+    <string name="login_translate" formatted="false">"ลงชื่อเข้าใช้เพื่อแปล"</string>
+    <string name="speaker_language" formatted="false">"ภาษาของผู้พูด"</string>
+    <string name="enter_phrase" formatted="false">"ป้อนวลี"</string>
+    <string name="translate" formatted="false">"แปล"</string>
+    <string name="recognizing_wait" formatted="false">"กำลังรับรู้คำพูด..."</string>
+    <string name="record_interrupted" formatted="false">"การบันทึกถูกขัดจังหวะ"</string>
+    <string name="preparing" formatted="false">"กำลังเตรียม..."</string>
+    <string name="no_recognizer" formatted="false">"ไม่มีบริการรู้จำคำพูด พิมพ์ข้อความแทน"</string>
+    <string name="recognition" formatted="false">"การรู้จำเสียง"</string>
+    <string name="cloud_permission" formatted="false">"การจดจำบนอุปกรณ์ไม่พร้อมใช้งาน Android อาจส่งเสียงไปยังผู้ให้บริการเสียงพูด อนุญาตให้ใช้วลีเดียวใช่ไหม"</string>
+    <string name="allow" formatted="false">"อนุญาต"</string>
+    <string name="speak_now" formatted="false">"พูดเลย"</string>
+    <string name="listening" formatted="false">"กำลังบันทึก..."</string>
+    <string name="try_again" formatted="false">"ไม่สามารถเข้าใจวลีได้ ลองอีกครั้ง"</string>
+    <string name="allow_mic" formatted="false">"อนุญาตให้เข้าถึงไมโครโฟน"</string>
+    <string name="no_result" formatted="false">"ไม่รู้จักคำพูด ตรวจสอบชุดภาษาหรือพิมพ์ข้อความ"</string>
+    <string name="repeat_phrase" formatted="false">"ทำซ้ำวลี"</string>
+    <string name="type_instead" formatted="false">"การรู้จำเสียงไม่พร้อมใช้งาน พิมพ์ข้อความแทน"</string>
+    <string name="translating" formatted="false">"กำลังแปล..."</string>
+    <string name="tts_too_long" formatted="false">"วลีนี้ยาวเกินกว่าจะอ่านออกเสียงได้"</string>
+    <string name="check_voices" formatted="false">"ตรวจสอบเสียงที่ติดตั้งบน Android"</string>
+    <string name="login_success" formatted="false">"ได้รับการตอบสนองแล้ว กลับไปที่แอปเพื่อลงชื่อเข้าใช้ให้เสร็จสิ้น"</string>
+    <string name="login_failed" formatted="false">"การลงชื่อเข้าใช้ล้มเหลว กลับไปที่แอปแล้วลองอีกครั้ง"</string>
+    <string name="login_timeout" formatted="false">"การลงชื่อเข้าใช้หมดเวลา ลองอีกครั้ง"</string>
+    <string name="code_expired" formatted="false">"รหัสลงชื่อเข้าใช้หมดอายุ เลือกบัญชีและลงชื่อเข้าใช้อีกครั้ง"</string>
+    <string name="chatgpt_account" formatted="false">"บัญชี ChatGPT"</string>
+    <string name="no_plan" formatted="false">"ลงชื่อเข้าใช้โดยไม่มีการเข้าถึงแผน อนุญาตให้แอปใช้แผน ChatGPT ของคุณ"</string>
+    <string name="refresh_models" formatted="false">"รีเฟรชรายการรุ่น"</string>
+    <string name="connect_account" formatted="false">"เชื่อมต่อ ChatGPT ในการตั้งค่าแอป"</string>
+    <string name="key_unavailable" formatted="false">"คีย์ Android ไม่พร้อมใช้งาน ปลดล็อคอุปกรณ์ของคุณแล้วลองอีกครั้ง"</string>
+    <string name="save_failed" formatted="false">"ไม่สามารถบันทึกการลงชื่อเข้าใช้ของคุณบนอุปกรณ์นี้"</string>
+    <string name="invalid_response" formatted="false">"ไม่สามารถตรวจสอบการตอบสนองของ OpenAI ได้ ลงชื่อเข้าใช้อีกครั้ง"</string>
+    <string name="permission_denied" formatted="false">"ไม่ได้รับอนุญาต ลงชื่อเข้าใช้อีกครั้งหรือใช้การเขียนตามคำบอกแบบออฟไลน์"</string>
+    <string name="no_models" formatted="false">"OpenAI ส่งคืนโมเดลที่ไม่มีให้บริการ ตรวจสอบการอนุญาตเพื่อใช้แผนของคุณ"</string>
+    <string name="answer_long" formatted="false">"ตอบกลับยาวเกินไป"</string>
+    <string name="refusal" formatted="false">"ChatGPT ปฏิเสธคำขอ"</string>
+    <string name="answer_large" formatted="false">"การตอบสนองมีขนาดใหญ่เกินไป"</string>
+    <string name="interrupted" formatted="false">"การประมวลผลถูกขัดจังหวะ"</string>
+    <string name="invalid_text" formatted="false">"ไม่สามารถแทรกคำตอบได้"</string>
+    <string name="not_finished" formatted="false">"ChatGPT ประมวลผลไม่เสร็จ"</string>
+    <string name="incomplete" formatted="false">"การเชื่อมต่อขาดหายไป ไม่ได้แทรกคำตอบที่ไม่สมบูรณ์"</string>
+    <string name="reauthorize" formatted="false">"ลงชื่อเข้าใช้ ChatGPT อีกครั้งในการตั้งค่าแอป"</string>
+    <string name="access_denied" formatted="false">"OpenAI ปฏิเสธการเข้าถึง ตรวจสอบสิทธิ์ ภูมิภาค และความพร้อมของแผน"</string>
+    <string name="usage_limit" formatted="false">"ถึงขีดจำกัด ChatGPT แล้ว เปิดการใช้งานและขีดจำกัดในการตั้งค่า"</string>
+    <string name="openai_error" formatted="false">"ข้อผิดพลาด OpenAI"</string>
+    <string name="check_account" formatted="false">"ตรวจสอบการลงชื่อเข้าใช้และรุ่นที่เลือก"</string>
+    <string name="network_timeout" formatted="false">"หมดเวลาแล้ว ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณ"</string>
+    <string name="no_connection" formatted="false">"ไม่สามารถเข้าถึง OpenAI ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณ"</string>
+    <string name="verify_failed" formatted="false">"ไม่สามารถตรวจสอบการตอบกลับได้ ตรวจสอบวันที่และเวลาแล้วลงชื่อเข้าใช้อีกครั้ง"</string>
+    <string name="large_response" formatted="false">"การตอบสนองของ OpenAI ใหญ่เกินไป"</string>
+    <string name="app_language" formatted="false">"ภาษาของแอป"</string>
+    <string name="original_style" formatted="false">"ตามที่พูด"</string>
+    <string name="friendly" formatted="false">"เป็นกันเอง"</string>
+    <string name="business" formatted="false">"มืออาชีพ"</string>
+    <string name="technical" formatted="false">"เทคนิค"</string>
+    <string name="brief" formatted="false">"กระชับ"</string>
+    <string name="gen_z" formatted="false">"คำสแลง Gen Z"</string>
+    <string name="no_swearing" formatted="false">"ไม่มีคำหยาบคาย"</string>
+    <string name="swearing" formatted="false">"ด้วยความหยาบคาย"</string>
+    <string name="why" formatted="false">"บริการนี้จะแสดงไมโครโฟนเหนือแป้นพิมพ์และแทรกข้อความลงในช่องที่เลือก แตะเพื่อบันทึก เมื่อเปิดใช้งานการแก้ไข ข้อความจะไปที่ ChatGPT แอพไม่ส่งข้อความ"</string>
+</resources>

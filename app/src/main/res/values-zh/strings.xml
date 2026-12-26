@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"更新"</string>
+    <string name="update_failed" formatted="false">"无法访问 GitHub。稍后再试。"</string>
+    <string name="up_to_date" formatted="false">"最新。安装版本"</string>
+    <string name="new_version" formatted="false">"新版本可用"</string>
+    <string name="release_intro" formatted="false">"这将在 GitHub 上打开发布版本。在当前版本上安装 APK 以保留您的数据。"</string>
+    <string name="open_github" formatted="false">"打开 GitHub"</string>
+    <string name="later" formatted="false">"后来"</string>
+    <string name="hide_version" formatted="false">"隐藏直到下一个版本"</string>
+    <string name="update_now" formatted="false">"GitHub 上更新"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android 存储不可用。解锁您的手机并重试。"</string>
+    <string name="account_connected" formatted="false">"账户已连接"</string>
+    <string name="usage_note" formatted="false">"编辑和翻译文本使用您的 ChatGPT 计划津贴或可用积分。"</string>
+    <string name="done" formatted="false">"完成"</string>
+    <string name="limits" formatted="false">"限制"</string>
+    <string name="settings" formatted="false">"设置"</string>
+    <string name="complete_login" formatted="false">"在五分钟内通过浏览器完成登录。"</string>
+    <string name="cancel_login" formatted="false">"取消登录"</string>
+    <string name="dictation" formatted="false">"听写"</string>
+    <string name="conversation" formatted="false">"对话"</string>
+    <string name="full_required" formatted="false">"需要完整版"</string>
+    <string name="missing_model" formatted="false">"这个小更新需要现有的语音文件。安装相同或更新版本的完整 APK，无需卸载应用程序。"</string>
+    <string name="open_releases" formatted="false">"查看版本"</string>
+    <string name="preparing_model" formatted="false">"准备语音识别..."</string>
+    <string name="model_failed" formatted="false">"无法安装语音模型"</string>
+    <string name="model_space" formatted="false">"您需要 250 MB 的可用空间来解压模型。"</string>
+    <string name="retry" formatted="false">"再试一次"</string>
+    <string name="mic_access" formatted="false">"麦克风访问"</string>
+    <string name="mic_note" formatted="false">"当您点击麦克风时录音开始。"</string>
+    <string name="grant_access" formatted="false">"允许访问"</string>
+    <string name="voice_input" formatted="false">"语音输入"</string>
+    <string name="enable_note" formatted="false">"在 Android 辅助功能设置中启用 Diktovka 27。麦克风将出现在键盘上方。"</string>
+    <string name="enable_service" formatted="false">"启用服务"</string>
+    <string name="android_setup" formatted="false">"安卓设置"</string>
+    <string name="editing" formatted="false">"文字编辑"</string>
+    <string name="editing_note" formatted="false">"ChatGPT 接收文本进行编辑。音频保留在您的手机上。"</string>
+    <string name="sign_in" formatted="false">"登录 ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"离线听写"</string>
+    <string name="ready" formatted="false">"准备好"</string>
+    <string name="try_dictation" formatted="false">"尝试听写"</string>
+    <string name="no_edit" formatted="false">"没有编辑"</string>
+    <string name="with_chatgpt" formatted="false">"使用 ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"使用 ChatGPT 进行编辑"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT 接收识别的文本进行编辑。音频保留在您的手机上。"</string>
+    <string name="login" formatted="false">"登录"</string>
+    <string name="cancel" formatted="false">"取消"</string>
+    <string name="chatgpt_style" formatted="false">"聊天GPT风格"</string>
+    <string name="style" formatted="false">"风格"</string>
+    <string name="message_style" formatted="false">"留言风格"</string>
+    <string name="vocabulary" formatted="false">"选词"</string>
+    <string name="stop_recording" formatted="false">"停止录音"</string>
+    <string name="pause_short" formatted="false">"1.5秒暂停"</string>
+    <string name="pause_long" formatted="false">"3秒暂停"</string>
+    <string name="manual" formatted="false">"手动"</string>
+    <string name="close" formatted="false">"关闭"</string>
+    <string name="switch_sound" formatted="false">"开关声音"</string>
+    <string name="accounts" formatted="false">"账户"</string>
+    <string name="model" formatted="false">"型号"</string>
+    <string name="choose" formatted="false">"选择"</string>
+    <string name="loading_models" formatted="false">"正在加载模型..."</string>
+    <string name="usage" formatted="false">"用途和限制"</string>
+    <string name="test_style" formatted="false">"测试方式和连接"</string>
+    <string name="how_to" formatted="false">"如何使用"</string>
+    <string name="check_now" formatted="false">"检查"</string>
+    <string name="checking_updates" formatted="false">"正在检查更新..."</string>
+    <string name="about" formatted="false">"关于"</string>
+    <string name="style_words" formatted="false">"风格和用词的选择"</string>
+    <string name="test_cost" formatted="false">"仅此示例将发送到 ChatGPT。这使用您计划中的一个请求。"</string>
+    <string name="working_sample" formatted="false">"编辑示例..."</string>
+    <string name="manual_settings" formatted="false">"手动打开设置。"</string>
+    <string name="instructions" formatted="false">"听写\n点击键盘上方的麦克风。再次点击停止或按住取消。录音最长可达 30 秒。\n\n录音前握住麦克风将其移至另一侧。\n\n编辑\n如果连接断开，您有 15 秒的时间插入原始文本。发送前检查姓名和号码。\n\n对话\n选择两种语言。点击说话者一侧的麦克风。翻译需要 ChatGPT。"</string>
+    <string name="setup_text" formatted="false">"在 Android 辅助功能设置中启用 Diktovka 27。保留当前的键盘。\n\n如果 Android 限制访问，请打开应用程序信息屏幕。允许受限设置可能会出现在右上角的菜单中。仅授予您信任的应用程序访问权限。\n\n如果锁定手机后麦克风消失，请检查自动启动、后台活动和电池设置。"</string>
+    <string name="app_info" formatted="false">"应用程序信息"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"语音输入和语音翻译。\n\n听写\n您的设备可以识别俄语语音。该应用程序检查光标两侧的一个字符的间距。它不会发送您的对话历史记录。\n\n对话\nAndroid 可以识别其他语言。在线语音识别需要单独的许可。语音播放取决于安装的语音。\n\n数据\n只有当前的文本和指令才会被 OpenAI 进行编辑或翻译。该应用程序不会将音频或历史记录保存到磁盘。 Android 密钥库保护登录数据。\n\n更新\n该应用程序在打开时会检查 GitHub 是否有最新版本。这些检查不包括文本、音频或登录数据。\n\n语音识别基于 Govorun 2 版本 2.3.2，© 2025–2026 Dmitrii Kiselev，麻省理工学院。 GigaAM v4 和 Silero VAD。包括许可证。"</string>
+    <string name="choose_model" formatted="false">"选择型号"</string>
+    <string name="saving" formatted="false">"正在保存..."</string>
+    <string name="unfinished_login" formatted="false">"登录不完整"</string>
+    <string name="new_account" formatted="false">"添加另一个帐户"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT 帐户"</string>
+    <string name="select_account" formatted="false">"选择账户"</string>
+    <string name="login_again" formatted="false">"重新登录"</string>
+    <string name="sign_out" formatted="false">"退出"</string>
+    <string name="signing_out" formatted="false">"正在退出…"</string>
+    <string name="signed_out" formatted="false">"已退出。"</string>
+    <string name="signed_out_local" formatted="false">"已在此设备上注销。检查 ChatGPT 设置中的访问权限。"</string>
+    <string name="connecting" formatted="false">"正在连接…"</string>
+    <string name="signing_in" formatted="false">"正在登录 ChatGPT..."</string>
+    <string name="checking_access" formatted="false">"正在检查访问..."</string>
+    <string name="login_cancelled" formatted="false">"登录已取消。使用系统浏览器登录。"</string>
+    <string name="back" formatted="false">"返回"</string>
+    <string name="no_mic" formatted="false">"未找到支持 16 kHz 的麦克风。"</string>
+    <string name="mic_busy" formatted="false">"麦克风正忙或已禁用。"</string>
+    <string name="recording" formatted="false">"录音"</string>
+    <string name="recording_error" formatted="false">"录音意外停止。检查麦克风。"</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"未检测到语音。检查麦克风访问并重试。"</string>
+    <string name="recognizing" formatted="false">"识别语音"</string>
+    <string name="unclear" formatted="false">"无法理解该短语。请重复一遍。"</string>
+    <string name="record_failed" formatted="false">"无法记录。检查麦克风访问和背景限制。"</string>
+    <string name="recognize_failed" formatted="false">"语音识别失败。检查可用空间并重新启动应用程序。"</string>
+    <string name="editing_status" formatted="false">"编辑"</string>
+    <string name="timeout" formatted="false">"超时了。"</string>
+    <string name="editor_changed" formatted="false">"输入字段或光标发生变化。听写已取消。"</string>
+    <string name="dictation_cancelled" formatted="false">"听写已取消。"</string>
+    <string name="overlay_failed" formatted="false">"无法显示麦克风。检查辅助功能设置。"</string>
+    <string name="start_dictation" formatted="false">"开始听写。按住即可移动。"</string>
+    <string name="hold_cancel" formatted="false">"按住可取消。"</string>
+    <string name="start" formatted="false">"开始"</string>
+    <string name="finishing" formatted="false">"整理"</string>
+    <string name="deselect" formatted="false">"在听写之前清除选择。"</string>
+    <string name="mic_permission" formatted="false">"允许 Diktovka 27 访问麦克风。"</string>
+    <string name="select_again" formatted="false">"再次选择输入字段。"</string>
+    <string name="starting" formatted="false">"开始…"</string>
+    <string name="insert_original" formatted="false">"无需编辑即可插入"</string>
+    <string name="insert_failed" formatted="false">"该应用程序不接受该文本。"</string>
+    <string name="test_dictation" formatted="false">"听写测试"</string>
+    <string name="tap_mic" formatted="false">"点击键盘上方的麦克风"</string>
+    <string name="timed_out" formatted="false">"超时了。再试一次。"</string>
+    <string name="enter_text" formatted="false">"输入文字"</string>
+    <string name="listen" formatted="false">"听"</string>
+    <string name="swap" formatted="false">"交换语言"</string>
+    <string name="clear_both" formatted="false">"清除两个短语"</string>
+    <string name="choose_language" formatted="false">"选择语言"</string>
+    <string name="your_phrase" formatted="false">"你的这句话"</string>
+    <string name="their_phrase" formatted="false">"其他说话者的短语"</string>
+    <string name="stop" formatted="false">"停止"</string>
+    <string name="abort" formatted="false">"取消"</string>
+    <string name="speak_language" formatted="false">"说话"</string>
+    <string name="select_mic" formatted="false">"选择麦克风"</string>
+    <string name="login_translate" formatted="false">"登录进行翻译"</string>
+    <string name="speaker_language" formatted="false">"说话者的语言"</string>
+    <string name="enter_phrase" formatted="false">"输入一个短语"</string>
+    <string name="translate" formatted="false">"翻译"</string>
+    <string name="recognizing_wait" formatted="false">"识别语音..."</string>
+    <string name="record_interrupted" formatted="false">"录音中断。"</string>
+    <string name="preparing" formatted="false">"正在准备……"</string>
+    <string name="no_recognizer" formatted="false">"没有语音识别服务。请改为键入文本。"</string>
+    <string name="recognition" formatted="false">"语音识别"</string>
+    <string name="cloud_permission" formatted="false">"设备上的识别不可用。 Android 可能会向语音服务提供商发送音频。允许这个短语吗？"</string>
+    <string name="allow" formatted="false">"允许"</string>
+    <string name="speak_now" formatted="false">"现在发言"</string>
+    <string name="listening" formatted="false">"录音…"</string>
+    <string name="try_again" formatted="false">"无法理解该短语。再试一次。"</string>
+    <string name="allow_mic" formatted="false">"允许麦克风访问。"</string>
+    <string name="no_result" formatted="false">"语音无法识别。检查语言包或键入文本。"</string>
+    <string name="repeat_phrase" formatted="false">"重复这句话。"</string>
+    <string name="type_instead" formatted="false">"语音识别不可用。请改为键入文本。"</string>
+    <string name="translating" formatted="false">"翻译…"</string>
+    <string name="tts_too_long" formatted="false">"这句话太长，无法大声朗读。"</string>
+    <string name="check_voices" formatted="false">"检查 Android 上安装的语音。"</string>
+    <string name="login_success" formatted="false">"收到回复。返回应用程序以完成登录。"</string>
+    <string name="login_failed" formatted="false">"登录失败。返回应用程序并重试。"</string>
+    <string name="login_timeout" formatted="false">"登录超时。再试一次。"</string>
+    <string name="code_expired" formatted="false">"登录代码已过期。选择一个帐户并重新登录。"</string>
+    <string name="chatgpt_account" formatted="false">"聊天GPT帐户"</string>
+    <string name="no_plan" formatted="false">"登录时没有计划访问权限。允许应用程序使用您的 ChatGPT 计划。"</string>
+    <string name="refresh_models" formatted="false">"刷新模型列表。"</string>
+    <string name="connect_account" formatted="false">"在应用程序设置中连接 ChatGPT。"</string>
+    <string name="key_unavailable" formatted="false">"Android 密钥不可用。解锁您的设备并重试。"</string>
+    <string name="save_failed" formatted="false">"无法在此设备上保存您的登录信息。"</string>
+    <string name="invalid_response" formatted="false">"无法验证 OpenAI 响应。再次登录。"</string>
+    <string name="permission_denied" formatted="false">"没有获得许可。重新登录或使用离线听写。"</string>
+    <string name="no_models" formatted="false">"OpenAI 返回没有可用的模型。检查使用您的计划的权限。"</string>
+    <string name="answer_long" formatted="false">"回复时间太长。"</string>
+    <string name="refusal" formatted="false">"ChatGPT 拒绝了该请求。"</string>
+    <string name="answer_large" formatted="false">"响应太大。"</string>
+    <string name="interrupted" formatted="false">"处理中断。"</string>
+    <string name="invalid_text" formatted="false">"无法插入响应。"</string>
+    <string name="not_finished" formatted="false">"ChatGPT 未完成处理。"</string>
+    <string name="incomplete" formatted="false">"连接丢失。未插入不完整的响应。"</string>
+    <string name="reauthorize" formatted="false">"在应用程序设置中再次登录 ChatGPT。"</string>
+    <string name="access_denied" formatted="false">"OpenAI 拒绝访问。检查权限、区域和计划可用性。"</string>
+    <string name="usage_limit" formatted="false">"ChatGPT 已达到限制。打开设置中的使用和限制。"</string>
+    <string name="openai_error" formatted="false">"OpenAI 错误"</string>
+    <string name="check_account" formatted="false">"检查您的登录和选择的型号。"</string>
+    <string name="network_timeout" formatted="false">"超时了。检查您的互联网连接。"</string>
+    <string name="no_connection" formatted="false">"无法访问 OpenAI。检查您的互联网连接。"</string>
+    <string name="verify_failed" formatted="false">"无法验证响应。检查日期和时间并重新登录。"</string>
+    <string name="large_response" formatted="false">"OpenAI 响应太大。"</string>
+    <string name="app_language" formatted="false">"应用语言"</string>
+    <string name="original_style" formatted="false">"正如所说"</string>
+    <string name="friendly" formatted="false">"友善"</string>
+    <string name="business" formatted="false">"专业"</string>
+    <string name="technical" formatted="false">"技术"</string>
+    <string name="brief" formatted="false">"简洁"</string>
+    <string name="gen_z" formatted="false">"Z 世代俚语"</string>
+    <string name="no_swearing" formatted="false">"没有脏话"</string>
+    <string name="swearing" formatted="false">"带有脏话"</string>
+    <string name="why" formatted="false">"该服务在键盘上方显示一个麦克风，并将文本插入所选字段。点击即可录制。启用编辑后，文本将转到 ChatGPT。该应用程序不发送消息。"</string>
+</resources>

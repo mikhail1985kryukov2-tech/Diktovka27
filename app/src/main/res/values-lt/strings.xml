@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Atnaujinimai"</string>
+    <string name="update_failed" formatted="false">"Nepavyko pasiekti „GitHub“. Vėliau bandykite dar kartą."</string>
+    <string name="up_to_date" formatted="false">"Naujausia. Įdiegta versija"</string>
+    <string name="new_version" formatted="false">"Galima nauja versija"</string>
+    <string name="release_intro" formatted="false">"Tai atidaro leidimą „GitHub“. Įdiekite APK per dabartinę versiją, kad išsaugotumėte duomenis."</string>
+    <string name="open_github" formatted="false">"Atidarykite „GitHub“."</string>
+    <string name="later" formatted="false">"Vėliau"</string>
+    <string name="hide_version" formatted="false">"Slėpti iki kitos versijos"</string>
+    <string name="update_now" formatted="false">"Atnaujinimas „GitHub“."</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"„Android“ saugykla nepasiekiama. Atrakinkite telefoną ir bandykite dar kartą."</string>
+    <string name="account_connected" formatted="false">"Paskyra prijungta"</string>
+    <string name="usage_note" formatted="false">"Redaguodami ir versdami tekstą naudokite „ChatGPT“ plano pašalpą arba turimus kreditus."</string>
+    <string name="done" formatted="false">"Atlikta"</string>
+    <string name="limits" formatted="false">"Ribos"</string>
+    <string name="settings" formatted="false">"Nustatymai"</string>
+    <string name="complete_login" formatted="false">"Užbaikite prisijungti naudodami naršyklę per penkias minutes."</string>
+    <string name="cancel_login" formatted="false">"Atšaukti prisijungimą"</string>
+    <string name="dictation" formatted="false">"Diktantas"</string>
+    <string name="conversation" formatted="false">"Pokalbis"</string>
+    <string name="full_required" formatted="false">"Reikalinga pilna versija"</string>
+    <string name="missing_model" formatted="false">"Šiam nedideliam atnaujinimui reikalingi esami kalbos failai. Įdiekite visą tos pačios arba naujesnės versijos APK nepašalinę programos."</string>
+    <string name="open_releases" formatted="false">"Žiūrėti leidimus"</string>
+    <string name="preparing_model" formatted="false">"Ruošiamasi kalbos atpažinimo..."</string>
+    <string name="model_failed" formatted="false">"Nepavyko įdiegti kalbos modelio"</string>
+    <string name="model_space" formatted="false">"Norint išpakuoti modelį, reikia 250 MB laisvos vietos."</string>
+    <string name="retry" formatted="false">"Bandykite dar kartą"</string>
+    <string name="mic_access" formatted="false">"Prieiga prie mikrofono"</string>
+    <string name="mic_note" formatted="false">"Įrašymas pradedamas palietus mikrofoną."</string>
+    <string name="grant_access" formatted="false">"Leisti prieigą"</string>
+    <string name="voice_input" formatted="false">"Balso įvestis"</string>
+    <string name="enable_note" formatted="false">"Įgalinkite „Diktovka 27“ „Android“ pritaikymo neįgaliesiems nustatymuose. Mikrofonas pasirodys virš klaviatūros."</string>
+    <string name="enable_service" formatted="false">"Įgalinti paslaugą"</string>
+    <string name="android_setup" formatted="false">"Android sąranka"</string>
+    <string name="editing" formatted="false">"Teksto redagavimas"</string>
+    <string name="editing_note" formatted="false">"„ChatGPT“ gauna tekstą redaguoti. Garsas lieka jūsų telefone."</string>
+    <string name="sign_in" formatted="false">"Prisijunkite prie „ChatGPT“."</string>
+    <string name="dictate_offline" formatted="false">"Diktuoti neprisijungus"</string>
+    <string name="ready" formatted="false">"Paruošta"</string>
+    <string name="try_dictation" formatted="false">"Išbandykite diktantą"</string>
+    <string name="no_edit" formatted="false">"Jokio redagavimo"</string>
+    <string name="with_chatgpt" formatted="false">"Su ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Redaguokite naudodami „ChatGPT“."</string>
+    <string name="edit_permission" formatted="false">"„ChatGPT“ gauna atpažintą tekstą redaguoti. Garsas lieka jūsų telefone."</string>
+    <string name="login" formatted="false">"Prisijunkite"</string>
+    <string name="cancel" formatted="false">"Atšaukti"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT stilius"</string>
+    <string name="style" formatted="false">"Stilius"</string>
+    <string name="message_style" formatted="false">"Pranešimo stilius"</string>
+    <string name="vocabulary" formatted="false">"Žodžių pasirinkimas"</string>
+    <string name="stop_recording" formatted="false">"Sustabdykite įrašymą"</string>
+    <string name="pause_short" formatted="false">"1,5 s pauzė"</string>
+    <string name="pause_long" formatted="false">"3 s pauzė"</string>
+    <string name="manual" formatted="false">"Rankiniu būdu"</string>
+    <string name="close" formatted="false">"Uždaryti"</string>
+    <string name="switch_sound" formatted="false">"Perjungimo garsas"</string>
+    <string name="accounts" formatted="false">"Sąskaitos"</string>
+    <string name="model" formatted="false">"Modelis"</string>
+    <string name="choose" formatted="false">"Pasirinkite"</string>
+    <string name="loading_models" formatted="false">"Įkeliami modeliai…"</string>
+    <string name="usage" formatted="false">"Naudojimas ir apribojimai"</string>
+    <string name="test_style" formatted="false">"Bandymo stilius ir ryšys"</string>
+    <string name="how_to" formatted="false">"Kaip vartoti"</string>
+    <string name="check_now" formatted="false">"Patikrinkite"</string>
+    <string name="checking_updates" formatted="false">"Tikrinama, ar yra naujinių…"</string>
+    <string name="about" formatted="false">"Apie"</string>
+    <string name="style_words" formatted="false">"Stilius ir žodžių pasirinkimas"</string>
+    <string name="test_cost" formatted="false">"Tik šis pavyzdys bus išsiųstas į „ChatGPT“. Tam naudojama viena užklausa iš jūsų plano."</string>
+    <string name="working_sample" formatted="false">"Redaguojamas pavyzdys…"</string>
+    <string name="manual_settings" formatted="false">"Atidarykite nustatymus rankiniu būdu."</string>
+    <string name="instructions" formatted="false">"Diktantas\nBakstelėkite mikrofoną virš klaviatūros. Palieskite dar kartą, kad sustabdytumėte, arba palaikykite, kad atšauktumėte. Įrašas gali trukti iki 30 sekundžių.\n\nPrieš įrašydami laikykite mikrofoną, kad perkeltumėte jį į kitą pusę.\n\nRedagavimas\nJei ryšys nutrūksta, turite 15 sekundžių įterpti originalų tekstą. Prieš siųsdami patikrinkite vardus ir numerius.\n\nPokalbis\nPasirinkite dvi kalbas. Bakstelėkite mikrofoną kalbančiojo šone. Vertimui reikalingas ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Įgalinkite „Diktovka 27“ „Android“ pritaikymo neįgaliesiems nustatymuose. Išsaugokite dabartinę klaviatūrą.\n\nJei „Android“ riboja prieigą, atidarykite programos informacijos ekraną. Leisti apribotus nustatymus gali būti rodomi viršutiniame dešiniajame meniu. Suteikite prieigą tik toms programoms, kuriomis pasitikite.\n\nJei užrakinus telefoną dingsta mikrofonas, patikrinkite automatinį paleidimą, foninę veiklą ir akumuliatoriaus nustatymus."</string>
+    <string name="app_info" formatted="false">"Programos informacija"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Balso įvestis ir kalbos vertimas.\n\nDiktantas\nĮrenginyje atpažįstama rusų kalba. Programa patikrina vieną simbolį abiejose žymeklio pusėse, ar nėra tarpų. Tai nesiunčia jūsų pokalbių istorijos.\n\nPokalbis\nAndroid atpažįsta kitas kalbas. Internetinis kalbos atpažinimas reikalauja atskiro leidimo. Kalbos atkūrimas priklauso nuo įdiegtų balsų.\n\nDuomenys\nTik dabartinis tekstas ir instrukcijos patenka į OpenAI redaguoti ar versti. Programa neišsaugo garso ar istorijos diske. „Android Keystore“ apsaugo prisijungimo duomenis.\n\nAtnaujinimai\nAtidarius programa patikrina, ar „GitHub“ yra naujausias leidimas. Šios patikros neapima teksto, garso ar prisijungimo duomenų.\n\nKalbos atpažinimas pagrįstas Govorun 2 versija 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 ir Silero VAD. Licencijos yra įtrauktos."</string>
+    <string name="choose_model" formatted="false">"Pasirinkite modelį"</string>
+    <string name="saving" formatted="false">"Išsaugoma…"</string>
+    <string name="unfinished_login" formatted="false">"Prisijungimas nebaigtas"</string>
+    <string name="new_account" formatted="false">"Pridėkite kitą paskyrą"</string>
+    <string name="chatgpt_accounts" formatted="false">"„ChatGPT“ paskyros"</string>
+    <string name="select_account" formatted="false">"Pasirinkite paskyrą"</string>
+    <string name="login_again" formatted="false">"Prisijunkite dar kartą"</string>
+    <string name="sign_out" formatted="false">"Atsijungti"</string>
+    <string name="signing_out" formatted="false">"Atsijungiama…"</string>
+    <string name="signed_out" formatted="false">"Atsijungta."</string>
+    <string name="signed_out_local" formatted="false">"Atsijungta šiame įrenginyje. Patikrinkite prieigą „ChatGPT“ nustatymuose."</string>
+    <string name="connecting" formatted="false">"Jungiamasi…"</string>
+    <string name="signing_in" formatted="false">"Prisijungiama prie ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Tikrinama prieiga…"</string>
+    <string name="login_cancelled" formatted="false">"Prisijungimas atšauktas. Norėdami prisijungti, naudokite sistemos naršyklę."</string>
+    <string name="back" formatted="false">"Atgal"</string>
+    <string name="no_mic" formatted="false">"Nerastas 16 kHz palaikantis mikrofonas."</string>
+    <string name="mic_busy" formatted="false">"Mikrofonas užimtas arba išjungtas."</string>
+    <string name="recording" formatted="false">"Įrašymas"</string>
+    <string name="recording_error" formatted="false">"Įrašymas netikėtai nutrūko. Patikrinkite mikrofoną."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Kalbos neaptikta. Patikrinkite prieigą prie mikrofono ir bandykite dar kartą."</string>
+    <string name="recognizing" formatted="false">"Kalbos atpažinimas"</string>
+    <string name="unclear" formatted="false">"Nepavyko suprasti frazės. Prašau pakartoti."</string>
+    <string name="record_failed" formatted="false">"Nepavyko įrašyti. Patikrinkite prieigą prie mikrofono ir fono apribojimus."</string>
+    <string name="recognize_failed" formatted="false">"Kalbos atpažinimas nepavyko. Patikrinkite laisvą vietą ir paleiskite programą iš naujo."</string>
+    <string name="editing_status" formatted="false">"Redagavimas"</string>
+    <string name="timeout" formatted="false">"Baigėsi laikas."</string>
+    <string name="editor_changed" formatted="false">"Pakeistas įvesties laukas arba žymeklis. Diktantas atšauktas."</string>
+    <string name="dictation_cancelled" formatted="false">"Diktantas atšauktas."</string>
+    <string name="overlay_failed" formatted="false">"Nepavyko parodyti mikrofono. Patikrinkite pritaikymo neįgaliesiems nustatymus."</string>
+    <string name="start_dictation" formatted="false">"Pradėkite diktuoti. Laikykite, kad judėtumėte."</string>
+    <string name="hold_cancel" formatted="false">"Palaikykite, kad atšauktumėte."</string>
+    <string name="start" formatted="false">"Pradėti"</string>
+    <string name="finishing" formatted="false">"Apdaila"</string>
+    <string name="deselect" formatted="false">"Prieš diktuodami išvalykite pasirinkimą."</string>
+    <string name="mic_permission" formatted="false">"Leisti prieigą prie mikrofono Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Dar kartą pasirinkite įvesties lauką."</string>
+    <string name="starting" formatted="false">"Pradedama…"</string>
+    <string name="insert_original" formatted="false">"Įterpti neredaguojant"</string>
+    <string name="insert_failed" formatted="false">"Programėlė teksto nepriėmė."</string>
+    <string name="test_dictation" formatted="false">"Diktanto testas"</string>
+    <string name="tap_mic" formatted="false">"Bakstelėkite mikrofoną virš klaviatūros"</string>
+    <string name="timed_out" formatted="false">"Baigėsi laikas. Bandykite dar kartą."</string>
+    <string name="enter_text" formatted="false">"Įveskite tekstą"</string>
+    <string name="listen" formatted="false">"Klausyk"</string>
+    <string name="swap" formatted="false">"Sukeisti kalbas"</string>
+    <string name="clear_both" formatted="false">"Išvalykite abi frazes"</string>
+    <string name="choose_language" formatted="false">"Pasirinkite kalbą"</string>
+    <string name="your_phrase" formatted="false">"Jūsų frazė"</string>
+    <string name="their_phrase" formatted="false">"Kito kalbėtojo frazė"</string>
+    <string name="stop" formatted="false">"Sustok"</string>
+    <string name="abort" formatted="false">"Atšaukti"</string>
+    <string name="speak_language" formatted="false">"Kalbėk"</string>
+    <string name="select_mic" formatted="false">"Pasirinkite mikrofoną"</string>
+    <string name="login_translate" formatted="false">"Prisijunkite, kad išverstumėte"</string>
+    <string name="speaker_language" formatted="false">"Pranešėjo kalba"</string>
+    <string name="enter_phrase" formatted="false">"Įveskite frazę"</string>
+    <string name="translate" formatted="false">"Išversti"</string>
+    <string name="recognizing_wait" formatted="false">"Atpažįstama kalba…"</string>
+    <string name="record_interrupted" formatted="false">"Įrašymas nutrauktas."</string>
+    <string name="preparing" formatted="false">"Ruošiamasi…"</string>
+    <string name="no_recognizer" formatted="false">"Nėra kalbos atpažinimo paslaugos. Vietoj to įveskite tekstą."</string>
+    <string name="recognition" formatted="false">"Kalbos atpažinimas"</string>
+    <string name="cloud_permission" formatted="false">"Atpažinimas įrenginyje nepasiekiamas. „Android“ gali siųsti garsą kalbos paslaugų teikėjui. Leisti tai vienai frazei?"</string>
+    <string name="allow" formatted="false">"Leisti"</string>
+    <string name="speak_now" formatted="false">"Kalbėk dabar"</string>
+    <string name="listening" formatted="false">"Įrašoma…"</string>
+    <string name="try_again" formatted="false">"Nepavyko suprasti frazės. Bandykite dar kartą."</string>
+    <string name="allow_mic" formatted="false">"Leisti prieiti prie mikrofono."</string>
+    <string name="no_result" formatted="false">"Kalba neatpažinta. Patikrinkite kalbos paketą arba įveskite tekstą."</string>
+    <string name="repeat_phrase" formatted="false">"Pakartokite frazę."</string>
+    <string name="type_instead" formatted="false">"Kalbos atpažinimas nepasiekiamas. Vietoj to įveskite tekstą."</string>
+    <string name="translating" formatted="false">"Verčiama…"</string>
+    <string name="tts_too_long" formatted="false">"Ši frazė per ilga, kad ją būtų galima perskaityti garsiai."</string>
+    <string name="check_voices" formatted="false">"Patikrinkite „Android“ įdiegtus balsus."</string>
+    <string name="login_success" formatted="false">"Gautas atsakymas. Grįžkite į programą, kad užbaigtumėte prisijungimą."</string>
+    <string name="login_failed" formatted="false">"Nepavyko prisijungti. Grįžkite į programą ir bandykite dar kartą."</string>
+    <string name="login_timeout" formatted="false">"Baigėsi prisijungimo laikas. Bandykite dar kartą."</string>
+    <string name="code_expired" formatted="false">"Prisijungimo kodas baigėsi. Pasirinkite paskyrą ir prisijunkite dar kartą."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT paskyra"</string>
+    <string name="no_plan" formatted="false">"Prisijungta be prieigos prie plano. Leiskite programai naudoti jūsų „ChatGPT“ planą."</string>
+    <string name="refresh_models" formatted="false">"Atnaujinkite modelių sąrašą."</string>
+    <string name="connect_account" formatted="false">"Prijunkite „ChatGPT“ programos nustatymuose."</string>
+    <string name="key_unavailable" formatted="false">"„Android“ raktas nepasiekiamas. Atrakinkite įrenginį ir bandykite dar kartą."</string>
+    <string name="save_failed" formatted="false">"Nepavyko išsaugoti prisijungimo šiame įrenginyje."</string>
+    <string name="invalid_response" formatted="false">"Nepavyko patikrinti OpenAI atsakymo. Prisijunkite dar kartą."</string>
+    <string name="permission_denied" formatted="false">"Leidimas nebuvo suteiktas. Prisijunkite dar kartą arba naudokite diktavimą neprisijungus."</string>
+    <string name="no_models" formatted="false">"OpenAI nepateikė galimų modelių. Patikrinkite leidimą naudoti planą."</string>
+    <string name="answer_long" formatted="false">"Atsakymas per ilgas."</string>
+    <string name="refusal" formatted="false">"„ChatGPT“ atmetė užklausą."</string>
+    <string name="answer_large" formatted="false">"Atsakymas per didelis."</string>
+    <string name="interrupted" formatted="false">"Apdorojimas nutrauktas."</string>
+    <string name="invalid_text" formatted="false">"Atsakymo įterpti negalima."</string>
+    <string name="not_finished" formatted="false">"„ChatGPT“ nebaigė apdorojimo."</string>
+    <string name="incomplete" formatted="false">"Ryšys nutrūko. Neišsamus atsakymas nebuvo įterptas."</string>
+    <string name="reauthorize" formatted="false">"Dar kartą prisijunkite prie „ChatGPT“ programos nustatymuose."</string>
+    <string name="access_denied" formatted="false">"OpenAI uždrausta prieiga. Patikrinkite leidimus, regioną ir plano prieinamumą."</string>
+    <string name="usage_limit" formatted="false">"Pasiektas „ChatGPT“ limitas. Nustatymuose atidarykite Naudojimas ir apribojimai."</string>
+    <string name="openai_error" formatted="false">"OpenAI klaida"</string>
+    <string name="check_account" formatted="false">"Patikrinkite prisijungimą ir pasirinktą modelį."</string>
+    <string name="network_timeout" formatted="false">"Baigėsi laikas. Patikrinkite savo interneto ryšį."</string>
+    <string name="no_connection" formatted="false">"Nepavyko pasiekti „OpenAI“. Patikrinkite savo interneto ryšį."</string>
+    <string name="verify_failed" formatted="false">"Nepavyko patikrinti atsakymo. Patikrinkite datą ir laiką ir prisijunkite dar kartą."</string>
+    <string name="large_response" formatted="false">"OpenAI atsakas per didelis."</string>
+    <string name="app_language" formatted="false">"Programos kalba"</string>
+    <string name="original_style" formatted="false">"Kaip kalbama"</string>
+    <string name="friendly" formatted="false">"Draugiškas"</string>
+    <string name="business" formatted="false">"Profesionalus"</string>
+    <string name="technical" formatted="false">"Techninė"</string>
+    <string name="brief" formatted="false">"Glaustai"</string>
+    <string name="gen_z" formatted="false">"Gen Z slengas"</string>
+    <string name="no_swearing" formatted="false">"Jokių nešvankybių"</string>
+    <string name="swearing" formatted="false">"Su keiksmažodžiais"</string>
+    <string name="why" formatted="false">"Ši paslauga rodo mikrofoną virš klaviatūros ir įterpia tekstą į pasirinktą lauką. Bakstelėkite, kad įrašytumėte. Kai redagavimas įjungtas, tekstas patenka į „ChatGPT“. Programėlė nesiunčia pranešimų."</string>
+</resources>

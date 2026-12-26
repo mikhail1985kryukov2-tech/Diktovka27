@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Atjauninājumi"</string>
+    <string name="update_failed" formatted="false">"Nevarēja sasniegt GitHub. Vēlāk mēģiniet vēlreiz."</string>
+    <string name="up_to_date" formatted="false">"Aktuāli. Instalēta versija"</string>
+    <string name="new_version" formatted="false">"Pieejama jauna versija"</string>
+    <string name="release_intro" formatted="false">"Tas atver laidienu vietnē GitHub. Lai saglabātu datus, instalējiet APK, izmantojot pašreizējo versiju."</string>
+    <string name="open_github" formatted="false">"Atveriet GitHub"</string>
+    <string name="later" formatted="false">"Vēlāk"</string>
+    <string name="hide_version" formatted="false">"Paslēpt līdz nākamajai versijai"</string>
+    <string name="update_now" formatted="false">"Atjauninājums vietnē GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android krātuve nav pieejama. Atbloķējiet tālruni un mēģiniet vēlreiz."</string>
+    <string name="account_connected" formatted="false">"Konts ir pievienots"</string>
+    <string name="usage_note" formatted="false">"Teksta rediģēšanai un tulkošanai izmantojiet savu ChatGPT plāna pabalstu vai pieejamos kredītus."</string>
+    <string name="done" formatted="false">"Gatavs"</string>
+    <string name="limits" formatted="false">"Ierobežojumi"</string>
+    <string name="settings" formatted="false">"Iestatījumi"</string>
+    <string name="complete_login" formatted="false">"Piecu minūšu laikā pabeidziet pierakstīšanos, izmantojot pārlūkprogrammu."</string>
+    <string name="cancel_login" formatted="false">"Atcelt pierakstīšanos"</string>
+    <string name="dictation" formatted="false">"Dikts"</string>
+    <string name="conversation" formatted="false">"Saruna"</string>
+    <string name="full_required" formatted="false">"Nepieciešama pilna versija"</string>
+    <string name="missing_model" formatted="false">"Šim nelielajam atjauninājumam ir nepieciešami esošie runas faili. Instalējiet pilnu tās pašas vai jaunākas versijas APK, neatinstalējot lietotni."</string>
+    <string name="open_releases" formatted="false">"Skatīt izlaidumus"</string>
+    <string name="preparing_model" formatted="false">"Notiek runas atpazīšanas sagatavošana…"</string>
+    <string name="model_failed" formatted="false">"Nevarēja instalēt runas modeli"</string>
+    <string name="model_space" formatted="false">"Lai izsaiņotu modeli, jums ir nepieciešams 250 MB brīvas vietas."</string>
+    <string name="retry" formatted="false">"Mēģiniet vēlreiz"</string>
+    <string name="mic_access" formatted="false">"Piekļuve mikrofonam"</string>
+    <string name="mic_note" formatted="false">"Ierakstīšana sākas, kad pieskaraties mikrofonam."</string>
+    <string name="grant_access" formatted="false">"Atļaut piekļuvi"</string>
+    <string name="voice_input" formatted="false">"Balss ievade"</string>
+    <string name="enable_note" formatted="false">"Iespējojiet Diktovka 27 Android pieejamības iestatījumos. Mikrofons parādīsies virs tastatūras."</string>
+    <string name="enable_service" formatted="false">"Iespējot pakalpojumu"</string>
+    <string name="android_setup" formatted="false">"Android iestatīšana"</string>
+    <string name="editing" formatted="false">"Teksta rediģēšana"</string>
+    <string name="editing_note" formatted="false">"ChatGPT saņem tekstu rediģēšanai. Audio paliek tālrunī."</string>
+    <string name="sign_in" formatted="false">"Pierakstieties pakalpojumā ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Diktējiet bezsaistē"</string>
+    <string name="ready" formatted="false">"Gatavs"</string>
+    <string name="try_dictation" formatted="false">"Izmēģiniet diktātu"</string>
+    <string name="no_edit" formatted="false">"Nav rediģēšanas"</string>
+    <string name="with_chatgpt" formatted="false">"Izmantojot ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Rediģēt, izmantojot ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT saņem atpazīto tekstu rediģēšanai. Audio paliek tālrunī."</string>
+    <string name="login" formatted="false">"Pierakstīties"</string>
+    <string name="cancel" formatted="false">"Atcelt"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT stils"</string>
+    <string name="style" formatted="false">"Stils"</string>
+    <string name="message_style" formatted="false">"Ziņojuma stils"</string>
+    <string name="vocabulary" formatted="false">"Vārdu izvēle"</string>
+    <string name="stop_recording" formatted="false">"Pārtraukt ierakstīšanu"</string>
+    <string name="pause_short" formatted="false">"1,5 s pauze"</string>
+    <string name="pause_long" formatted="false">"3 s pauze"</string>
+    <string name="manual" formatted="false">"Manuāli"</string>
+    <string name="close" formatted="false">"Aizvērt"</string>
+    <string name="switch_sound" formatted="false">"Pārslēgšanas skaņa"</string>
+    <string name="accounts" formatted="false">"Konti"</string>
+    <string name="model" formatted="false">"Modelis"</string>
+    <string name="choose" formatted="false">"Izvēlieties"</string>
+    <string name="loading_models" formatted="false">"Notiek modeļu ielāde…"</string>
+    <string name="usage" formatted="false">"Lietošana un ierobežojumi"</string>
+    <string name="test_style" formatted="false">"Testa stils un savienojums"</string>
+    <string name="how_to" formatted="false">"Kā lietot"</string>
+    <string name="check_now" formatted="false">"Pārbaudiet"</string>
+    <string name="checking_updates" formatted="false">"Notiek atjauninājumu pārbaude…"</string>
+    <string name="about" formatted="false">"Par"</string>
+    <string name="style_words" formatted="false">"Stils un vārdu izvēle"</string>
+    <string name="test_cost" formatted="false">"Tikai šis paraugs tiks nosūtīts uz ChatGPT. Tas izmanto vienu pieprasījumu no jūsu plāna."</string>
+    <string name="working_sample" formatted="false">"Notiek parauga rediģēšana…"</string>
+    <string name="manual_settings" formatted="false">"Manuāli atveriet iestatījumus."</string>
+    <string name="instructions" formatted="false">"Dikts\nPieskarieties mikrofonam virs tastatūras. Pieskarieties vēlreiz, lai apturētu, vai turiet, lai atceltu. Ieraksts var ilgt līdz 30 sekundēm.\n\nPirms ierakstīšanas turiet mikrofonu, lai pārvietotu to uz otru pusi.\n\nRediģēšana\nJa savienojums pārtrūkst, jums ir 15 sekundes, lai ievietotu oriģinālo tekstu. Pirms nosūtīšanas pārbaudiet vārdus un numurus.\n\nSaruna\nIzvēlieties divas valodas. Pieskarieties mikrofonam runājošās personas pusē. Tulkošanai ir nepieciešams ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Iespējojiet Diktovka 27 Android pieejamības iestatījumos. Saglabājiet pašreizējo tastatūru.\n\nJa Android ierobežo piekļuvi, atveriet lietotnes informācijas ekrānu. Atļaut ierobežotos iestatījumus var tikt parādīti augšējā labajā izvēlnē. Piešķiriet piekļuvi tikai tām lietotnēm, kurām uzticaties.\n\nJa mikrofons pazūd pēc tālruņa bloķēšanas, pārbaudiet automātisko palaišanu, darbību fonā un akumulatora iestatījumus."</string>
+    <string name="app_info" formatted="false">"Lietotnes informācija"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Balss ievade un runas tulkošana.\n\nDikts\nJūsu ierīcē tiek atpazīta krievu runa. Lietojumprogramma pārbauda vienas rakstzīmes atstarpi abās kursora pusēs. Tas nenosūta jūsu sarunu vēsturi.\n\nSaruna\nAndroid atpazīst citas valodas. Tiešsaistes runas atpazīšanai nepieciešama atsevišķa atļauja. Runas atskaņošana ir atkarīga no instalētajām balsīm.\n\nDati\nRediģēšanai vai tulkošanai uz OpenAI tiek nosūtīts tikai pašreizējais teksts un instrukcijas. Programma nesaglabā audio vai vēsturi diskā. Android Keystore aizsargā pierakstīšanās datus.\n\nAtjauninājumi\nPēc atvēršanas lietotne pārbauda GitHub jaunāko versiju. Šīs pārbaudes neietver tekstu, audio vai pierakstīšanās datus.\n\nRunas atpazīšanas pamatā ir Govorun 2 versija 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 un Silero VAD. Licences ir iekļautas."</string>
+    <string name="choose_model" formatted="false">"Izvēlieties modeli"</string>
+    <string name="saving" formatted="false">"Notiek saglabāšana…"</string>
+    <string name="unfinished_login" formatted="false">"Pierakstīšanās nav pabeigta"</string>
+    <string name="new_account" formatted="false">"Pievienojiet citu kontu"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT konti"</string>
+    <string name="select_account" formatted="false">"Izvēlieties kontu"</string>
+    <string name="login_again" formatted="false">"Pierakstieties vēlreiz"</string>
+    <string name="sign_out" formatted="false">"Izrakstīties"</string>
+    <string name="signing_out" formatted="false">"Notiek izrakstīšanās…"</string>
+    <string name="signed_out" formatted="false">"Izrakstījies."</string>
+    <string name="signed_out_local" formatted="false">"Signed out on this device. Pārbaudiet piekļuvi ChatGPT iestatījumos."</string>
+    <string name="connecting" formatted="false">"Notiek savienojuma izveide…"</string>
+    <string name="signing_in" formatted="false">"Notiek pierakstīšanās pakalpojumā ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Notiek piekļuves pārbaude…"</string>
+    <string name="login_cancelled" formatted="false">"Pierakstīšanās atcelta. Lai pierakstītos, izmantojiet sistēmas pārlūkprogrammu."</string>
+    <string name="back" formatted="false">"Atpakaļ"</string>
+    <string name="no_mic" formatted="false">"Netika atrasts neviens mikrofons, kas atbalsta 16 kHz."</string>
+    <string name="mic_busy" formatted="false">"Mikrofons ir aizņemts vai atspējots."</string>
+    <string name="recording" formatted="false">"Ierakstīšana"</string>
+    <string name="recording_error" formatted="false">"Ierakstīšana negaidīti tika pārtraukta. Pārbaudiet mikrofonu."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Runa nav konstatēta. Pārbaudiet piekļuvi mikrofonam un mēģiniet vēlreiz."</string>
+    <string name="recognizing" formatted="false">"Runas atpazīšana"</string>
+    <string name="unclear" formatted="false">"Nevarēja saprast frāzi. Lūdzu, atkārtojiet to."</string>
+    <string name="record_failed" formatted="false">"Nevarēja ierakstīt. Pārbaudiet piekļuvi mikrofonam un fona ierobežojumus."</string>
+    <string name="recognize_failed" formatted="false">"Speech recognition failed. Pārbaudiet brīvo vietu un restartējiet lietotni."</string>
+    <string name="editing_status" formatted="false">"Rediģēšana"</string>
+    <string name="timeout" formatted="false">"Noildze."</string>
+    <string name="editor_changed" formatted="false">"Ievades lauks vai kursors ir mainīts. Dikts atcelts."</string>
+    <string name="dictation_cancelled" formatted="false">"Dikts atcelts."</string>
+    <string name="overlay_failed" formatted="false">"Could not show the microphone. Pārbaudiet pieejamības iestatījumus."</string>
+    <string name="start_dictation" formatted="false">"Sāciet diktēt. Turiet, lai pārvietotos."</string>
+    <string name="hold_cancel" formatted="false">"Turiet, lai atceltu."</string>
+    <string name="start" formatted="false">"Sākt"</string>
+    <string name="finishing" formatted="false">"Apdare"</string>
+    <string name="deselect" formatted="false">"Pirms diktēšanas notīriet atlasi."</string>
+    <string name="mic_permission" formatted="false">"Atļaut piekļuvi mikrofonam Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Vēlreiz atlasiet ievades lauku."</string>
+    <string name="starting" formatted="false">"Sāk..."</string>
+    <string name="insert_original" formatted="false">"Ievietot bez rediģēšanas"</string>
+    <string name="insert_failed" formatted="false">"The app did not accept the text."</string>
+    <string name="test_dictation" formatted="false">"Diktāta ieskaite"</string>
+    <string name="tap_mic" formatted="false">"Tap the microphone above the keyboard"</string>
+    <string name="timed_out" formatted="false">"Noildze. Mēģiniet vēlreiz."</string>
+    <string name="enter_text" formatted="false">"Ierakstiet tekstu"</string>
+    <string name="listen" formatted="false">"Klausies"</string>
+    <string name="swap" formatted="false">"Mainiet valodas"</string>
+    <string name="clear_both" formatted="false">"Notīriet abas frāzes"</string>
+    <string name="choose_language" formatted="false">"Izvēlieties valodu"</string>
+    <string name="your_phrase" formatted="false">"Jūsu frāze"</string>
+    <string name="their_phrase" formatted="false">"Cita runātāja frāze"</string>
+    <string name="stop" formatted="false">"Stop"</string>
+    <string name="abort" formatted="false">"Atcelt"</string>
+    <string name="speak_language" formatted="false">"Runājiet"</string>
+    <string name="select_mic" formatted="false">"Izvēlieties mikrofonu"</string>
+    <string name="login_translate" formatted="false">"Pierakstieties, lai tulkotu"</string>
+    <string name="speaker_language" formatted="false">"Runātāja valoda"</string>
+    <string name="enter_phrase" formatted="false">"Ievadiet frāzi"</string>
+    <string name="translate" formatted="false">"Tulkot"</string>
+    <string name="recognizing_wait" formatted="false">"Runas atpazīšana…"</string>
+    <string name="record_interrupted" formatted="false">"Ierakstīšana pārtraukta."</string>
+    <string name="preparing" formatted="false">"Notiek sagatavošana…"</string>
+    <string name="no_recognizer" formatted="false">"No speech recognition service. Tā vietā ierakstiet tekstu."</string>
+    <string name="recognition" formatted="false">"Runas atpazīšana"</string>
+    <string name="cloud_permission" formatted="false">"Atpazīšana ierīcē nav pieejama. Android var nosūtīt audio runas pakalpojumu sniedzējam. Vai atļaut to vienai frāzei?"</string>
+    <string name="allow" formatted="false">"Atļaut"</string>
+    <string name="speak_now" formatted="false">"Runājiet tagad"</string>
+    <string name="listening" formatted="false">"Notiek ierakstīšana…"</string>
+    <string name="try_again" formatted="false">"Could not understand the phrase. Mēģiniet vēlreiz."</string>
+    <string name="allow_mic" formatted="false">"Atļaut piekļuvi mikrofonam."</string>
+    <string name="no_result" formatted="false">"Runa nav atpazīta. Check the language pack or type the text."</string>
+    <string name="repeat_phrase" formatted="false">"Atkārtojiet frāzi."</string>
+    <string name="type_instead" formatted="false">"Speech recognition unavailable. Tā vietā ierakstiet tekstu."</string>
+    <string name="translating" formatted="false">"Notiek tulkošana…"</string>
+    <string name="tts_too_long" formatted="false">"Šī frāze ir pārāk gara, lai to lasītu skaļi."</string>
+    <string name="check_voices" formatted="false">"Pārbaudiet Android ierīcē instalētās balsis."</string>
+    <string name="login_success" formatted="false">"Atbilde saņemta. Return to the app to finish signing in."</string>
+    <string name="login_failed" formatted="false">"Pierakstīšanās neizdevās. Return to the app and try again."</string>
+    <string name="login_timeout" formatted="false">"Pierakstīšanās noildze. Mēģiniet vēlreiz."</string>
+    <string name="code_expired" formatted="false">"The sign-in code expired. Izvēlieties kontu un pierakstieties vēlreiz."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT konts"</string>
+    <string name="no_plan" formatted="false">"Signed in without plan access. Allow the app to use your ChatGPT plan."</string>
+    <string name="refresh_models" formatted="false">"Atsvaidziniet modeļu sarakstu."</string>
+    <string name="connect_account" formatted="false">"Connect ChatGPT in the app settings."</string>
+    <string name="key_unavailable" formatted="false">"Android atslēga nav pieejama. Atbloķējiet ierīci un mēģiniet vēlreiz."</string>
+    <string name="save_failed" formatted="false">"Nevarēja saglabāt pierakstīšanos šajā ierīcē."</string>
+    <string name="invalid_response" formatted="false">"Nevarēja pārbaudīt OpenAI atbildi. Pierakstieties vēlreiz."</string>
+    <string name="permission_denied" formatted="false">"Atļauja netika dota. Sign in again or use offline dictation."</string>
+    <string name="no_models" formatted="false">"OpenAI neatgrieza nevienu pieejamu modeļu. Pārbaudiet atļauju izmantot savu plānu."</string>
+    <string name="answer_long" formatted="false">"Atbilde pārāk gara."</string>
+    <string name="refusal" formatted="false">"ChatGPT noraidīja pieprasījumu."</string>
+    <string name="answer_large" formatted="false">"Atbilde pārāk liela."</string>
+    <string name="interrupted" formatted="false">"Apstrāde pārtraukta."</string>
+    <string name="invalid_text" formatted="false">"Atbildi nevar ievietot."</string>
+    <string name="not_finished" formatted="false">"ChatGPT nepabeidza apstrādi."</string>
+    <string name="incomplete" formatted="false">"Savienojums pazudis. Nepilnīgā atbilde netika ievietota."</string>
+    <string name="reauthorize" formatted="false">"Lietotnes iestatījumos vēlreiz pierakstieties pakalpojumā ChatGPT."</string>
+    <string name="access_denied" formatted="false">"OpenAI liegta piekļuve. Pārbaudiet atļaujas, reģionu un plāna pieejamību."</string>
+    <string name="usage_limit" formatted="false">"Sasniegts ChatGPT ierobežojums. Iestatījumos atveriet sadaļu Lietošana un ierobežojumi."</string>
+    <string name="openai_error" formatted="false">"OpenAI kļūda"</string>
+    <string name="check_account" formatted="false">"Pārbaudiet savu pierakstīšanos un izvēlēto modeli."</string>
+    <string name="network_timeout" formatted="false">"Noildze. Pārbaudiet interneta savienojumu."</string>
+    <string name="no_connection" formatted="false">"Nevarēja sasniegt OpenAI. Pārbaudiet interneta savienojumu."</string>
+    <string name="verify_failed" formatted="false">"Nevarēja pārbaudīt atbildi. Pārbaudiet datumu un laiku un pierakstieties vēlreiz."</string>
+    <string name="large_response" formatted="false">"OpenAI atbilde ir pārāk liela."</string>
+    <string name="app_language" formatted="false">"Lietotnes valoda"</string>
+    <string name="original_style" formatted="false">"Kā runāts"</string>
+    <string name="friendly" formatted="false">"Draudzīgs"</string>
+    <string name="business" formatted="false">"Profesionāls"</string>
+    <string name="technical" formatted="false">"Tehniski"</string>
+    <string name="brief" formatted="false">"Īsi"</string>
+    <string name="gen_z" formatted="false">"Z paaudzes slengs"</string>
+    <string name="no_swearing" formatted="false">"Nekādas rupjības"</string>
+    <string name="swearing" formatted="false">"Ar rupjībām"</string>
+    <string name="why" formatted="false">"Šis pakalpojums parāda mikrofonu virs tastatūras un ievieto tekstu atlasītajā laukā. Pieskarieties, lai ierakstītu. Kad rediģēšana ir iespējota, teksts tiek pārsūtīts uz ChatGPT. Lietotne nesūta ziņojumus."</string>
+</resources>

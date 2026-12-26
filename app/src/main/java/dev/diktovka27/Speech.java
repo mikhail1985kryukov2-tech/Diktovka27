@@ -60,7 +60,7 @@ final class Speech implements AutoCloseable {
         int start=first*32<6000?0:Math.max(0,first-15);
         int end=Math.min(frames,last+12);
         float[] phrase=Arrays.copyOfRange(samples,N*start,N*end);
-        try { return recognizer.decode(phrase,false).getText().trim(); }
+        try { return recognizer.decode(phrase); }
         finally {Arrays.fill(phrase,0);}
     }
     public void close() throws OrtException {

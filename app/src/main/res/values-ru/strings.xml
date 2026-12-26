@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Обновления"</string>
+    <string name="update_failed" formatted="false">"Не удалось связаться с GitHub. Повторите проверку позже."</string>
+    <string name="up_to_date" formatted="false">"Новых версий нет. Установлена версия"</string>
+    <string name="new_version" formatted="false">"Доступна версия"</string>
+    <string name="release_intro" formatted="false">"Откроется страница релиза на GitHub. Установите APK поверх текущей версии, сохранив данные."</string>
+    <string name="open_github" formatted="false">"Открыть GitHub"</string>
+    <string name="later" formatted="false">"Позже"</string>
+    <string name="hide_version" formatted="false">"Скрыть до следующей версии"</string>
+    <string name="update_now" formatted="false">"Обновить на GitHub"</string>
+    <string name="app_name" formatted="false">"Диктовка 27"</string>
+    <string name="storage_locked" formatted="false">"Хранилище Android недоступно. Разблокируйте телефон и повторите попытку."</string>
+    <string name="account_connected" formatted="false">"Аккаунт подключён"</string>
+    <string name="usage_note" formatted="false">"Правка и перевод текста расходуют лимит вашего плана ChatGPT или доступные кредиты."</string>
+    <string name="done" formatted="false">"Готово"</string>
+    <string name="limits" formatted="false">"Лимиты"</string>
+    <string name="settings" formatted="false">"Настройки"</string>
+    <string name="complete_login" formatted="false">"Завершите вход в браузере в течение пяти минут."</string>
+    <string name="cancel_login" formatted="false">"Отменить вход"</string>
+    <string name="dictation" formatted="false">"Диктовка"</string>
+    <string name="conversation" formatted="false">"Разговор"</string>
+    <string name="full_required" formatted="false">"Нужна полная сборка"</string>
+    <string name="missing_model" formatted="false">"Это компактное обновление. На устройстве нет файлов распознавания речи. Установите полный APK этой же или более новой версии поверх приложения. Данные удалять не нужно."</string>
+    <string name="open_releases" formatted="false">"Открыть релизы"</string>
+    <string name="preparing_model" formatted="false">"Подготовка распознавания…"</string>
+    <string name="model_failed" formatted="false">"Не удалось установить модель"</string>
+    <string name="model_space" formatted="false">"Для распаковки требуется 250 МБ свободного места."</string>
+    <string name="retry" formatted="false">"Повторить"</string>
+    <string name="mic_access" formatted="false">"Доступ к микрофону"</string>
+    <string name="mic_note" formatted="false">"Запись начинается при нажатии на микрофон."</string>
+    <string name="grant_access" formatted="false">"Разрешить доступ"</string>
+    <string name="voice_input" formatted="false">"Голосовой ввод"</string>
+    <string name="enable_note" formatted="false">"Включите «Диктовку 27» в специальных возможностях Android. Микрофон появится над клавиатурой."</string>
+    <string name="enable_service" formatted="false">"Включить службу"</string>
+    <string name="android_setup" formatted="false">"Настройка Android"</string>
+    <string name="editing" formatted="false">"Обработка текста"</string>
+    <string name="editing_note" formatted="false">"Для правки в ChatGPT передаётся текст. Аудио остаётся на телефоне."</string>
+    <string name="sign_in" formatted="false">"Войти в ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Диктовать без сети"</string>
+    <string name="ready" formatted="false">"Готово к работе"</string>
+    <string name="try_dictation" formatted="false">"Проверить диктовку"</string>
+    <string name="no_edit" formatted="false">"Без правки"</string>
+    <string name="with_chatgpt" formatted="false">"С ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Правка в ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"Для правки в ChatGPT передаётся распознанный текст. Аудио остаётся на телефоне."</string>
+    <string name="login" formatted="false">"Войти"</string>
+    <string name="cancel" formatted="false">"Отмена"</string>
+    <string name="chatgpt_style" formatted="false">"Стиль в ChatGPT"</string>
+    <string name="style" formatted="false">"Стиль"</string>
+    <string name="message_style" formatted="false">"Стиль сообщения"</string>
+    <string name="vocabulary" formatted="false">"Лексика"</string>
+    <string name="stop_recording" formatted="false">"Остановка записи"</string>
+    <string name="pause_short" formatted="false">"Пауза 1,5 с"</string>
+    <string name="pause_long" formatted="false">"Пауза 3 с"</string>
+    <string name="manual" formatted="false">"Вручную"</string>
+    <string name="close" formatted="false">"Закрыть"</string>
+    <string name="switch_sound" formatted="false">"Звук переключения"</string>
+    <string name="accounts" formatted="false">"Аккаунты"</string>
+    <string name="model" formatted="false">"Модель"</string>
+    <string name="choose" formatted="false">"Выбрать"</string>
+    <string name="loading_models" formatted="false">"Загрузка моделей…"</string>
+    <string name="usage" formatted="false">"Расход и лимиты"</string>
+    <string name="test_style" formatted="false">"Проверить стиль и связь"</string>
+    <string name="how_to" formatted="false">"Как пользоваться"</string>
+    <string name="check_now" formatted="false">"Проверить"</string>
+    <string name="checking_updates" formatted="false">"Проверяю обновления…"</string>
+    <string name="about" formatted="false">"О приложении"</string>
+    <string name="style_words" formatted="false">"Стиль и лексика"</string>
+    <string name="test_cost" formatted="false">"В ChatGPT уйдёт только этот пример. Один запрос расходует лимит плана."</string>
+    <string name="working_sample" formatted="false">"Правка примера…"</string>
+    <string name="manual_settings" formatted="false">"Откройте настройки вручную."</string>
+    <string name="instructions" formatted="false">"Диктовка\nНажмите на микрофон над клавиатурой. Повторное нажатие завершает запись, удержание отменяет её. Одна запись длится до 30 секунд.\n\nУдерживайте микрофон до начала записи, чтобы перенести его на другой край экрана.\n\nПравка\nЕсли связь прервалась, в течение 15 секунд можно вставить исходный текст. Перед отправкой проверьте имена и числа.\n\nРазговор\nВыберите два языка. Нажмите на микрофон рядом с языком говорящего. Для перевода нужен доступ к ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Включите «Диктовку 27» в специальных возможностях Android. Текущую клавиатуру можно оставить.\n\nЕсли Android ограничил доступ, откройте сведения о приложении. Пункт «Разрешить ограниченные настройки» может находиться в меню справа вверху. Предоставляйте доступ только доверенным приложениям.\n\nЕсли микрофон пропадает после блокировки экрана, проверьте автозапуск, работу в фоне и настройки энергосбережения Android."</string>
+    <string name="app_info" formatted="false">"Сведения о приложении"</string>
+    <string name="name_version" formatted="false">"Диктовка 27"</string>
+    <string name="about_text" formatted="false">"Голосовой ввод и перевод речи.\n\nДиктовка\nРусская речь распознаётся на устройстве. Для расстановки пробелов приложение проверяет соседние с курсором символы. Переписка не передаётся.\n\nРазговор\nДругие языки распознаёт служба Android. Для сетевого распознавания требуется отдельное подтверждение. Озвучивание зависит от установленных голосов.\n\nОбработка данных\nДля правки и перевода в OpenAI передаётся текст текущей фразы. Приложение не сохраняет аудио и историю на диске. Данные входа защищены Android Keystore.\n\nОбновления\nПри открытии приложение запрашивает у GitHub сведения о последнем релизе. Текст, аудио и данные входа в этот запрос не попадают.\n\nМодуль распознавания основан на «Говоруне 2» 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 и Silero VAD. Лицензии включены в приложение."</string>
+    <string name="choose_model" formatted="false">"Выбор модели"</string>
+    <string name="saving" formatted="false">"Сохранение…"</string>
+    <string name="unfinished_login" formatted="false">"Незавершённый вход"</string>
+    <string name="new_account" formatted="false">"Добавить другой аккаунт"</string>
+    <string name="chatgpt_accounts" formatted="false">"Аккаунты ChatGPT"</string>
+    <string name="select_account" formatted="false">"Выбрать аккаунт"</string>
+    <string name="login_again" formatted="false">"Войти повторно"</string>
+    <string name="sign_out" formatted="false">"Выйти"</string>
+    <string name="signing_out" formatted="false">"Выход из аккаунта…"</string>
+    <string name="signed_out" formatted="false">"Выход выполнен."</string>
+    <string name="signed_out_local" formatted="false">"Вы вышли на этом устройстве. Проверьте доступ в настройках ChatGPT."</string>
+    <string name="connecting" formatted="false">"Подключение…"</string>
+    <string name="signing_in" formatted="false">"Вход в ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Проверка доступа…"</string>
+    <string name="login_cancelled" formatted="false">"Вход отменён. Для входа нужен системный браузер."</string>
+    <string name="back" formatted="false">"Назад"</string>
+    <string name="no_mic" formatted="false">"Не найден микрофон с частотой 16 кГц."</string>
+    <string name="mic_busy" formatted="false">"Микрофон занят или отключён."</string>
+    <string name="recording" formatted="false">"Запись"</string>
+    <string name="recording_error" formatted="false">"Запись прервалась. Проверьте микрофон."</string>
+    <string name="seconds" formatted="false">"с"</string>
+    <string name="no_speech" formatted="false">"Речь не обнаружена. Проверьте доступ к микрофону и повторите попытку."</string>
+    <string name="recognizing" formatted="false">"Распознавание"</string>
+    <string name="unclear" formatted="false">"Не удалось разобрать фразу. Повторите фразу."</string>
+    <string name="record_failed" formatted="false">"Не удалось записать речь. Проверьте доступ к микрофону и ограничения фоновой работы."</string>
+    <string name="recognize_failed" formatted="false">"Не удалось распознать речь. Проверьте свободное место и перезапустите приложение."</string>
+    <string name="editing_status" formatted="false">"Правка"</string>
+    <string name="timeout" formatted="false">"Время ожидания истекло."</string>
+    <string name="editor_changed" formatted="false">"Поле или курсор изменились. Диктовка отменена."</string>
+    <string name="dictation_cancelled" formatted="false">"Диктовка отменена."</string>
+    <string name="overlay_failed" formatted="false">"Не удалось показать микрофон. Проверьте настройки специальных возможностей."</string>
+    <string name="start_dictation" formatted="false">"Начать диктовку. Удерживайте для перемещения."</string>
+    <string name="hold_cancel" formatted="false">"Удерживайте для отмены."</string>
+    <string name="start" formatted="false">"Старт"</string>
+    <string name="finishing" formatted="false">"Завершение"</string>
+    <string name="deselect" formatted="false">"Снимите выделение перед диктовкой."</string>
+    <string name="mic_permission" formatted="false">"Разрешите доступ к микрофону в «Диктовке 27»."</string>
+    <string name="select_again" formatted="false">"Повторно выберите поле ввода."</string>
+    <string name="starting" formatted="false">"Старт…"</string>
+    <string name="insert_original" formatted="false">"Вставить без правки"</string>
+    <string name="insert_failed" formatted="false">"Приложение не приняло текст."</string>
+    <string name="test_dictation" formatted="false">"Проверка диктовки"</string>
+    <string name="tap_mic" formatted="false">"Нажмите на микрофон над клавиатурой"</string>
+    <string name="timed_out" formatted="false">"Время ожидания истекло. Повторите попытку."</string>
+    <string name="enter_text" formatted="false">"Ввести текст"</string>
+    <string name="listen" formatted="false">"Прослушать"</string>
+    <string name="swap" formatted="false">"Поменять языки местами"</string>
+    <string name="clear_both" formatted="false">"Очистить обе реплики"</string>
+    <string name="choose_language" formatted="false">"Выбрать язык"</string>
+    <string name="your_phrase" formatted="false">"Ваша фраза"</string>
+    <string name="their_phrase" formatted="false">"Фраза собеседника"</string>
+    <string name="stop" formatted="false">"Остановить"</string>
+    <string name="abort" formatted="false">"Отменить"</string>
+    <string name="speak_language" formatted="false">"Говорить"</string>
+    <string name="select_mic" formatted="false">"Выберите микрофон"</string>
+    <string name="login_translate" formatted="false">"Войдите для перевода"</string>
+    <string name="speaker_language" formatted="false">"Язык собеседника"</string>
+    <string name="enter_phrase" formatted="false">"Введите фразу"</string>
+    <string name="translate" formatted="false">"Перевести"</string>
+    <string name="recognizing_wait" formatted="false">"Распознавание…"</string>
+    <string name="record_interrupted" formatted="false">"Запись прервана."</string>
+    <string name="preparing" formatted="false">"Подготовка…"</string>
+    <string name="no_recognizer" formatted="false">"Нет службы распознавания. Введите текст с клавиатуры."</string>
+    <string name="recognition" formatted="false">"Распознавание речи"</string>
+    <string name="cloud_permission" formatted="false">"Локальное распознавание недоступно. Системная служба Android может передать аудио поставщику услуги. Разрешить для этой фразы?"</string>
+    <string name="allow" formatted="false">"Разрешить"</string>
+    <string name="speak_now" formatted="false">"Говорите"</string>
+    <string name="listening" formatted="false">"Идёт запись…"</string>
+    <string name="try_again" formatted="false">"Не удалось разобрать фразу. Повторите ещё раз."</string>
+    <string name="allow_mic" formatted="false">"Разрешите доступ к микрофону."</string>
+    <string name="no_result" formatted="false">"Речь не распознана. Проверьте языковой пакет или введите текст."</string>
+    <string name="repeat_phrase" formatted="false">"Повторите фразу."</string>
+    <string name="type_instead" formatted="false">"Распознавание недоступно. Введите текст."</string>
+    <string name="translating" formatted="false">"Перевод…"</string>
+    <string name="tts_too_long" formatted="false">"Фраза слишком длинная для озвучивания."</string>
+    <string name="check_voices" formatted="false">"Проверьте установленные голоса Android."</string>
+    <string name="login_success" formatted="false">"Ответ получен. Вернитесь в приложение для завершения входа."</string>
+    <string name="login_failed" formatted="false">"Вход не выполнен. Вернитесь в приложение и повторите попытку."</string>
+    <string name="login_timeout" formatted="false">"Время для входа истекло. Повторите попытку."</string>
+    <string name="code_expired" formatted="false">"Код входа истёк. Выберите аккаунт и войдите повторно."</string>
+    <string name="chatgpt_account" formatted="false">"Аккаунт ChatGPT"</string>
+    <string name="no_plan" formatted="false">"Вход выполнен без доступа к плану. Подтвердите разрешение на использование ChatGPT."</string>
+    <string name="refresh_models" formatted="false">"Обновите список моделей."</string>
+    <string name="connect_account" formatted="false">"Подключите ChatGPT в настройках приложения."</string>
+    <string name="key_unavailable" formatted="false">"Ключ Android недоступен. Разблокируйте устройство и повторите попытку."</string>
+    <string name="save_failed" formatted="false">"Не удалось сохранить вход на устройстве."</string>
+    <string name="invalid_response" formatted="false">"Проверка ответа OpenAI не пройдена. Войдите повторно."</string>
+    <string name="permission_denied" formatted="false">"Разрешение не получено. Можешь повторить вход или выбрать диктовку без сети."</string>
+    <string name="no_models" formatted="false">"OpenAI не вернул доступных моделей. Проверьте разрешение на использование плана."</string>
+    <string name="answer_long" formatted="false">"Слишком длинный ответ."</string>
+    <string name="refusal" formatted="false">"ChatGPT отклонил запрос."</string>
+    <string name="answer_large" formatted="false">"Слишком большой ответ."</string>
+    <string name="interrupted" formatted="false">"Обработка прервана."</string>
+    <string name="invalid_text" formatted="false">"Ответ не подходит для вставки."</string>
+    <string name="not_finished" formatted="false">"ChatGPT не завершил обработку."</string>
+    <string name="incomplete" formatted="false">"Связь прервалась. Неполный ответ не вставлен."</string>
+    <string name="reauthorize" formatted="false">"Войдите повторно в ChatGPT в настройках «Диктовки 27»."</string>
+    <string name="access_denied" formatted="false">"OpenAI не дал доступ. Проверьте разрешение, регион и доступность плана."</string>
+    <string name="usage_limit" formatted="false">"Лимит ChatGPT исчерпан. Откройте «Расход и лимиты» в настройках."</string>
+    <string name="openai_error" formatted="false">"Ошибка OpenAI"</string>
+    <string name="check_account" formatted="false">"Проверьте вход и выбранную модель."</string>
+    <string name="network_timeout" formatted="false">"Истекло время ожидания. Проверьте подключение к интернету."</string>
+    <string name="no_connection" formatted="false">"Нет связи с OpenAI. Проверьте подключение к интернету."</string>
+    <string name="verify_failed" formatted="false">"Не удалось проверить ответ. Проверьте дату и время и войдите повторно."</string>
+    <string name="large_response" formatted="false">"Слишком большой ответ OpenAI."</string>
+    <string name="app_language" formatted="false">"Язык приложения"</string>
+    <string name="original_style" formatted="false">"Как сказано"</string>
+    <string name="friendly" formatted="false">"Дружеский"</string>
+    <string name="business" formatted="false">"Деловой"</string>
+    <string name="technical" formatted="false">"Технический"</string>
+    <string name="brief" formatted="false">"Кратко"</string>
+    <string name="gen_z" formatted="false">"Зумерский"</string>
+    <string name="no_swearing" formatted="false">"Без мата"</string>
+    <string name="swearing" formatted="false">"С матом"</string>
+    <string name="why" formatted="false">"Служба показывает микрофон над клавиатурой и вставляет текст в выбранное поле. Запись начинается по нажатию. При включённой правке в ChatGPT передаётся текст. Приложение не отправляет сообщения."</string>
+</resources>

@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Cusbooneysii"</string>
+    <string name="update_failed" formatted="false">"Waa la gaadhi kari waayay GitHub. Isku day mar kale hadhow"</string>
+    <string name="up_to_date" formatted="false">"Ilaa hadda. Nooca la rakibay"</string>
+    <string name="new_version" formatted="false">"Nooc cusub ayaa la heli karaa"</string>
+    <string name="release_intro" formatted="false">"Tani waxay fureysaa sii deynta GitHub. Ku rakib APK nooca hadda jira si aad u ilaaliso xogtaada."</string>
+    <string name="open_github" formatted="false">"Fur GitHub"</string>
+    <string name="later" formatted="false">"Ka dib"</string>
+    <string name="hide_version" formatted="false">"Qari ilaa nooca xiga"</string>
+    <string name="update_now" formatted="false">"Cusbooneysii GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Kaydinta Android lama heli karo Fur telefoonkaaga oo isku day mar kale."</string>
+    <string name="account_connected" formatted="false">"Akoonka ku xidhan"</string>
+    <string name="usage_note" formatted="false">"Tafatirka iyo tarjumaada qoraalka isticmaal gunnada qorshahaaga ChatGPT ama dhibcaha la heli karo."</string>
+    <string name="done" formatted="false">"La sameeyay"</string>
+    <string name="limits" formatted="false">"Xaddid"</string>
+    <string name="settings" formatted="false">"Dejinta"</string>
+    <string name="complete_login" formatted="false">"Ku dhame ka gelida biraawsarkaaga shan daqiiqo gudahood."</string>
+    <string name="cancel_login" formatted="false">"Jooji gelida"</string>
+    <string name="dictation" formatted="false">"Digniin"</string>
+    <string name="conversation" formatted="false">"Wada sheekeysi"</string>
+    <string name="full_required" formatted="false">"Nooc buuxa ayaa loo baahan yahay"</string>
+    <string name="missing_model" formatted="false">"Cusboonaysiintan yar waxay u baahan tahay galalka hadalka ee jira. Ku rakib APK buuxa oo isku mid ah ama ka cusub adoon dajin abka."</string>
+    <string name="open_releases" formatted="false">"Daawo sii daynta"</string>
+    <string name="preparing_model" formatted="false">"Diyaarinta aqoonsiga hadalka"</string>
+    <string name="model_failed" formatted="false">"Lama rakibi karo qaabka hadalka"</string>
+    <string name="model_space" formatted="false">"Waxaad u baahan tahay 250 MB oo boos banaan si aad u furto moodelka."</string>
+    <string name="retry" formatted="false">"Isku day mar kale"</string>
+    <string name="mic_access" formatted="false">"Helitaanka makarafoonka"</string>
+    <string name="mic_note" formatted="false">"Duubista waxay bilaabataa marka aad taabato makarafoonka."</string>
+    <string name="grant_access" formatted="false">"Oggolow gelitaanka"</string>
+    <string name="voice_input" formatted="false">"Cod galinta"</string>
+    <string name="enable_note" formatted="false">"Daar Diktovka 27 gudaha goobaha gelitaanka Android. Makarafoonku wuxuu ka muuqan doonaa korka kiiboodhka."</string>
+    <string name="enable_service" formatted="false">"Daar adeega"</string>
+    <string name="android_setup" formatted="false">"dejinta Android"</string>
+    <string name="editing" formatted="false">"Tafatirka qoraalka"</string>
+    <string name="editing_note" formatted="false">"ChatGPT waxay helaysaa qoraalka si loo tafatiro. Maqalku wuxuu ku sii jirayaa taleefankaaga."</string>
+    <string name="sign_in" formatted="false">"Soo gal ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Ku dhawaaq offline"</string>
+    <string name="ready" formatted="false">"Diyaarsan"</string>
+    <string name="try_dictation" formatted="false">"Isku day eray bixin"</string>
+    <string name="no_edit" formatted="false">"Tafatir la'aan"</string>
+    <string name="with_chatgpt" formatted="false">"La ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Wax ka beddel ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT waxay helaysaa qoraalka la aqoonsan yahay ee tafatirka Maqalku wuxuu ku sii jirayaa taleefankaaga."</string>
+    <string name="login" formatted="false">"Soo gal"</string>
+    <string name="cancel" formatted="false">"Jooji"</string>
+    <string name="chatgpt_style" formatted="false">"Qaabka ChatGPT"</string>
+    <string name="style" formatted="false">"Qaabka"</string>
+    <string name="message_style" formatted="false">"Habka fariinta"</string>
+    <string name="vocabulary" formatted="false">"Doorashada erayada"</string>
+    <string name="stop_recording" formatted="false">"Jooji duubista"</string>
+    <string name="pause_short" formatted="false">"1.5s hakad"</string>
+    <string name="pause_long" formatted="false">"3 hakad"</string>
+    <string name="manual" formatted="false">"Gacanta"</string>
+    <string name="close" formatted="false">"Xir"</string>
+    <string name="switch_sound" formatted="false">"Bedesha codka"</string>
+    <string name="accounts" formatted="false">"Xisaabaadka"</string>
+    <string name="model" formatted="false">"Qaabka"</string>
+    <string name="choose" formatted="false">"Dooro"</string>
+    <string name="loading_models" formatted="false">"Soodejinaya moodooyinka…"</string>
+    <string name="usage" formatted="false">"Isticmaalka iyo xadka"</string>
+    <string name="test_style" formatted="false">"Habka tijaabi iyo isku xirka"</string>
+    <string name="how_to" formatted="false">"Sida loo isticmaalo"</string>
+    <string name="check_now" formatted="false">"Hubi"</string>
+    <string name="checking_updates" formatted="false">"Hubinta wixii ku soo kordha…"</string>
+    <string name="about" formatted="false">"Ku saabsan"</string>
+    <string name="style_words" formatted="false">"Habka iyo doorashada erayga"</string>
+    <string name="test_cost" formatted="false">"Muunaddan kaliya ayaa loo diri doonaa ChatGPT. Tani waxay isticmaashaa hal codsi oo ka yimid qorshahaaga."</string>
+    <string name="working_sample" formatted="false">"Tafatirka muunada…"</string>
+    <string name="manual_settings" formatted="false">"Gacanta ku fur dejinta"</string>
+    <string name="instructions" formatted="false">"Digniin\nTaabo makarafoonka ka sarreeya kiiboodhka. Mar kale taabo si aad u joojiso ama u hayso si aad u joojiso. Duubista waxay socon kartaa ilaa 30 ilbiriqsi.\n\nQabo makarafoonka ka hor intaadan duubin si aad ugu dhaqaaqdo dhinaca kale.\n\nTafatirka\nHaddii xiriirku hoos u dhaco, waxaad haysataa 15 ilbiriqsi si aad u geliso qoraalka asalka ah. Hubi magacyada iyo lambarada ka hor inta aanad dirin.\n\nWada sheekeysi\nDooro laba luqadood. Taabo makarafoonka dhinaca qofka hadlaya. Turjumaada waxay u baahan tahay ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Daar Diktovka 27 gudaha goobaha gelitaanka Android. Hay kiiboodhkaada hadda\n\nHaddii Android ay xaddiddo gelitaanka, fur shaashadda macluumaadka app-ka. Oggolow dejinta xaddidan waxay ka muuqan kartaa liiska sare ee midig. Kaliya sii gelitaanka abka aad ku kalsoon tahay.\n\nHaddii makarafoonku baaba'o ka dib marka la xiro taleefanka, hubi bilawga tooska ah, dhaqdhaqaaqa asalka iyo dejinta batteriga."</string>
+    <string name="app_info" formatted="false">"Macluumaadka App-ka"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Cod gelinta iyo tarjumaada hadalka.\n\nDigniin\nHadalka Ruushka waxaa lagu aqoonsan yahay qalabkaaga. Appku waxa uu eegayaa hal xaraf oo ku yaal labada dhinac ee cursorka si loo kala dheereeyo. Ma soo dirto taariikhdaada wada sheekeysiga\n\nWada sheekeysi\nAndroid waxay aqoonsan tahay luqadaha kale. Aqoonsiga hadalka onlaynka wuxuu u baahan yahay ogolaansho gaar ah. Dib u soo celinta hadalka waxay ku xiran tahay codadka la rakibay.\n\nXogta\nKaliya qoraalka hadda jira iyo tilmaamaha ayaa taga OpenAI si loo tafatiro ama loo tarjumo. Appku kuma kaydiyo codka ama taariikhda saxanka. Android Keyystore waxa uu ilaaliyaa xogta soo galitaanka\n\nCusbooneysii\nAppku wuxuu eegayaa GitHub siidaynta u dambaysay marka la furo. Jeegagaan kuma jiraan qoraal, maqal ama xogta soo galitaanka.\n\nAqoonsiga hadalka wuxuu ku salaysan yahay Govorun 2 nooca 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 iyo Silero VAD. Shatiyada ayaa lagu daray."</string>
+    <string name="choose_model" formatted="false">"Dooro nooc"</string>
+    <string name="saving" formatted="false">"Keydinaya…"</string>
+    <string name="unfinished_login" formatted="false">"Soo galku wuu dhamaystirmi waayay"</string>
+    <string name="new_account" formatted="false">"Ku dar akoon kale"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT akoonnada"</string>
+    <string name="select_account" formatted="false">"Dooro akoon"</string>
+    <string name="login_again" formatted="false">"Mar kale soo gal"</string>
+    <string name="sign_out" formatted="false">"Saxiix"</string>
+    <string name="signing_out" formatted="false">"Ka bixida…"</string>
+    <string name="signed_out" formatted="false">"Saxiixday"</string>
+    <string name="signed_out_local" formatted="false">"Ka baxay qalabkan Hubi gelitaanka ChatGPT ee dejinta"</string>
+    <string name="connecting" formatted="false">"Isku xidhka…"</string>
+    <string name="signing_in" formatted="false">"Soo galitaanka ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Hubinta gelitaanka…"</string>
+    <string name="login_cancelled" formatted="false">"Soo galitaanka waa la joojiyay Isticmaal browserka nidaamka si aad u soo gasho"</string>
+    <string name="back" formatted="false">"Dib u noqo"</string>
+    <string name="no_mic" formatted="false">"Ma jiro makarafoon taageeraya 16 kHz."</string>
+    <string name="mic_busy" formatted="false">"Makarafoonku waa mashquul ama waa naafo."</string>
+    <string name="recording" formatted="false">"Duubista"</string>
+    <string name="recording_error" formatted="false">"Duubista ayaa u joogsatay si lama filaan ah. Hubi makarafoonka"</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Hadal lama ogaan Hubi gelitaanka makarafoonka oo isku day mar kale."</string>
+    <string name="recognizing" formatted="false">"Aqoonsiga hadalka"</string>
+    <string name="unclear" formatted="false">"Ma fahmi karin weedha. Fadlan ku celi"</string>
+    <string name="record_failed" formatted="false">"Ma duubi karo Hubi gelitaanka makarafoonka iyo xaddidaadaha asalka."</string>
+    <string name="recognize_failed" formatted="false">"Aqoonsiga hadalka wuu fashilmay. Hubi meel banaan oo dib u bilow abka."</string>
+    <string name="editing_status" formatted="false">"Tafatirka"</string>
+    <string name="timeout" formatted="false">"Waqtigu dhamaaday"</string>
+    <string name="editor_changed" formatted="false">"Meesha wax galinta ama cursorka ayaa isbedelay. Dictation waa la joojiyay"</string>
+    <string name="dictation_cancelled" formatted="false">"Dictation waa la joojiyay"</string>
+    <string name="overlay_failed" formatted="false">"Ma muujin karayn makarafoonka Hubi dejinta gelitaanka"</string>
+    <string name="start_dictation" formatted="false">"Bilow hadalka Qabo dhaqaaq."</string>
+    <string name="hold_cancel" formatted="false">"Qabo si aad u joojiso"</string>
+    <string name="start" formatted="false">"Bilow"</string>
+    <string name="finishing" formatted="false">"Dhamaystirka"</string>
+    <string name="deselect" formatted="false">"Nadiifi doorashada ka hor intaadan dirin."</string>
+    <string name="mic_permission" formatted="false">"U oggolow helitaanka makarafoonka Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Dooro goobta galinta mar labaad"</string>
+    <string name="starting" formatted="false">"Laga bilaabo…"</string>
+    <string name="insert_original" formatted="false">"Geli adigoon tafatirin"</string>
+    <string name="insert_failed" formatted="false">"Abka ma aqbalin qoraalka"</string>
+    <string name="test_dictation" formatted="false">"Imtixaanka hadalka"</string>
+    <string name="tap_mic" formatted="false">"Taabo makarafoonka ka sarreeya kiiboodhka"</string>
+    <string name="timed_out" formatted="false">"Waqtigu dhamaaday Isku day mar kale"</string>
+    <string name="enter_text" formatted="false">"Qor qoraalka"</string>
+    <string name="listen" formatted="false">"Dhageyso"</string>
+    <string name="swap" formatted="false">"Isku beddel luqadaha"</string>
+    <string name="clear_both" formatted="false">"Nadiifi labada weedho"</string>
+    <string name="choose_language" formatted="false">"Dooro luqadda"</string>
+    <string name="your_phrase" formatted="false">"Weedhaaga"</string>
+    <string name="their_phrase" formatted="false">"Weedha hadalka kale"</string>
+    <string name="stop" formatted="false">"Jooji"</string>
+    <string name="abort" formatted="false">"Jooji"</string>
+    <string name="speak_language" formatted="false">"Hadal"</string>
+    <string name="select_mic" formatted="false">"Dooro makarafoon"</string>
+    <string name="login_translate" formatted="false">"Saxeex si aad u turjunto"</string>
+    <string name="speaker_language" formatted="false">"Afka ku hadla"</string>
+    <string name="enter_phrase" formatted="false">"Geli kelmad"</string>
+    <string name="translate" formatted="false">"Turjun"</string>
+    <string name="recognizing_wait" formatted="false">"Aqoonsiga hadalka…"</string>
+    <string name="record_interrupted" formatted="false">"Duubista waa la joojiyay"</string>
+    <string name="preparing" formatted="false">"Diyaarinta…"</string>
+    <string name="no_recognizer" formatted="false">"Adeegga aqoonsiga hadalka ma jiro. Ku qor qoraalka beddelkeeda."</string>
+    <string name="recognition" formatted="false">"Aqoonsiga hadalka"</string>
+    <string name="cloud_permission" formatted="false">"Aqoonsiga aaladda lama heli karo. Android waxa laga yaabaa inay maqal u soo dirto bixiyaha adeegga hadalka. U ogolow tan hal weedh?"</string>
+    <string name="allow" formatted="false">"Allow"</string>
+    <string name="speak_now" formatted="false">"Hadda hadal"</string>
+    <string name="listening" formatted="false">"Duubista…"</string>
+    <string name="try_again" formatted="false">"Ma fahmi karin weedha. Isku day mar kale"</string>
+    <string name="allow_mic" formatted="false">"Oggolow gelitaanka makarafoonka"</string>
+    <string name="no_result" formatted="false">"Hadalka lama aqoonsan. Hubi xirmada luqadda ama ku qor qoraalka."</string>
+    <string name="repeat_phrase" formatted="false">"Ku celi weedha."</string>
+    <string name="type_instead" formatted="false">"Aqoonsiga hadalka lama heli karo Ku qor qoraalka beddelkeeda."</string>
+    <string name="translating" formatted="false">"Turjumaada…"</string>
+    <string name="tts_too_long" formatted="false">"Weedhan aad bay u dheer tahay in kor loo akhriyo."</string>
+    <string name="check_voices" formatted="false">"Hubi codadka lagu rakibay Android"</string>
+    <string name="login_success" formatted="false">"Jawaabta waa la helay. Ku soo laabo abka si aad u dhammayso saxeexa"</string>
+    <string name="login_failed" formatted="false">"Soo gelitaanku waa guul daraystay Ku soo noqo abka oo isku day markale"</string>
+    <string name="login_timeout" formatted="false">"Soo galitaanku wuu dhamaaday Isku day mar kale"</string>
+    <string name="code_expired" formatted="false">"Koodhka galitaanka wuu dhacay Dooro akoon oo mar kale soo gal"</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT akoon"</string>
+    <string name="no_plan" formatted="false">"La soo galay iyada oo aan la marin qorshe U oggolow abka inuu isticmaalo qorshahaaga ChatGPT."</string>
+    <string name="refresh_models" formatted="false">"Dib u cusboonaysii liiska moodooyinka."</string>
+    <string name="connect_account" formatted="false">"Ku xidh ChatGPT gudaha abka abka"</string>
+    <string name="key_unavailable" formatted="false">"Furaha Android lama heli karo Fur qalabkaaga oo isku day markale."</string>
+    <string name="save_failed" formatted="false">"Ma kaydin karayn soo galitaankaaga qalabkan."</string>
+    <string name="invalid_response" formatted="false">"Ma xaqiijin karin jawaabta OpenAI. Mar kale soo gal"</string>
+    <string name="permission_denied" formatted="false">"Ogolaanshaha lama siin Mar kale soo gal ama isticmaal odhaah offline."</string>
+    <string name="no_models" formatted="false">"OpenAI ma soo celin noocyo la heli karo Hubi ogolaanshaha isticmaalka qorshahaaga."</string>
+    <string name="answer_long" formatted="false">"Jawaabta aad u dheer."</string>
+    <string name="refusal" formatted="false">"ChatGPT waa diiday codsiga"</string>
+    <string name="answer_large" formatted="false">"Jawaabta oo aad u weyn."</string>
+    <string name="interrupted" formatted="false">"Nidaaminta ayaa hakad gashay"</string>
+    <string name="invalid_text" formatted="false">"Jawaabta lama gelin karo"</string>
+    <string name="not_finished" formatted="false">"ChatGPT ma dhamayn habaynta"</string>
+    <string name="incomplete" formatted="false">"Xiriirkii lumay. Jawaabta aan dhamaystirnayn lama gelin"</string>
+    <string name="reauthorize" formatted="false">"Soo gal ChatGPT markale gudaha abka abka"</string>
+    <string name="access_denied" formatted="false">"OpenAI waa loo diiday gelitaanka Hubi ogolaanshaha, gobolka iyo qorshaha la heli karo."</string>
+    <string name="usage_limit" formatted="false">"Xadka ChatGPT waa la gaaray Fur Isticmaalka iyo xadka goobaha."</string>
+    <string name="openai_error" formatted="false">"Cilad fur AI"</string>
+    <string name="check_account" formatted="false">"Hubi soo-galitaankaaga iyo qaabka aad dooratay."</string>
+    <string name="network_timeout" formatted="false">"Waqtigu dhamaaday Hubi xidhiidhkaaga intarneedka"</string>
+    <string name="no_connection" formatted="false">"Ma gaadhi karo OpenAI. Hubi xidhiidhkaaga intarneedka"</string>
+    <string name="verify_failed" formatted="false">"Waa la xaqiijin kari waayay jawaabta Hubi taariikhda iyo wakhtiga oo mar kale soo gal."</string>
+    <string name="large_response" formatted="false">"Jawaabta OpenAI aad u weyn"</string>
+    <string name="app_language" formatted="false">"Luuqada App-ka"</string>
+    <string name="original_style" formatted="false">"Sida loo hadlay"</string>
+    <string name="friendly" formatted="false">"Saaxiibtinimo"</string>
+    <string name="business" formatted="false">"Xirfadle"</string>
+    <string name="technical" formatted="false">"Farsamo"</string>
+    <string name="brief" formatted="false">"kooban"</string>
+    <string name="gen_z" formatted="false">"Gen Z hees"</string>
+    <string name="no_swearing" formatted="false">"Afxumo ma jirto"</string>
+    <string name="swearing" formatted="false">"Afxumo leh"</string>
+    <string name="why" formatted="false">"Adeeggani waxa uu muujinayaa makarafoonka ka sarreeya kiiboodhka oo waxa uu geliyaa qoraalka goobta la doortay. Taabo si aad u duubto Marka tafatirka la furo, qoraalka ayaa aadaya ChatGPT. Appku ma soo diro fariimo"</string>
+</resources>

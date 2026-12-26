@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Cập nhật"</string>
+    <string name="update_failed" formatted="false">"Không thể truy cập GitHub. Hãy thử lại sau."</string>
+    <string name="up_to_date" formatted="false">"Cập nhật. Phiên bản đã cài đặt"</string>
+    <string name="new_version" formatted="false">"Đã có phiên bản mới"</string>
+    <string name="release_intro" formatted="false">"Điều này mở ra bản phát hành trên GitHub. Cài đặt APK trên phiên bản hiện tại để giữ dữ liệu của bạn."</string>
+    <string name="open_github" formatted="false">"Mở GitHub"</string>
+    <string name="later" formatted="false">"sau này"</string>
+    <string name="hide_version" formatted="false">"Ẩn cho đến phiên bản tiếp theo"</string>
+    <string name="update_now" formatted="false">"Cập nhật trên GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Bộ nhớ Android không khả dụng. Hãy mở khóa điện thoại của bạn và thử lại."</string>
+    <string name="account_connected" formatted="false">"Đã kết nối tài khoản"</string>
+    <string name="usage_note" formatted="false">"Chỉnh sửa và dịch văn bản sử dụng trợ cấp gói ChatGPT của bạn hoặc các khoản tín dụng có sẵn."</string>
+    <string name="done" formatted="false">"Xong"</string>
+    <string name="limits" formatted="false">"Giới hạn"</string>
+    <string name="settings" formatted="false">"Cài đặt"</string>
+    <string name="complete_login" formatted="false">"Hoàn tất đăng nhập thông qua trình duyệt của bạn trong vòng năm phút."</string>
+    <string name="cancel_login" formatted="false">"Hủy đăng nhập"</string>
+    <string name="dictation" formatted="false">"chính tả"</string>
+    <string name="conversation" formatted="false">"Cuộc trò chuyện"</string>
+    <string name="full_required" formatted="false">"Cần có phiên bản đầy đủ"</string>
+    <string name="missing_model" formatted="false">"Bản cập nhật nhỏ này yêu cầu các tệp giọng nói hiện có. Cài đặt APK đầy đủ của cùng phiên bản hoặc phiên bản mới hơn mà không cần gỡ cài đặt ứng dụng."</string>
+    <string name="open_releases" formatted="false">"Xem bản phát hành"</string>
+    <string name="preparing_model" formatted="false">"Đang chuẩn bị nhận dạng giọng nói..."</string>
+    <string name="model_failed" formatted="false">"Không thể cài đặt mẫu giọng nói"</string>
+    <string name="model_space" formatted="false">"Bạn cần 250 MB dung lượng trống để giải nén mô hình."</string>
+    <string name="retry" formatted="false">"Thử lại"</string>
+    <string name="mic_access" formatted="false">"Quyền truy cập micrô"</string>
+    <string name="mic_note" formatted="false">"Quá trình ghi bắt đầu khi bạn chạm vào micrô."</string>
+    <string name="grant_access" formatted="false">"Cho phép truy cập"</string>
+    <string name="voice_input" formatted="false">"Nhập bằng giọng nói"</string>
+    <string name="enable_note" formatted="false">"Bật Diktovka 27 trong cài đặt trợ năng của Android. Micrô sẽ xuất hiện phía trên bàn phím."</string>
+    <string name="enable_service" formatted="false">"Kích hoạt dịch vụ"</string>
+    <string name="android_setup" formatted="false">"thiết lập Android"</string>
+    <string name="editing" formatted="false">"Chỉnh sửa văn bản"</string>
+    <string name="editing_note" formatted="false">"ChatGPT nhận văn bản để chỉnh sửa. Âm thanh vẫn còn trên điện thoại của bạn."</string>
+    <string name="sign_in" formatted="false">"Đăng nhập vào ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Đọc chính tả ngoại tuyến"</string>
+    <string name="ready" formatted="false">"Sẵn sàng"</string>
+    <string name="try_dictation" formatted="false">"Thử đọc chính tả"</string>
+    <string name="no_edit" formatted="false">"Không chỉnh sửa"</string>
+    <string name="with_chatgpt" formatted="false">"Với ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Chỉnh sửa bằng ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT nhận được văn bản được công nhận để chỉnh sửa. Âm thanh vẫn còn trên điện thoại của bạn."</string>
+    <string name="login" formatted="false">"Đăng nhập"</string>
+    <string name="cancel" formatted="false">"Hủy bỏ"</string>
+    <string name="chatgpt_style" formatted="false">"Trò chuyện theo phong cách GPT"</string>
+    <string name="style" formatted="false">"phong cách"</string>
+    <string name="message_style" formatted="false">"Kiểu tin nhắn"</string>
+    <string name="vocabulary" formatted="false">"Lựa chọn từ"</string>
+    <string name="stop_recording" formatted="false">"Dừng ghi"</string>
+    <string name="pause_short" formatted="false">"tạm dừng 1,5 giây"</string>
+    <string name="pause_long" formatted="false">"tạm dừng 3 giây"</string>
+    <string name="manual" formatted="false">"thủ công"</string>
+    <string name="close" formatted="false">"Đóng"</string>
+    <string name="switch_sound" formatted="false">"Chuyển đổi âm thanh"</string>
+    <string name="accounts" formatted="false">"Tài khoản"</string>
+    <string name="model" formatted="false">"người mẫu"</string>
+    <string name="choose" formatted="false">"chọn"</string>
+    <string name="loading_models" formatted="false">"Đang tải mô hình…"</string>
+    <string name="usage" formatted="false">"Cách sử dụng và giới hạn"</string>
+    <string name="test_style" formatted="false">"Kiểm tra phong cách và kết nối"</string>
+    <string name="how_to" formatted="false">"Cách sử dụng"</string>
+    <string name="check_now" formatted="false">"Kiểm tra"</string>
+    <string name="checking_updates" formatted="false">"Đang kiểm tra cập nhật…"</string>
+    <string name="about" formatted="false">"Giới thiệu"</string>
+    <string name="style_words" formatted="false">"Lựa chọn phong cách và từ ngữ"</string>
+    <string name="test_cost" formatted="false">"Chỉ mẫu này sẽ được gửi đến ChatGPT. Điều này sử dụng một yêu cầu từ kế hoạch của bạn."</string>
+    <string name="working_sample" formatted="false">"Đang chỉnh sửa mẫu…"</string>
+    <string name="manual_settings" formatted="false">"Mở cài đặt theo cách thủ công."</string>
+    <string name="instructions" formatted="false">"chính tả\nNhấn vào micrô phía trên bàn phím. Nhấn lại để dừng hoặc giữ để hủy. Một bản ghi có thể kéo dài tới 30 giây.\n\nGiữ micrô trước khi ghi để di chuyển micrô sang phía bên kia.\n\nChỉnh sửa\nIf the connection drops, you have 15 seconds to insert the original text. Kiểm tra tên và số trước khi gửi.\n\nCuộc trò chuyện\nChọn hai ngôn ngữ. Nhấn vào micrô ở bên cạnh người đang nói. Bản dịch yêu cầu ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Bật Diktovka 27 trong cài đặt trợ năng của Android. Giữ bàn phím hiện tại của bạn.\n\nNếu Android hạn chế quyền truy cập, hãy mở màn hình thông tin ứng dụng. Cho phép cài đặt hạn chế có thể xuất hiện ở menu trên cùng bên phải. Chỉ cấp quyền truy cập cho các ứng dụng mà bạn tin tưởng.\n\nIf the microphone disappears after locking the phone, check automatic startup, background activity and battery settings."</string>
+    <string name="app_info" formatted="false">"Thông tin ứng dụng"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Nhập liệu bằng giọng nói và dịch giọng nói.\n\nchính tả\nBài phát biểu tiếng Nga được nhận dạng trên thiết bị của bạn. The app checks one character on either side of the cursor for spacing. Nó không gửi lịch sử cuộc trò chuyện của bạn.\n\nCuộc trò chuyện\nAndroid nhận dạng các ngôn ngữ khác. Nhận dạng giọng nói trực tuyến yêu cầu sự cho phép riêng. Phát lại giọng nói phụ thuộc vào giọng nói được cài đặt.\n\ndữ liệu\nOnly the current text and instructions go to OpenAI for editing or translation. Ứng dụng không lưu âm thanh hoặc lịch sử vào đĩa. Android Keystore bảo vệ dữ liệu đăng nhập.\n\nCập nhật\nThe app checks GitHub for the latest release when opened. These checks do not include text, audio or sign-in data.\n\nSpeech recognition is based on Govorun 2 version 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 và Silero VAD. Giấy phép được bao gồm."</string>
+    <string name="choose_model" formatted="false">"Chọn một mô hình"</string>
+    <string name="saving" formatted="false">"Đang lưu…"</string>
+    <string name="unfinished_login" formatted="false">"Đăng nhập không đầy đủ"</string>
+    <string name="new_account" formatted="false">"Thêm tài khoản khác"</string>
+    <string name="chatgpt_accounts" formatted="false">"Tài khoản ChatGPT"</string>
+    <string name="select_account" formatted="false">"Chọn tài khoản"</string>
+    <string name="login_again" formatted="false">"Đăng nhập lại"</string>
+    <string name="sign_out" formatted="false">"Đăng xuất"</string>
+    <string name="signing_out" formatted="false">"Đang đăng xuất…"</string>
+    <string name="signed_out" formatted="false">"Đã đăng xuất."</string>
+    <string name="signed_out_local" formatted="false">"Đã đăng xuất trên thiết bị này. Kiểm tra quyền truy cập trong cài đặt ChatGPT."</string>
+    <string name="connecting" formatted="false">"Đang kết nối…"</string>
+    <string name="signing_in" formatted="false">"Đang đăng nhập vào ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Đang kiểm tra quyền truy cập…"</string>
+    <string name="login_cancelled" formatted="false">"Đăng nhập đã bị hủy. Sử dụng trình duyệt hệ thống để đăng nhập."</string>
+    <string name="back" formatted="false">"Quay lại"</string>
+    <string name="no_mic" formatted="false">"Không tìm thấy micrô hỗ trợ 16 kHz."</string>
+    <string name="mic_busy" formatted="false">"Micrô đang bận hoặc bị tắt."</string>
+    <string name="recording" formatted="false">"Ghi âm"</string>
+    <string name="recording_error" formatted="false">"Quá trình ghi bị dừng đột ngột. Kiểm tra micrô."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Không phát hiện thấy giọng nói nào. Hãy kiểm tra quyền truy cập micrô và thử lại."</string>
+    <string name="recognizing" formatted="false">"Nhận dạng giọng nói"</string>
+    <string name="unclear" formatted="false">"Không thể hiểu được cụm từ. Hãy lặp lại nó."</string>
+    <string name="record_failed" formatted="false">"Không thể ghi lại. Kiểm tra quyền truy cập micrô và hạn chế nền."</string>
+    <string name="recognize_failed" formatted="false">"Nhận dạng giọng nói không thành công. Kiểm tra dung lượng trống và khởi động lại ứng dụng."</string>
+    <string name="editing_status" formatted="false">"Chỉnh sửa"</string>
+    <string name="timeout" formatted="false">"Đã hết thời gian."</string>
+    <string name="editor_changed" formatted="false">"Trường nhập hoặc con trỏ đã thay đổi. Đã hủy chính tả."</string>
+    <string name="dictation_cancelled" formatted="false">"Đã hủy chính tả."</string>
+    <string name="overlay_failed" formatted="false">"Không thể hiển thị micrô. Kiểm tra cài đặt trợ năng."</string>
+    <string name="start_dictation" formatted="false">"Bắt đầu đọc chính tả. Hold to move."</string>
+    <string name="hold_cancel" formatted="false">"Giữ để hủy."</string>
+    <string name="start" formatted="false">"Bắt đầu"</string>
+    <string name="finishing" formatted="false">"hoàn thiện"</string>
+    <string name="deselect" formatted="false">"Xóa lựa chọn trước khi đọc chính tả."</string>
+    <string name="mic_permission" formatted="false">"Cho phép truy cập micrô cho Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Chọn lại trường đầu vào."</string>
+    <string name="starting" formatted="false">"Bắt đầu…"</string>
+    <string name="insert_original" formatted="false">"Chèn mà không cần chỉnh sửa"</string>
+    <string name="insert_failed" formatted="false">"Ứng dụng không chấp nhận văn bản."</string>
+    <string name="test_dictation" formatted="false">"Dictation test"</string>
+    <string name="tap_mic" formatted="false">"Nhấn vào micrô phía trên bàn phím"</string>
+    <string name="timed_out" formatted="false">"Đã hết thời gian. Hãy thử lại."</string>
+    <string name="enter_text" formatted="false">"Nhập văn bản"</string>
+    <string name="listen" formatted="false">"Nghe"</string>
+    <string name="swap" formatted="false">"Trao đổi ngôn ngữ"</string>
+    <string name="clear_both" formatted="false">"Xóa cả hai cụm từ"</string>
+    <string name="choose_language" formatted="false">"Chọn ngôn ngữ"</string>
+    <string name="your_phrase" formatted="false">"Cụm từ của bạn"</string>
+    <string name="their_phrase" formatted="false">"Cụm từ của người nói khác"</string>
+    <string name="stop" formatted="false">"Dừng lại"</string>
+    <string name="abort" formatted="false">"Hủy bỏ"</string>
+    <string name="speak_language" formatted="false">"Nói chuyện"</string>
+    <string name="select_mic" formatted="false">"Choose a microphone"</string>
+    <string name="login_translate" formatted="false">"Đăng nhập để dịch"</string>
+    <string name="speaker_language" formatted="false">"Ngôn ngữ của người nói"</string>
+    <string name="enter_phrase" formatted="false">"Nhập một cụm từ"</string>
+    <string name="translate" formatted="false">"Dịch"</string>
+    <string name="recognizing_wait" formatted="false">"Đang nhận dạng giọng nói…"</string>
+    <string name="record_interrupted" formatted="false">"Việc ghi âm bị gián đoạn."</string>
+    <string name="preparing" formatted="false">"Đang chuẩn bị…"</string>
+    <string name="no_recognizer" formatted="false">"Không có dịch vụ nhận dạng giọng nói. Thay vào đó hãy nhập văn bản."</string>
+    <string name="recognition" formatted="false">"Nhận dạng giọng nói"</string>
+    <string name="cloud_permission" formatted="false">"Nhận dạng trên thiết bị không khả dụng. Android có thể gửi âm thanh đến nhà cung cấp dịch vụ giọng nói. Cho phép điều này cho một cụm từ?"</string>
+    <string name="allow" formatted="false">"Cho phép"</string>
+    <string name="speak_now" formatted="false">"Nói bây giờ"</string>
+    <string name="listening" formatted="false">"Recording…"</string>
+    <string name="try_again" formatted="false">"Không thể hiểu được cụm từ. Hãy thử lại."</string>
+    <string name="allow_mic" formatted="false">"Cho phép truy cập micrô."</string>
+    <string name="no_result" formatted="false">"Speech not recognized. Kiểm tra gói ngôn ngữ hoặc gõ văn bản."</string>
+    <string name="repeat_phrase" formatted="false">"Lặp lại cụm từ."</string>
+    <string name="type_instead" formatted="false">"Nhận dạng giọng nói không có sẵn. Thay vào đó hãy nhập văn bản."</string>
+    <string name="translating" formatted="false">"Đang dịch…"</string>
+    <string name="tts_too_long" formatted="false">"Cụm từ này quá dài để đọc thành tiếng."</string>
+    <string name="check_voices" formatted="false">"Kiểm tra giọng nói được cài đặt trên Android."</string>
+    <string name="login_success" formatted="false">"Đã nhận được phản hồi. Quay lại ứng dụng để hoàn tất đăng nhập."</string>
+    <string name="login_failed" formatted="false">"Đăng nhập không thành công. Hãy quay lại ứng dụng và thử lại."</string>
+    <string name="login_timeout" formatted="false">"Đăng nhập đã hết thời gian chờ. Hãy thử lại."</string>
+    <string name="code_expired" formatted="false">"Mã đăng nhập đã hết hạn. Chọn một tài khoản và đăng nhập lại."</string>
+    <string name="chatgpt_account" formatted="false">"Tài khoản ChatGPT"</string>
+    <string name="no_plan" formatted="false">"Đã đăng nhập mà không có quyền truy cập gói. Cho phép ứng dụng sử dụng gói ChatGPT của bạn."</string>
+    <string name="refresh_models" formatted="false">"Làm mới danh sách các mô hình."</string>
+    <string name="connect_account" formatted="false">"Kết nối ChatGPT trong cài đặt ứng dụng."</string>
+    <string name="key_unavailable" formatted="false">"Khóa Android không khả dụng. Mở khóa thiết bị của bạn và thử lại."</string>
+    <string name="save_failed" formatted="false">"Không thể lưu thông tin đăng nhập của bạn trên thiết bị này."</string>
+    <string name="invalid_response" formatted="false">"Không thể xác minh phản hồi OpenAI. Đăng nhập lại."</string>
+    <string name="permission_denied" formatted="false">"Quyền không được cấp. Đăng nhập lại hoặc sử dụng chính tả ngoại tuyến."</string>
+    <string name="no_models" formatted="false">"OpenAI không trả lại mô hình nào có sẵn. Kiểm tra quyền sử dụng gói của bạn."</string>
+    <string name="answer_long" formatted="false">"Response too long."</string>
+    <string name="refusal" formatted="false">"ChatGPT đã từ chối yêu cầu."</string>
+    <string name="answer_large" formatted="false">"Phản hồi quá lớn."</string>
+    <string name="interrupted" formatted="false">"Quá trình xử lý bị gián đoạn."</string>
+    <string name="invalid_text" formatted="false">"Không thể chèn phản hồi."</string>
+    <string name="not_finished" formatted="false">"ChatGPT chưa xử lý xong."</string>
+    <string name="incomplete" formatted="false">"Mất kết nối. Phản hồi không đầy đủ không được chèn vào."</string>
+    <string name="reauthorize" formatted="false">"Đăng nhập lại vào ChatGPT trong cài đặt ứng dụng."</string>
+    <string name="access_denied" formatted="false">"OpenAI bị từ chối truy cập Kiểm tra quyền, khu vực và kế hoạch sẵn có."</string>
+    <string name="usage_limit" formatted="false">"Đã đạt đến giới hạn ChatGPT. Mở Mức sử dụng và giới hạn trong cài đặt."</string>
+    <string name="openai_error" formatted="false">"OpenAI error"</string>
+    <string name="check_account" formatted="false">"Kiểm tra đăng nhập của bạn và mô hình đã chọn."</string>
+    <string name="network_timeout" formatted="false">"Đã hết thời gian. Kiểm tra kết nối internet của bạn."</string>
+    <string name="no_connection" formatted="false">"Không thể truy cập OpenAI. Kiểm tra kết nối internet của bạn."</string>
+    <string name="verify_failed" formatted="false">"Không thể xác minh phản hồi. Kiểm tra ngày giờ và đăng nhập lại."</string>
+    <string name="large_response" formatted="false">"Phản hồi của OpenAI quá lớn."</string>
+    <string name="app_language" formatted="false">"Ngôn ngữ ứng dụng"</string>
+    <string name="original_style" formatted="false">"Như đã nói"</string>
+    <string name="friendly" formatted="false">"Friendly"</string>
+    <string name="business" formatted="false">"chuyên nghiệp"</string>
+    <string name="technical" formatted="false">"kỹ thuật"</string>
+    <string name="brief" formatted="false">"ngắn gọn"</string>
+    <string name="gen_z" formatted="false">"Tiếng lóng của thế hệ Z"</string>
+    <string name="no_swearing" formatted="false">"Không có lời lẽ tục tĩu"</string>
+    <string name="swearing" formatted="false">"Với lời lẽ tục tĩu"</string>
+    <string name="why" formatted="false">"Dịch vụ này hiển thị micrô phía trên bàn phím và chèn văn bản vào trường đã chọn. Tap to record. Khi tính năng chỉnh sửa được bật, văn bản sẽ chuyển tới ChatGPT. Ứng dụng không gửi tin nhắn."</string>
+</resources>

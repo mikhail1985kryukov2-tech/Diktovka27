@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Шинэчлэлтүүд"</string>
+    <string name="update_failed" formatted="false">"GitHub-д холбогдож чадсангүй. Дараа дахин оролдоно уу."</string>
+    <string name="up_to_date" formatted="false">"Шинэчлэгдсэн. Суулгасан хувилбар"</string>
+    <string name="new_version" formatted="false">"Шинэ хувилбар боломжтой"</string>
+    <string name="release_intro" formatted="false">"Энэ нь GitHub дээрх хувилбарыг нээнэ. Өгөгдлөө хадгалахын тулд APK-г одоогийн хувилбар дээр суулгана уу."</string>
+    <string name="open_github" formatted="false">"GitHub нээнэ үү"</string>
+    <string name="later" formatted="false">"Дараа нь"</string>
+    <string name="hide_version" formatted="false">"Дараагийн хувилбар хүртэл нуу"</string>
+    <string name="update_now" formatted="false">"GitHub дээр шинэчлэх"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android хадгалах сан боломжгүй байна. Утасныхаа түгжээг тайлаад дахин оролдоно уу."</string>
+    <string name="account_connected" formatted="false">"Бүртгэл холбогдсон"</string>
+    <string name="usage_note" formatted="false">"Текстийг засварлах, орчуулахдаа ChatGPT төлөвлөгөөний тэтгэмж эсвэл боломжтой кредитийг ашиглана уу."</string>
+    <string name="done" formatted="false">"Дууслаа"</string>
+    <string name="limits" formatted="false">"Хязгаарлалт"</string>
+    <string name="settings" formatted="false">"Тохиргоо"</string>
+    <string name="complete_login" formatted="false">"Таван минутын дотор хөтөчөөрөө нэвтэрч дуусгана уу."</string>
+    <string name="cancel_login" formatted="false">"Нэвтрэхийг цуцлах"</string>
+    <string name="dictation" formatted="false">"Диктант"</string>
+    <string name="conversation" formatted="false">"Яриа"</string>
+    <string name="full_required" formatted="false">"Бүрэн хувилбар шаардлагатай"</string>
+    <string name="missing_model" formatted="false">"Энэхүү жижиг шинэчлэлт нь одоо байгаа ярианы файлуудыг шаарддаг. Програмыг устгахгүйгээр ижил эсвэл шинэ хувилбарын бүрэн APK-г суулгаарай."</string>
+    <string name="open_releases" formatted="false">"Гаргасан хувилбаруудыг үзэх"</string>
+    <string name="preparing_model" formatted="false">"Яриа танихыг бэлтгэж байна..."</string>
+    <string name="model_failed" formatted="false">"Ярианы загварыг суулгаж чадсангүй"</string>
+    <string name="model_space" formatted="false">"Загварыг задлахад танд 250 МБ сул зай хэрэгтэй."</string>
+    <string name="retry" formatted="false">"Дахин оролдоно уу"</string>
+    <string name="mic_access" formatted="false">"Микрофон руу нэвтрэх"</string>
+    <string name="mic_note" formatted="false">"Микрофон дээр товших үед бичлэг эхэлнэ."</string>
+    <string name="grant_access" formatted="false">"Хандалтыг зөвшөөрөх"</string>
+    <string name="voice_input" formatted="false">"Дуут оролт"</string>
+    <string name="enable_note" formatted="false">"Android хандалтын тохиргоонд Диктовка 27-г идэвхжүүлнэ үү. Микрофон нь гарны дээр гарч ирнэ."</string>
+    <string name="enable_service" formatted="false">"Үйлчилгээг идэвхжүүл"</string>
+    <string name="android_setup" formatted="false">"Android тохиргоо"</string>
+    <string name="editing" formatted="false">"Текст засварлах"</string>
+    <string name="editing_note" formatted="false">"ChatGPT нь текстийг засварлахаар хүлээн авдаг. Аудио таны утсан дээр үлдэнэ."</string>
+    <string name="sign_in" formatted="false">"ChatGPT-д нэвтэрнэ үү"</string>
+    <string name="dictate_offline" formatted="false">"Офлайнаар бичнэ үү"</string>
+    <string name="ready" formatted="false">"Бэлэн"</string>
+    <string name="try_dictation" formatted="false">"Диктант бичиж үзээрэй"</string>
+    <string name="no_edit" formatted="false">"Засвар хийхгүй"</string>
+    <string name="with_chatgpt" formatted="false">"ChatGPT-тэй"</string>
+    <string name="edit_chatgpt" formatted="false">"ChatGPT ашиглан засварлах"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT нь хүлээн зөвшөөрөгдсөн текстийг засварлахаар хүлээн авдаг. Аудио таны утсан дээр үлдэнэ."</string>
+    <string name="login" formatted="false">"Нэвтрэх"</string>
+    <string name="cancel" formatted="false">"Цуцлах"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT загвар"</string>
+    <string name="style" formatted="false">"Загвар"</string>
+    <string name="message_style" formatted="false">"Мессежийн хэв маяг"</string>
+    <string name="vocabulary" formatted="false">"Үг сонголт"</string>
+    <string name="stop_recording" formatted="false">"Бичлэгээ зогсоо"</string>
+    <string name="pause_short" formatted="false">"1.5 секундын завсарлага"</string>
+    <string name="pause_long" formatted="false">"3 секундын завсарлага"</string>
+    <string name="manual" formatted="false">"Гараар"</string>
+    <string name="close" formatted="false">"Хаах"</string>
+    <string name="switch_sound" formatted="false">"Дуу солих"</string>
+    <string name="accounts" formatted="false">"Дансууд"</string>
+    <string name="model" formatted="false">"Загвар"</string>
+    <string name="choose" formatted="false">"Сонго"</string>
+    <string name="loading_models" formatted="false">"Загваруудыг ачаалж байна..."</string>
+    <string name="usage" formatted="false">"Хэрэглээ ба хязгаарлалт"</string>
+    <string name="test_style" formatted="false">"Туршилтын хэв маяг ба холболт"</string>
+    <string name="how_to" formatted="false">"Хэрхэн ашиглах вэ"</string>
+    <string name="check_now" formatted="false">"Шалгах"</string>
+    <string name="checking_updates" formatted="false">"Шинэчлэлтүүдийг шалгаж байна..."</string>
+    <string name="about" formatted="false">"тухай"</string>
+    <string name="style_words" formatted="false">"Загвар, үгийн сонголт"</string>
+    <string name="test_cost" formatted="false">"Зөвхөн энэ дээжийг ChatGPT руу илгээх болно. Энэ нь таны төлөвлөгөөний нэг хүсэлтийг ашигладаг."</string>
+    <string name="working_sample" formatted="false">"Дээжийг засаж байна..."</string>
+    <string name="manual_settings" formatted="false">"Тохиргоог гараар нээнэ үү."</string>
+    <string name="instructions" formatted="false">"Диктант\nГар дээрх микрофоныг товш. Зогсоохын тулд дахин товшино уу, цуцлахын тулд удаан дарна уу. Бичлэг 30 секунд хүртэл үргэлжилж болно.\n\nБичлэг хийхээсээ өмнө микрофоноо бариад нөгөө тал руу нь шилжүүлээрэй.\n\nЗасварлах\nХэрэв холболт тасарсан бол эх текстийг оруулахад 15 секунд байна. Илгээхээсээ өмнө нэр, дугаарыг шалгана уу.\n\nЯриа\nХоёр хэл сонгоно уу. Ярьж буй хүний ​​хажуу талын микрофон дээр товш. Орчуулга хийхэд ChatGPT шаардлагатай."</string>
+    <string name="setup_text" formatted="false">"Android хандалтын тохиргоонд Диктовка 27-г идэвхжүүлнэ үү. Одоогийн гарыг хадгалаарай.\n\nХэрэв Android хандалтыг хязгаарлавал програмын мэдээллийн дэлгэцийг нээнэ үү. Зөвшөөрөх хязгаарлагдмал тохиргоо баруун дээд цэсэнд гарч ирж болно. Зөвхөн итгэдэг апп-ууддаа хандах эрх олго.\n\nХэрэв утсаа түгжсэний дараа микрофон алга болвол автомат асаалт, арын ажиллагаа болон батерейны тохиргоог шалгана уу."</string>
+    <string name="app_info" formatted="false">"Програмын мэдээлэл"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Дуу оруулах, ярианы орчуулга.\n\nДиктант\nОрос хэлийг таны төхөөрөмж дээр таньдаг. Апп нь курсорын хоёр талд байгаа нэг тэмдэгтийн зайг шалгадаг. Энэ нь таны ярианы түүхийг илгээдэггүй.\n\nЯриа\nAndroid бусад хэлийг таньдаг. Онлайн яриа таних нь тусдаа зөвшөөрөл шаарддаг. Яриа тоглуулах нь суулгасан дуу хоолойноос хамаарна.\n\nӨгөгдөл\nЗөвхөн одоогийн текст болон заавар нь засварлах эсвэл орчуулах зорилгоор OpenAI руу очно. Энэхүү програм нь аудио эсвэл түүхийг дискэнд хадгалдаггүй. Android Keystore нь нэвтрэх мэдээллийг хамгаалдаг.\n\nШинэчлэлтүүд\nАппликешн нь нээгдэх үед GitHub-ийн хамгийн сүүлийн хувилбар байгаа эсэхийг шалгадаг. Эдгээр шалгалтууд нь текст, аудио эсвэл нэвтрэх өгөгдлийг агуулаагүй болно.\n\nЯриа таних нь Govorun 2 хувилбар 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 болон Silero VAD. Лицензүүд багтсан болно."</string>
+    <string name="choose_model" formatted="false">"Загвар сонгох"</string>
+    <string name="saving" formatted="false">"Хадгалж байна..."</string>
+    <string name="unfinished_login" formatted="false">"Нэвтэрч дуусаагүй байна"</string>
+    <string name="new_account" formatted="false">"Өөр бүртгэл нэмнэ үү"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT бүртгэлүүд"</string>
+    <string name="select_account" formatted="false">"Бүртгэл сонгоно уу"</string>
+    <string name="login_again" formatted="false">"Дахин нэвтэрнэ үү"</string>
+    <string name="sign_out" formatted="false">"Гарах"</string>
+    <string name="signing_out" formatted="false">"Гарч байна..."</string>
+    <string name="signed_out" formatted="false">"Гарсан."</string>
+    <string name="signed_out_local" formatted="false">"Энэ төхөөрөмжөөс гарсан. ChatGPT тохиргооноос хандалтыг шалгана уу."</string>
+    <string name="connecting" formatted="false">"Холбож байна…"</string>
+    <string name="signing_in" formatted="false">"ChatGPT-д нэвтэрч байна..."</string>
+    <string name="checking_access" formatted="false">"Хандалтыг шалгаж байна..."</string>
+    <string name="login_cancelled" formatted="false">"Нэвтрэхийг цуцалсан. Нэвтрэхийн тулд системийн хөтөч ашиглана уу."</string>
+    <string name="back" formatted="false">"Буцах"</string>
+    <string name="no_mic" formatted="false">"16 кГц-ийг дэмждэг микрофон олдсонгүй."</string>
+    <string name="mic_busy" formatted="false">"Микрофон завгүй эсвэл идэвхгүй байна."</string>
+    <string name="recording" formatted="false">"Бичлэг хийж байна"</string>
+    <string name="recording_error" formatted="false">"Бичлэг гэнэт зогссон. Микрофоныг шалгана уу."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Яриа илрүүлсэнгүй. Микрофоны хандалтыг шалгаад дахин оролдоно уу."</string>
+    <string name="recognizing" formatted="false">"Яриа таних"</string>
+    <string name="unclear" formatted="false">"Энэ хэллэгийг ойлгож чадсангүй. Үүнийг давтана уу."</string>
+    <string name="record_failed" formatted="false">"Бичлэг хийж чадсангүй. Микрофоны хандалт болон дэвсгэр хязгаарлалтыг шалгана уу."</string>
+    <string name="recognize_failed" formatted="false">"Яриа таних амжилтгүй боллоо. Сул зайг шалгаад програмаа дахин эхлүүлнэ үү."</string>
+    <string name="editing_status" formatted="false">"Засварлах"</string>
+    <string name="timeout" formatted="false">"Хугацаа дууссан."</string>
+    <string name="editor_changed" formatted="false">"Оролтын талбар эсвэл курсор өөрчлөгдсөн. Диктантыг цуцалсан."</string>
+    <string name="dictation_cancelled" formatted="false">"Диктантыг цуцалсан."</string>
+    <string name="overlay_failed" formatted="false">"Микрофоныг харуулж чадсангүй. Хандалтын тохиргоог шалгана уу."</string>
+    <string name="start_dictation" formatted="false">"Диктант бичиж эхлэх. Хөдлөхийн тулд барина уу."</string>
+    <string name="hold_cancel" formatted="false">"Цуцлахын тулд удаан дарна уу."</string>
+    <string name="start" formatted="false">"Эхлэх"</string>
+    <string name="finishing" formatted="false">"Дуусгаж байна"</string>
+    <string name="deselect" formatted="false">"Хэлэхээсээ өмнө сонголтыг арилга."</string>
+    <string name="mic_permission" formatted="false">"Диктовка 27-д микрофонд хандахыг зөвшөөрөх."</string>
+    <string name="select_again" formatted="false">"Оролтын талбарыг дахин сонгоно уу."</string>
+    <string name="starting" formatted="false">"Эхэлж байна..."</string>
+    <string name="insert_original" formatted="false">"Засваргүйгээр оруулах"</string>
+    <string name="insert_failed" formatted="false">"Апп нь текстийг хүлээж аваагүй."</string>
+    <string name="test_dictation" formatted="false">"Диктантын шалгалт"</string>
+    <string name="tap_mic" formatted="false">"Гар дээрх микрофоныг товш"</string>
+    <string name="timed_out" formatted="false">"Хугацаа дууссан. Дахин оролдоно уу."</string>
+    <string name="enter_text" formatted="false">"Текст бичнэ үү"</string>
+    <string name="listen" formatted="false">"Сонсооч"</string>
+    <string name="swap" formatted="false">"Хэл солих"</string>
+    <string name="clear_both" formatted="false">"Хоёр хэллэгийг арилгана уу"</string>
+    <string name="choose_language" formatted="false">"Хэл сонгоно уу"</string>
+    <string name="your_phrase" formatted="false">"Таны хэллэг"</string>
+    <string name="their_phrase" formatted="false">"Бусад илтгэгчийн хэллэг"</string>
+    <string name="stop" formatted="false">"Зогс"</string>
+    <string name="abort" formatted="false">"Цуцлах"</string>
+    <string name="speak_language" formatted="false">"Ярих"</string>
+    <string name="select_mic" formatted="false">"Микрофон сонгоно уу"</string>
+    <string name="login_translate" formatted="false">"Орчуулахын тулд нэвтэрнэ үү"</string>
+    <string name="speaker_language" formatted="false">"Илтгэгчийн хэл"</string>
+    <string name="enter_phrase" formatted="false">"Үг хэллэг оруулна уу"</string>
+    <string name="translate" formatted="false">"Орчуулах"</string>
+    <string name="recognizing_wait" formatted="false">"Яриаг таньж байна..."</string>
+    <string name="record_interrupted" formatted="false">"Бичлэг тасалдсан."</string>
+    <string name="preparing" formatted="false">"Бэлтгэж байна…"</string>
+    <string name="no_recognizer" formatted="false">"Яриа таних үйлчилгээ байхгүй. Оронд нь текстийг бичнэ үү."</string>
+    <string name="recognition" formatted="false">"Яриа таних"</string>
+    <string name="cloud_permission" formatted="false">"Төхөөрөмж дээр таних боломжгүй. Android нь ярианы үйлчилгээ үзүүлэгч рүү аудио илгээж болно. Үүнийг нэг хэллэгээр зөвшөөрөх үү?"</string>
+    <string name="allow" formatted="false">"Зөвшөөрөх"</string>
+    <string name="speak_now" formatted="false">"Одоо ярь"</string>
+    <string name="listening" formatted="false">"Бичлэг хийж байна..."</string>
+    <string name="try_again" formatted="false">"Энэ хэллэгийг ойлгож чадсангүй. Дахин оролдоно уу."</string>
+    <string name="allow_mic" formatted="false">"Микрофонд хандахыг зөвшөөрөх."</string>
+    <string name="no_result" formatted="false">"Яриа танигдаагүй. Хэлний багцыг шалгах эсвэл текстийг бичнэ үү."</string>
+    <string name="repeat_phrase" formatted="false">"Энэ хэллэгийг давт."</string>
+    <string name="type_instead" formatted="false">"Яриа таних боломжгүй. Оронд нь текстийг бичнэ үү."</string>
+    <string name="translating" formatted="false">"Орчуулж байна..."</string>
+    <string name="tts_too_long" formatted="false">"Энэ хэллэг чанга уншихад хэтэрхий урт байна."</string>
+    <string name="check_voices" formatted="false">"Android дээр суулгасан дуу хоолойг шалгана уу."</string>
+    <string name="login_success" formatted="false">"Хариу хүлээн авсан. Нэвтэрч дуусгахын тулд апп руу буцна уу."</string>
+    <string name="login_failed" formatted="false">"Нэвтэрч чадсангүй. Апп руу буцаж очоод дахин оролдоно уу."</string>
+    <string name="login_timeout" formatted="false">"Нэвтрэх хугацаа дууссан. Дахин оролдоно уу."</string>
+    <string name="code_expired" formatted="false">"Нэвтрэх кодын хугацаа дууссан. Бүртгэлээ сонгоод дахин нэвтэрнэ үү."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT бүртгэл"</string>
+    <string name="no_plan" formatted="false">"Төлөвлөгөөний хандалтгүйгээр нэвтэрсэн. Апп-д таны ChatGPT төлөвлөгөөг ашиглахыг зөвшөөрнө үү."</string>
+    <string name="refresh_models" formatted="false">"Загваруудын жагсаалтыг шинэчилнэ үү."</string>
+    <string name="connect_account" formatted="false">"ChatGPT-г програмын тохиргоонд холбоно уу."</string>
+    <string name="key_unavailable" formatted="false">"Android түлхүүр боломжгүй. Төхөөрөмжийнхөө түгжээг тайлаад дахин оролдоно уу."</string>
+    <string name="save_failed" formatted="false">"Энэ төхөөрөмж дээр таны нэвтрэлтийг хадгалж чадсангүй."</string>
+    <string name="invalid_response" formatted="false">"OpenAI хариултыг шалгаж чадсангүй. Дахин нэвтэрнэ үү."</string>
+    <string name="permission_denied" formatted="false">"Зөвшөөрөл олгоогүй. Дахин нэвтэрнэ үү эсвэл офлайн бичвэр ашиглана уу."</string>
+    <string name="no_models" formatted="false">"OpenAI боломжит загваруудыг буцаагаагүй. Төлөвлөгөөгөө ашиглах зөвшөөрлийг шалгана уу."</string>
+    <string name="answer_long" formatted="false">"Хариулт хэт урт байна."</string>
+    <string name="refusal" formatted="false">"ChatGPT хүсэлтээс татгалзсан."</string>
+    <string name="answer_large" formatted="false">"Хариулт хэт том байна."</string>
+    <string name="interrupted" formatted="false">"Боловсруулалт тасалдсан."</string>
+    <string name="invalid_text" formatted="false">"Хариултыг оруулах боломжгүй."</string>
+    <string name="not_finished" formatted="false">"ChatGPT-г боловсруулж дуусаагүй байна."</string>
+    <string name="incomplete" formatted="false">"Холболт тасарсан. Бүрэн бус хариултыг оруулаагүй байна."</string>
+    <string name="reauthorize" formatted="false">"Апп тохиргооноос ChatGPT руу дахин нэвтэрнэ үү."</string>
+    <string name="access_denied" formatted="false">"OpenAI хандалтаас татгалзсан. Зөвшөөрөл, бүс нутаг, төлөвлөгөөний бэлэн байдлыг шалгана уу."</string>
+    <string name="usage_limit" formatted="false">"ChatGPT хязгаарт хүрсэн. Тохиргоо дотроос Хэрэглээ ба хязгаарлалтыг нээнэ үү."</string>
+    <string name="openai_error" formatted="false">"OpenAI алдаа"</string>
+    <string name="check_account" formatted="false">"Нэвтрэх болон сонгосон загвараа шалгана уу."</string>
+    <string name="network_timeout" formatted="false">"Хугацаа дууссан. Интернет холболтоо шалгана уу."</string>
+    <string name="no_connection" formatted="false">"OpenAI-д хүрч чадсангүй. Интернет холболтоо шалгана уу."</string>
+    <string name="verify_failed" formatted="false">"Хариултыг баталгаажуулж чадсангүй. Огноо, цагийг шалгаад дахин нэвтэрнэ үү."</string>
+    <string name="large_response" formatted="false">"OpenAI хариулт хэт том байна."</string>
+    <string name="app_language" formatted="false">"Програмын хэл"</string>
+    <string name="original_style" formatted="false">"Ярьснаараа"</string>
+    <string name="friendly" formatted="false">"Найрсаг"</string>
+    <string name="business" formatted="false">"Мэргэжлийн"</string>
+    <string name="technical" formatted="false">"Техникийн"</string>
+    <string name="brief" formatted="false">"Товч"</string>
+    <string name="gen_z" formatted="false">"Z генийн хар хэл"</string>
+    <string name="no_swearing" formatted="false">"Хараалын үг хэлээгүй"</string>
+    <string name="swearing" formatted="false">"Хараалаар"</string>
+    <string name="why" formatted="false">"Энэ үйлчилгээ нь гар дээрх микрофоныг харуулж, сонгосон талбарт текст оруулдаг. Бичлэг хийхийн тулд товшино уу. Засварлахыг идэвхжүүлсэн үед текст ChatGPT руу очно. Апп нь мессеж илгээдэггүй."</string>
+</resources>

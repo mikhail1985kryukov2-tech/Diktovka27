@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Ενημερώσεις"</string>
+    <string name="update_failed" formatted="false">"Δεν ήταν δυνατή η πρόσβαση στο GitHub. Δοκιμάστε ξανά αργότερα."</string>
+    <string name="up_to_date" formatted="false">"Σύγχρονος. Εγκατεστημένη έκδοση"</string>
+    <string name="new_version" formatted="false">"Νέα έκδοση διαθέσιμη"</string>
+    <string name="release_intro" formatted="false">"Αυτό ανοίγει την κυκλοφορία στο GitHub. Εγκαταστήστε το APK πάνω από την τρέχουσα έκδοση για να διατηρήσετε τα δεδομένα σας."</string>
+    <string name="open_github" formatted="false">"Ανοίξτε το GitHub"</string>
+    <string name="later" formatted="false">"Αργότερα"</string>
+    <string name="hide_version" formatted="false">"Απόκρυψη μέχρι την επόμενη έκδοση"</string>
+    <string name="update_now" formatted="false">"Ενημέρωση στο GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Ο αποθηκευτικός χώρος Android δεν είναι διαθέσιμος. Ξεκλειδώστε το τηλέφωνό σας και δοκιμάστε ξανά."</string>
+    <string name="account_connected" formatted="false">"Ο λογαριασμός συνδέθηκε"</string>
+    <string name="usage_note" formatted="false">"Για την επεξεργασία και τη μετάφραση κειμένου χρησιμοποιήστε το επίδομα προγράμματος ChatGPT ή τις διαθέσιμες πιστώσεις."</string>
+    <string name="done" formatted="false">"Έγινε"</string>
+    <string name="limits" formatted="false">"Όρια"</string>
+    <string name="settings" formatted="false">"Ρυθμίσεις"</string>
+    <string name="complete_login" formatted="false">"Ολοκληρώστε τη σύνδεση μέσω του προγράμματος περιήγησής σας εντός πέντε λεπτών."</string>
+    <string name="cancel_login" formatted="false">"Ακύρωση σύνδεσης"</string>
+    <string name="dictation" formatted="false">"Υπαγόρευση"</string>
+    <string name="conversation" formatted="false">"Συνομιλία"</string>
+    <string name="full_required" formatted="false">"Απαιτείται πλήρης έκδοση"</string>
+    <string name="missing_model" formatted="false">"Αυτή η μικρή ενημέρωση απαιτεί υπάρχοντα αρχεία ομιλίας. Εγκαταστήστε το πλήρες APK της ίδιας ή νεότερης έκδοσης χωρίς να απεγκαταστήσετε την εφαρμογή."</string>
+    <string name="open_releases" formatted="false">"Προβολή εκδόσεων"</string>
+    <string name="preparing_model" formatted="false">"Προετοιμασία αναγνώρισης ομιλίας…"</string>
+    <string name="model_failed" formatted="false">"Δεν ήταν δυνατή η εγκατάσταση του μοντέλου ομιλίας"</string>
+    <string name="model_space" formatted="false">"Χρειάζεστε 250 MB ελεύθερου χώρου για να αποσυσκευάσετε το μοντέλο."</string>
+    <string name="retry" formatted="false">"Προσπαθήστε ξανά"</string>
+    <string name="mic_access" formatted="false">"Πρόσβαση στο μικρόφωνο"</string>
+    <string name="mic_note" formatted="false">"Η εγγραφή ξεκινά όταν πατήσετε το μικρόφωνο."</string>
+    <string name="grant_access" formatted="false">"Επιτρέψτε την πρόσβαση"</string>
+    <string name="voice_input" formatted="false">"Φωνητική είσοδος"</string>
+    <string name="enable_note" formatted="false">"Ενεργοποιήστε το Diktovka 27 στις ρυθμίσεις προσβασιμότητας Android. Το μικρόφωνο θα εμφανιστεί πάνω από το πληκτρολόγιο."</string>
+    <string name="enable_service" formatted="false">"Ενεργοποίηση υπηρεσίας"</string>
+    <string name="android_setup" formatted="false">"Ρύθμιση Android"</string>
+    <string name="editing" formatted="false">"Επεξεργασία κειμένου"</string>
+    <string name="editing_note" formatted="false">"Το ChatGPT λαμβάνει το κείμενο για επεξεργασία. Ο ήχος παραμένει στο τηλέφωνό σας."</string>
+    <string name="sign_in" formatted="false">"Συνδεθείτε στο ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Υπαγόρευση εκτός σύνδεσης"</string>
+    <string name="ready" formatted="false">"Έτοιμοι"</string>
+    <string name="try_dictation" formatted="false">"Δοκιμάστε την υπαγόρευση"</string>
+    <string name="no_edit" formatted="false">"Χωρίς επεξεργασία"</string>
+    <string name="with_chatgpt" formatted="false">"Με ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Επεξεργασία με ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"Το ChatGPT λαμβάνει το αναγνωρισμένο κείμενο για επεξεργασία. Ο ήχος παραμένει στο τηλέφωνό σας."</string>
+    <string name="login" formatted="false">"Συνδεθείτε"</string>
+    <string name="cancel" formatted="false">"Ακύρωση"</string>
+    <string name="chatgpt_style" formatted="false">"Στυλ ChatGPT"</string>
+    <string name="style" formatted="false">"Στυλ"</string>
+    <string name="message_style" formatted="false">"Στυλ μηνύματος"</string>
+    <string name="vocabulary" formatted="false">"Επιλογή λέξης"</string>
+    <string name="stop_recording" formatted="false">"Διακοπή εγγραφής"</string>
+    <string name="pause_short" formatted="false">"Παύση 1,5 δευτερολέπτου"</string>
+    <string name="pause_long" formatted="false">"Παύση 3 δευτερολέπτων"</string>
+    <string name="manual" formatted="false">"Χειροκίνητα"</string>
+    <string name="close" formatted="false">"Κλείσιμο"</string>
+    <string name="switch_sound" formatted="false">"Ήχος εναλλαγής"</string>
+    <string name="accounts" formatted="false">"Λογαριασμοί"</string>
+    <string name="model" formatted="false">"Μοντέλο"</string>
+    <string name="choose" formatted="false">"Επιλέξτε"</string>
+    <string name="loading_models" formatted="false">"Φόρτωση μοντέλων…"</string>
+    <string name="usage" formatted="false">"Χρήση και όρια"</string>
+    <string name="test_style" formatted="false">"Δοκιμή στυλ και σύνδεσης"</string>
+    <string name="how_to" formatted="false">"Τρόπος χρήσης"</string>
+    <string name="check_now" formatted="false">"Έλεγχος"</string>
+    <string name="checking_updates" formatted="false">"Έλεγχος για ενημερώσεις…"</string>
+    <string name="about" formatted="false">"Περίπου"</string>
+    <string name="style_words" formatted="false">"Επιλογή στυλ και λέξης"</string>
+    <string name="test_cost" formatted="false">"Μόνο αυτό το δείγμα θα σταλεί στο ChatGPT. Αυτό χρησιμοποιεί ένα αίτημα από το σχέδιό σας."</string>
+    <string name="working_sample" formatted="false">"Επεξεργασία του δείγματος…"</string>
+    <string name="manual_settings" formatted="false">"Ανοίξτε τις ρυθμίσεις χειροκίνητα."</string>
+    <string name="instructions" formatted="false">"Υπαγόρευση\nΠατήστε το μικρόφωνο πάνω από το πληκτρολόγιο. Πατήστε ξανά για διακοπή ή κρατήστε πατημένο για ακύρωση. Μια εγγραφή μπορεί να διαρκέσει έως και 30 δευτερόλεπτα.\n\nΚρατήστε το μικρόφωνο πριν την εγγραφή για να το μετακινήσετε στην άλλη πλευρά.\n\nΕπεξεργασία\nΕάν η σύνδεση πέσει, έχετε 15 δευτερόλεπτα για να εισαγάγετε το αρχικό κείμενο. Ελέγξτε τα ονόματα και τους αριθμούς πριν στείλετε.\n\nΣυνομιλία\nΕπιλέξτε δύο γλώσσες. Πατήστε το μικρόφωνο στο πλάι του ατόμου που μιλάει. Η μετάφραση απαιτεί ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Ενεργοποιήστε το Diktovka 27 στις ρυθμίσεις προσβασιμότητας Android. Διατηρήστε το τρέχον πληκτρολόγιό σας.\n\nΕάν το Android περιορίζει την πρόσβαση, ανοίξτε την οθόνη πληροφοριών της εφαρμογής. Επιτρέπονται περιορισμένες ρυθμίσεις ενδέχεται να εμφανιστούν στο επάνω δεξιά μενού. Παραχωρήστε πρόσβαση μόνο σε εφαρμογές που εμπιστεύεστε.\n\nΕάν το μικρόφωνο εξαφανιστεί μετά το κλείδωμα του τηλεφώνου, ελέγξτε την αυτόματη εκκίνηση, τη δραστηριότητα στο παρασκήνιο και τις ρυθμίσεις μπαταρίας."</string>
+    <string name="app_info" formatted="false">"Πληροφορίες εφαρμογής"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Φωνητική εισαγωγή και μετάφραση ομιλίας.\n\nΥπαγόρευση\nΗ ρωσική ομιλία αναγνωρίζεται στη συσκευή σας. Η εφαρμογή ελέγχει έναν χαρακτήρα σε κάθε πλευρά του δρομέα για απόσταση. Δεν στέλνει το ιστορικό συνομιλιών σας.\n\nΣυνομιλία\nΤο Android αναγνωρίζει άλλες γλώσσες. Η διαδικτυακή αναγνώριση ομιλίας απαιτεί ξεχωριστή άδεια. Η αναπαραγωγή ομιλίας εξαρτάται από τις εγκατεστημένες φωνές.\n\nΔεδομένα\nΜόνο το τρέχον κείμενο και οι οδηγίες πηγαίνουν στο OpenAI για επεξεργασία ή μετάφραση. Η εφαρμογή δεν αποθηκεύει ήχο ή ιστορικό στο δίσκο. Το Android Keystore προστατεύει τα δεδομένα σύνδεσης.\n\nΕνημερώσεις\nΗ εφαρμογή ελέγχει το GitHub για την πιο πρόσφατη έκδοση όταν ανοίγει. Αυτοί οι έλεγχοι δεν περιλαμβάνουν κείμενο, ήχο ή δεδομένα σύνδεσης.\n\nΗ αναγνώριση ομιλίας βασίζεται στην Govorun 2 έκδοση 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 και Silero VAD. Περιλαμβάνονται οι άδειες."</string>
+    <string name="choose_model" formatted="false">"Επιλέξτε ένα μοντέλο"</string>
+    <string name="saving" formatted="false">"Αποθήκευση…"</string>
+    <string name="unfinished_login" formatted="false">"Η είσοδος δεν ολοκληρώθηκε"</string>
+    <string name="new_account" formatted="false">"Προσθήκη άλλου λογαριασμού"</string>
+    <string name="chatgpt_accounts" formatted="false">"Λογαριασμοί ChatGPT"</string>
+    <string name="select_account" formatted="false">"Επιλέξτε λογαριασμό"</string>
+    <string name="login_again" formatted="false">"Συνδεθείτε ξανά"</string>
+    <string name="sign_out" formatted="false">"Αποσυνδεθείτε"</string>
+    <string name="signing_out" formatted="false">"Έξοδος…"</string>
+    <string name="signed_out" formatted="false">"Έγινε αποσύνδεση."</string>
+    <string name="signed_out_local" formatted="false">"Έγινε αποσύνδεση σε αυτήν τη συσκευή. Ελέγξτε την πρόσβαση στις ρυθμίσεις ChatGPT."</string>
+    <string name="connecting" formatted="false">"Σύνδεση…"</string>
+    <string name="signing_in" formatted="false">"Σύνδεση στο ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Έλεγχος πρόσβασης…"</string>
+    <string name="login_cancelled" formatted="false">"Η είσοδος ακυρώθηκε. Χρησιμοποιήστε ένα πρόγραμμα περιήγησης συστήματος για να συνδεθείτε."</string>
+    <string name="back" formatted="false">"Πίσω"</string>
+    <string name="no_mic" formatted="false">"Δεν βρέθηκε μικρόφωνο που να υποστηρίζει 16 kHz."</string>
+    <string name="mic_busy" formatted="false">"Το μικρόφωνο είναι απασχολημένο ή απενεργοποιημένο."</string>
+    <string name="recording" formatted="false">"Ηχογράφηση"</string>
+    <string name="recording_error" formatted="false">"Η εγγραφή σταμάτησε απροσδόκητα. Ελέγξτε το μικρόφωνο."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Δεν εντοπίστηκε ομιλία. Ελέγξτε την πρόσβαση στο μικρόφωνο και δοκιμάστε ξανά."</string>
+    <string name="recognizing" formatted="false">"Αναγνώριση ομιλίας"</string>
+    <string name="unclear" formatted="false">"Δεν μπορούσα να καταλάβω τη φράση. Παρακαλώ επαναλάβετε το."</string>
+    <string name="record_failed" formatted="false">"Δεν ήταν δυνατή η εγγραφή. Ελέγξτε την πρόσβαση στο μικρόφωνο και τους περιορισμούς στο παρασκήνιο."</string>
+    <string name="recognize_failed" formatted="false">"Η αναγνώριση ομιλίας απέτυχε. Ελέγξτε τον ελεύθερο χώρο και επανεκκινήστε την εφαρμογή."</string>
+    <string name="editing_status" formatted="false">"Επεξεργασία"</string>
+    <string name="timeout" formatted="false">"Λήξη χρονικού ορίου."</string>
+    <string name="editor_changed" formatted="false">"Το πεδίο εισαγωγής ή ο κέρσορας άλλαξε. Η υπαγόρευση ακυρώθηκε."</string>
+    <string name="dictation_cancelled" formatted="false">"Η υπαγόρευση ακυρώθηκε."</string>
+    <string name="overlay_failed" formatted="false">"Δεν ήταν δυνατή η εμφάνιση του μικροφώνου. Ελέγξτε τις ρυθμίσεις προσβασιμότητας."</string>
+    <string name="start_dictation" formatted="false">"Έναρξη υπαγόρευσης. Κρατήστε για να μετακινηθείτε."</string>
+    <string name="hold_cancel" formatted="false">"Κρατήστε για ακύρωση."</string>
+    <string name="start" formatted="false">"Έναρξη"</string>
+    <string name="finishing" formatted="false">"Φινίρισμα"</string>
+    <string name="deselect" formatted="false">"Διαγράψτε την επιλογή πριν την υπαγόρευση."</string>
+    <string name="mic_permission" formatted="false">"Επιτρέψτε την πρόσβαση μικροφώνου για Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Επιλέξτε ξανά το πεδίο εισαγωγής."</string>
+    <string name="starting" formatted="false">"Έναρξη…"</string>
+    <string name="insert_original" formatted="false">"Εισαγωγή χωρίς επεξεργασία"</string>
+    <string name="insert_failed" formatted="false">"Η εφαρμογή δεν αποδέχτηκε το κείμενο."</string>
+    <string name="test_dictation" formatted="false">"Τεστ υπαγόρευσης"</string>
+    <string name="tap_mic" formatted="false">"Πατήστε το μικρόφωνο πάνω από το πληκτρολόγιο"</string>
+    <string name="timed_out" formatted="false">"Λήξη χρονικού ορίου. Προσπαθήστε ξανά."</string>
+    <string name="enter_text" formatted="false">"Πληκτρολογήστε κείμενο"</string>
+    <string name="listen" formatted="false">"Ακούστε"</string>
+    <string name="swap" formatted="false">"Ανταλλαγή γλωσσών"</string>
+    <string name="clear_both" formatted="false">"Διαγράψτε και τις δύο φράσεις"</string>
+    <string name="choose_language" formatted="false">"Επιλέξτε γλώσσα"</string>
+    <string name="your_phrase" formatted="false">"Η φράση σου"</string>
+    <string name="their_phrase" formatted="false">"Φράση άλλου ομιλητή"</string>
+    <string name="stop" formatted="false">"Σταμάτα"</string>
+    <string name="abort" formatted="false">"Ακύρωση"</string>
+    <string name="speak_language" formatted="false">"Μίλα"</string>
+    <string name="select_mic" formatted="false">"Επιλέξτε ένα μικρόφωνο"</string>
+    <string name="login_translate" formatted="false">"Συνδεθείτε για μετάφραση"</string>
+    <string name="speaker_language" formatted="false">"Γλώσσα ομιλητή"</string>
+    <string name="enter_phrase" formatted="false">"Εισαγάγετε μια φράση"</string>
+    <string name="translate" formatted="false">"Μετάφραση"</string>
+    <string name="recognizing_wait" formatted="false">"Αναγνώριση ομιλίας…"</string>
+    <string name="record_interrupted" formatted="false">"Η εγγραφή διακόπηκε."</string>
+    <string name="preparing" formatted="false">"Προετοιμασία…"</string>
+    <string name="no_recognizer" formatted="false">"Δεν υπάρχει υπηρεσία αναγνώρισης ομιλίας. Πληκτρολογήστε το κείμενο."</string>
+    <string name="recognition" formatted="false">"Αναγνώριση ομιλίας"</string>
+    <string name="cloud_permission" formatted="false">"Η αναγνώριση στη συσκευή δεν είναι διαθέσιμη. Το Android μπορεί να στείλει ήχο στον πάροχο υπηρεσιών ομιλίας. Επιτρέψτε αυτό για μια φράση;"</string>
+    <string name="allow" formatted="false">"Να επιτρέπεται"</string>
+    <string name="speak_now" formatted="false">"Μίλα τώρα"</string>
+    <string name="listening" formatted="false">"Ηχογράφηση…"</string>
+    <string name="try_again" formatted="false">"Δεν μπορούσα να καταλάβω τη φράση. Προσπαθήστε ξανά."</string>
+    <string name="allow_mic" formatted="false">"Επιτρέψτε την πρόσβαση στο μικρόφωνο."</string>
+    <string name="no_result" formatted="false">"Η ομιλία δεν αναγνωρίζεται. Ελέγξτε το πακέτο γλώσσας ή πληκτρολογήστε το κείμενο."</string>
+    <string name="repeat_phrase" formatted="false">"Επαναλάβετε τη φράση."</string>
+    <string name="type_instead" formatted="false">"Η αναγνώριση ομιλίας δεν είναι διαθέσιμη. Πληκτρολογήστε το κείμενο."</string>
+    <string name="translating" formatted="false">"Μετάφραση…"</string>
+    <string name="tts_too_long" formatted="false">"Αυτή η φράση είναι πολύ μεγάλη για να διαβαστεί δυνατά."</string>
+    <string name="check_voices" formatted="false">"Ελέγξτε τις φωνές που είναι εγκατεστημένες στο Android."</string>
+    <string name="login_success" formatted="false">"Η απάντηση ελήφθη. Επιστρέψτε στην εφαρμογή για να ολοκληρώσετε τη σύνδεση."</string>
+    <string name="login_failed" formatted="false">"Η σύνδεση απέτυχε. Επιστρέψτε στην εφαρμογή και δοκιμάστε ξανά."</string>
+    <string name="login_timeout" formatted="false">"Λήξη χρονικού ορίου σύνδεσης. Προσπαθήστε ξανά."</string>
+    <string name="code_expired" formatted="false">"Ο κωδικός σύνδεσης έληξε. Επιλέξτε έναν λογαριασμό και συνδεθείτε ξανά."</string>
+    <string name="chatgpt_account" formatted="false">"Λογαριασμός ChatGPT"</string>
+    <string name="no_plan" formatted="false">"Συνδεθήκατε χωρίς πρόσβαση στο πρόγραμμα. Επιτρέψτε στην εφαρμογή να χρησιμοποιεί το πρόγραμμά σας ChatGPT."</string>
+    <string name="refresh_models" formatted="false">"Ανανεώστε τη λίστα με τα μοντέλα."</string>
+    <string name="connect_account" formatted="false">"Συνδέστε το ChatGPT στις ρυθμίσεις της εφαρμογής."</string>
+    <string name="key_unavailable" formatted="false">"Το κλειδί Android δεν είναι διαθέσιμο. Ξεκλειδώστε τη συσκευή σας και δοκιμάστε ξανά."</string>
+    <string name="save_failed" formatted="false">"Δεν ήταν δυνατή η αποθήκευση της σύνδεσής σας σε αυτήν τη συσκευή."</string>
+    <string name="invalid_response" formatted="false">"Δεν ήταν δυνατή η επαλήθευση της απόκρισης OpenAI. Συνδεθείτε ξανά."</string>
+    <string name="permission_denied" formatted="false">"Η άδεια δεν δόθηκε. Συνδεθείτε ξανά ή χρησιμοποιήστε υπαγόρευση εκτός σύνδεσης."</string>
+    <string name="no_models" formatted="false">"Το OpenAI δεν επέστρεψε κανένα διαθέσιμο μοντέλο. Ελέγξτε την άδεια χρήσης του σχεδίου σας."</string>
+    <string name="answer_long" formatted="false">"Η απόκριση είναι πολύ μεγάλη."</string>
+    <string name="refusal" formatted="false">"Το ChatGPT απέρριψε το αίτημα."</string>
+    <string name="answer_large" formatted="false">"Η απόκριση είναι πολύ μεγάλη."</string>
+    <string name="interrupted" formatted="false">"Η επεξεργασία διακόπηκε."</string>
+    <string name="invalid_text" formatted="false">"Δεν είναι δυνατή η εισαγωγή της απάντησης."</string>
+    <string name="not_finished" formatted="false">"Το ChatGPT δεν ολοκλήρωσε την επεξεργασία."</string>
+    <string name="incomplete" formatted="false">"Η σύνδεση χάθηκε. Η ημιτελής απάντηση δεν εισήχθη."</string>
+    <string name="reauthorize" formatted="false">"Συνδεθείτε ξανά στο ChatGPT στις ρυθμίσεις της εφαρμογής."</string>
+    <string name="access_denied" formatted="false">"Το OpenAI απαγόρευσε την πρόσβαση. Ελέγξτε τα δικαιώματα, τη διαθεσιμότητα της περιοχής και του σχεδίου."</string>
+    <string name="usage_limit" formatted="false">"Συμπληρώθηκε το όριο ChatGPT. Ανοίξτε το στοιχείο Χρήση και όρια στις ρυθμίσεις."</string>
+    <string name="openai_error" formatted="false">"Σφάλμα OpenAI"</string>
+    <string name="check_account" formatted="false">"Ελέγξτε τη σύνδεσή σας και το επιλεγμένο μοντέλο."</string>
+    <string name="network_timeout" formatted="false">"Λήξη χρονικού ορίου. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο."</string>
+    <string name="no_connection" formatted="false">"Δεν ήταν δυνατή η πρόσβαση στο OpenAI. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο."</string>
+    <string name="verify_failed" formatted="false">"Δεν ήταν δυνατή η επαλήθευση της απάντησης. Ελέγξτε την ημερομηνία και την ώρα και συνδεθείτε ξανά."</string>
+    <string name="large_response" formatted="false">"Η απόκριση OpenAI είναι πολύ μεγάλη."</string>
+    <string name="app_language" formatted="false">"Γλώσσα εφαρμογής"</string>
+    <string name="original_style" formatted="false">"Όπως ειπώθηκε"</string>
+    <string name="friendly" formatted="false">"Φιλικό"</string>
+    <string name="business" formatted="false">"Επαγγελματίας"</string>
+    <string name="technical" formatted="false">"Τεχνικό"</string>
+    <string name="brief" formatted="false">"Συνοπτικά"</string>
+    <string name="gen_z" formatted="false">"Gen Z αργκό"</string>
+    <string name="no_swearing" formatted="false">"Όχι βωμολοχίες"</string>
+    <string name="swearing" formatted="false">"Με βωμολοχίες"</string>
+    <string name="why" formatted="false">"Αυτή η υπηρεσία εμφανίζει ένα μικρόφωνο πάνω από το πληκτρολόγιο και εισάγει κείμενο στο επιλεγμένο πεδίο. Πατήστε για εγγραφή. Όταν η επεξεργασία είναι ενεργοποιημένη, το κείμενο πηγαίνει στο ChatGPT. Η εφαρμογή δεν στέλνει μηνύματα."</string>
+</resources>

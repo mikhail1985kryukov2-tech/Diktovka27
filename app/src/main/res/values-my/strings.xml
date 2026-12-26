@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"အပ်ဒိတ်များ"</string>
+    <string name="update_failed" formatted="false">"GitHub သို့ မရောက်ရှိနိုင်ပါ။ နောက်မှ ထပ်စမ်းကြည့်ပါ။"</string>
+    <string name="up_to_date" formatted="false">"နောက်ဆုံးပေါ်။ ထည့်သွင်းထားသောဗားရှင်း"</string>
+    <string name="new_version" formatted="false">"ဗားရှင်းအသစ် ရပါပြီ။"</string>
+    <string name="release_intro" formatted="false">"၎င်းသည် GitHub တွင်ဖြန့်ချိမှုကိုဖွင့်သည်။ သင်၏ဒေတာကိုသိမ်းဆည်းရန် လက်ရှိဗားရှင်းတွင် APK ကို ထည့်သွင်းပါ။"</string>
+    <string name="open_github" formatted="false">"GitHub ကိုဖွင့်ပါ။"</string>
+    <string name="later" formatted="false">"နောက်တော့"</string>
+    <string name="hide_version" formatted="false">"နောက်ဗားရှင်းအထိ ဖျောက်ပါ။"</string>
+    <string name="update_now" formatted="false">"GitHub တွင် အပ်ဒိတ်လုပ်ပါ။"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android သိုလှောင်မှု မရနိုင်ပါ။ သင့်ဖုန်းကို လော့ခ်ဖွင့်ပြီး ထပ်စမ်းကြည့်ပါ။"</string>
+    <string name="account_connected" formatted="false">"အကောင့်ချိတ်ဆက်ထားသည်။"</string>
+    <string name="usage_note" formatted="false">"စာသားကို တည်းဖြတ်ခြင်းနှင့် ဘာသာပြန်ဆိုခြင်းများသည် သင်၏ ChatGPT အစီအစဉ် ထောက်ပံ့ကြေး သို့မဟုတ် ရရှိနိုင်သော ခရက်ဒစ်များကို အသုံးပြုပါသည်။"</string>
+    <string name="done" formatted="false">"ပြီးပြီ။"</string>
+    <string name="limits" formatted="false">"ကန့်သတ်ချက်များ"</string>
+    <string name="settings" formatted="false">"ဆက်တင်များ"</string>
+    <string name="complete_login" formatted="false">"ငါးမိနစ်အတွင်း သင့်ဘရောက်ဆာမှတစ်ဆင့် လက်မှတ်ထိုးဝင်ခြင်းကို အပြီးသတ်ပါ။"</string>
+    <string name="cancel_login" formatted="false">"လက်မှတ်ထိုးဝင်ခြင်းကို ပယ်ဖျက်ပါ။"</string>
+    <string name="dictation" formatted="false">"သတ်ပုံ"</string>
+    <string name="conversation" formatted="false">"စကားဝိုင်း"</string>
+    <string name="full_required" formatted="false">"ဗားရှင်းအပြည့်အစုံ လိုအပ်သည်။"</string>
+    <string name="missing_model" formatted="false">"ဤအပ်ဒိတ်အသေးစားသည် ရှိပြီးသား စကားပြောဖိုင်များ လိုအပ်သည်။ အက်ပ်ကို မဖြုတ်ဘဲ တူညီသော သို့မဟုတ် ဗားရှင်းအသစ်၏ APK အပြည့်အစုံကို ထည့်သွင်းပါ။"</string>
+    <string name="open_releases" formatted="false">"ထုတ်ဝေမှုများကို ကြည့်ရှုပါ။"</string>
+    <string name="preparing_model" formatted="false">"စကားပြော အသိအမှတ်ပြုခြင်းကို ပြင်ဆင်နေသည်..."</string>
+    <string name="model_failed" formatted="false">"စကားပြောပုံစံကို ထည့်သွင်း၍မရပါ။"</string>
+    <string name="model_space" formatted="false">"မော်ဒယ်ကိုထုပ်ပိုးရန် 250 MB နေရာလွတ် လိုအပ်ပါသည်။"</string>
+    <string name="retry" formatted="false">"ထပ်ကြိုးစားပါ။"</string>
+    <string name="mic_access" formatted="false">"မိုက်ခရိုဖုန်း အသုံးပြုခွင့်"</string>
+    <string name="mic_note" formatted="false">"မိုက်ခရိုဖုန်းကို တို့လိုက်သောအခါတွင် အသံဖမ်းခြင်းကို စတင်သည်။"</string>
+    <string name="grant_access" formatted="false">"ဝင်ရောက်ခွင့်ပြုပါ။"</string>
+    <string name="voice_input" formatted="false">"အသံထည့်သွင်းခြင်း။"</string>
+    <string name="enable_note" formatted="false">"Android အသုံးပြုနိုင်မှုဆက်တင်များတွင် Diktovka 27 ကိုဖွင့်ပါ။ ကီးဘုတ်အထက်တွင် မိုက်ခရိုဖုန်းပေါ်လာပါမည်။"</string>
+    <string name="enable_service" formatted="false">"ဝန်ဆောင်မှုကိုဖွင့်ပါ။"</string>
+    <string name="android_setup" formatted="false">"Android စနစ်ထည့်သွင်းခြင်း။"</string>
+    <string name="editing" formatted="false">"စာသားတည်းဖြတ်ခြင်း။"</string>
+    <string name="editing_note" formatted="false">"ChatGPT သည် တည်းဖြတ်ရန်အတွက် စာသားကို လက်ခံရရှိသည် ။ အသံသည် သင့်ဖုန်းတွင်ရှိနေပါသည်။"</string>
+    <string name="sign_in" formatted="false">"ChatGPT သို့ အကောင့်ဝင်ပါ။"</string>
+    <string name="dictate_offline" formatted="false">"အော့ဖ်လိုင်းဖြင့် အမိန့်ပေးသည်။"</string>
+    <string name="ready" formatted="false">"အဆင်သင့်"</string>
+    <string name="try_dictation" formatted="false">"သတ်ပုံစမ်းကြည့်ပါ။"</string>
+    <string name="no_edit" formatted="false">"တည်းဖြတ်ခြင်းမရှိပါ။"</string>
+    <string name="with_chatgpt" formatted="false">"ChatGPT ဖြင့်"</string>
+    <string name="edit_chatgpt" formatted="false">"ChatGPT ဖြင့် တည်းဖြတ်ပါ။"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT သည် တည်းဖြတ်ရန်အတွက် အသိအမှတ်ပြုထားသော စာသားကို လက်ခံရရှိသည် ။ အသံသည် သင့်ဖုန်းတွင်ရှိနေပါသည်။"</string>
+    <string name="login" formatted="false">"ဝင်ရောက်ပါ။"</string>
+    <string name="cancel" formatted="false">"မလုပ်တော့"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT စတိုင်"</string>
+    <string name="style" formatted="false">"စတိုင်"</string>
+    <string name="message_style" formatted="false">"မက်ဆေ့ခ်ျစတိုင်"</string>
+    <string name="vocabulary" formatted="false">"စကားလုံးရွေးချယ်မှု"</string>
+    <string name="stop_recording" formatted="false">"မှတ်တမ်းတင်ခြင်းကို ရပ်ပါ။"</string>
+    <string name="pause_short" formatted="false">"1.5 စက္ကန့် ခေတ္တရပ်ပါ။"</string>
+    <string name="pause_long" formatted="false">"၃ စက္ကန့် ခေတ္တရပ်ပါ။"</string>
+    <string name="manual" formatted="false">"ကိုယ်တိုင်လုပ်ပါ။"</string>
+    <string name="close" formatted="false">"ပိတ်လိုက်"</string>
+    <string name="switch_sound" formatted="false">"အသံပြောင်းခြင်း။"</string>
+    <string name="accounts" formatted="false">"အကောင့်များ"</string>
+    <string name="model" formatted="false">"မော်ဒယ်"</string>
+    <string name="choose" formatted="false">"ရွေးပါ။"</string>
+    <string name="loading_models" formatted="false">"မော်ဒယ်များကို ဖွင့်နေသည်…"</string>
+    <string name="usage" formatted="false">"အသုံးပြုမှုနှင့် ကန့်သတ်ချက်များ"</string>
+    <string name="test_style" formatted="false">"စမ်းသပ်ပုံစံနှင့် ချိတ်ဆက်မှု"</string>
+    <string name="how_to" formatted="false">"အသုံးပြုနည်း"</string>
+    <string name="check_now" formatted="false">"စစ်ဆေးပါ။"</string>
+    <string name="checking_updates" formatted="false">"အပ်ဒိတ်များအတွက် စစ်ဆေးနေသည်..."</string>
+    <string name="about" formatted="false">"အကြောင်း"</string>
+    <string name="style_words" formatted="false">"ပုံစံနှင့်စကားလုံးရွေးချယ်မှု"</string>
+    <string name="test_cost" formatted="false">"ဤနမူနာကိုသာ ChatGPT သို့ ပို့ပါမည်။ ၎င်းသည် သင့်အစီအစဉ်မှ တောင်းဆိုချက်တစ်ခုကို အသုံးပြုသည်။"</string>
+    <string name="working_sample" formatted="false">"နမူနာကို တည်းဖြတ်နေသည်..."</string>
+    <string name="manual_settings" formatted="false">"ဆက်တင်များကို ကိုယ်တိုင်ဖွင့်ပါ။"</string>
+    <string name="instructions" formatted="false">"သတ်ပုံ\nကီးဘုတ်အပေါ်ရှိ မိုက်ခရိုဖုန်းကို နှိပ်ပါ။ ရပ်တန့်ရန် သို့မဟုတ် ပယ်ဖျက်ရန် ထပ်မံနှိပ်ပါ။ ရိုက်ကူးမှုတစ်ခုသည် စက္ကန့် 30 အထိကြာနိုင်သည်။\n\nအခြားတစ်ဖက်သို့ ရွှေ့ရန် အသံမသွင်းမီ မိုက်ခရိုဖုန်းကို ကိုင်ထားပါ။\n\nတည်းဖြတ်ခြင်း။\nချိတ်ဆက်မှု ကျသွားပါက မူရင်းစာသားကို ထည့်သွင်းရန် 15 စက္ကန့် အချိန်ပေးနိုင်သည်။ မပို့မီ နာမည်နှင့် နံပါတ်များကို စစ်ဆေးပါ။\n\nစကားဝိုင်း\nဘာသာစကားနှစ်ခုကို ရွေးပါ။ စကားပြောနေသူ၏ ဘေးရှိ မိုက်ခရိုဖုန်းကို နှိပ်ပါ။ ဘာသာပြန်ဆိုမှုသည် ChatGPT လိုအပ်သည်။"</string>
+    <string name="setup_text" formatted="false">"Android အသုံးပြုနိုင်မှုဆက်တင်များတွင် Diktovka 27 ကိုဖွင့်ပါ။ လက်ရှိကီးဘုတ်ကို သိမ်းထားပါ။\n\nAndroid အသုံးပြုခွင့်ကို ကန့်သတ်ထားပါက အက်ပ်အချက်အလက် မျက်နှာပြင်ကို ဖွင့်ပါ။ ကန့်သတ်ဆက်တင်များကို ခွင့်ပြုရန် အပေါ်ညာဘက် မီနူးတွင် ပေါ်လာနိုင်ပါသည်။ သင်ယုံကြည်ရသော အက်ပ်များကိုသာ ဝင်ရောက်ခွင့်ပေးပါ။\n\nဖုန်းကို လော့ခ်ချပြီးနောက် မိုက်ခရိုဖုန်း ပျောက်သွားပါက၊ အလိုအလျောက် စတင်ခြင်း၊ နောက်ခံလုပ်ဆောင်ချက်နှင့် ဘက်ထရီ ဆက်တင်များကို စစ်ဆေးပါ။"</string>
+    <string name="app_info" formatted="false">"အက်ပ်အချက်အလက်"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"အသံထည့်သွင်းခြင်းနှင့် စကားပြောဘာသာပြန်ခြင်း။\n\nသတ်ပုံ\nရုရှားစကားပြောကို သင့်စက်ပေါ်တွင် အသိအမှတ်ပြုထားသည်။ အက်ပ်သည် ကာဆာ၏တစ်ဖက်တစ်ချက်ရှိ အကွာအဝေးအတွက် စာလုံးတစ်လုံးကို စစ်ဆေးသည်။ သင့်စကားဝိုင်းမှတ်တမ်းကို မပို့ပါ။\n\nစကားဝိုင်း\nAndroid သည် အခြားဘာသာစကားများကို အသိအမှတ်ပြုသည်။ အွန်လိုင်းစကားပြောကို အသိအမှတ်ပြုခြင်းသည် သီးခြားခွင့်ပြုချက် လိုအပ်သည်။ ထည့်သွင်းထားသော အသံများပေါ်တွင်မူတည်ပါသည်။\n\nဒေ\nလက်ရှိ စာသားနှင့် ညွှန်ကြားချက်များကိုသာ တည်းဖြတ်ရန် သို့မဟုတ် ဘာသာပြန်ရန်အတွက် OpenAI သို့ သွားပါ။ အက်ပ်သည် အသံ သို့မဟုတ် မှတ်တမ်းကို ဒစ်ခ်တွင် မသိမ်းဆည်းပါ။ Android Keystore သည် အကောင့်ဝင်ခြင်းဒေတာကို ကာကွယ်ပေးပါသည်။\n\nအပ်ဒိတ်များ\nအပလီကေးရှင်းသည် ဖွင့်သောအခါ နောက်ဆုံးထွက်ရှိမှုအတွက် GitHub ကို စစ်ဆေးသည်။ ဤစစ်ဆေးမှုများတွင် စာသား၊ အသံ သို့မဟုတ် လက်မှတ်ထိုးဝင်ခြင်းဒေတာ မပါဝင်ပါ။\n\nမိန့်ခွန်းအသိအမှတ်ပြုမှုသည် Govorun 2 ဗားရှင်း 2.3.2၊ © 2025–2026 Dmitrii Kiselev, MIT ကို အခြေခံထားသည်။ GigaAM v4 နှင့် Silero VAD။ လိုင်စင်များ ပါဝင်ပါသည်။"</string>
+    <string name="choose_model" formatted="false">"မော်ဒယ်ကိုရွေးချယ်ပါ။"</string>
+    <string name="saving" formatted="false">"သိမ်းဆည်းနေသည်..."</string>
+    <string name="unfinished_login" formatted="false">"လက်မှတ်ထိုးဝင်ခြင်း မပြည့်စုံပါ။"</string>
+    <string name="new_account" formatted="false">"အခြားအကောင့်တစ်ခုထည့်ပါ။"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT အကောင့်များ"</string>
+    <string name="select_account" formatted="false">"အကောင့်ကို ရွေးပါ။"</string>
+    <string name="login_again" formatted="false">"ထပ်မံဝင်ရောက်ပါ။"</string>
+    <string name="sign_out" formatted="false">"ထွက်ပါ။"</string>
+    <string name="signing_out" formatted="false">"ထွက်နေသည်…"</string>
+    <string name="signed_out" formatted="false">"ထွက်သွားပြီ။"</string>
+    <string name="signed_out_local" formatted="false">"ဤစက်ပစ္စည်းတွင် ထွက်ထားသည်။ ChatGPT ဆက်တင်များတွင် ဝင်ရောက်ကြည့်ရှုစစ်ဆေးပါ။"</string>
+    <string name="connecting" formatted="false">"ချိတ်ဆက်နေသည်…"</string>
+    <string name="signing_in" formatted="false">"ChatGPT သို့ လက်မှတ်ထိုးဝင်နေသည်..."</string>
+    <string name="checking_access" formatted="false">"ဝင်ရောက်ကြည့်ရှုနေသည်…"</string>
+    <string name="login_cancelled" formatted="false">"လက်မှတ်ထိုးဝင်ခြင်းကို ပယ်ဖျက်လိုက်ပါပြီ။ လက်မှတ်ထိုးဝင်ရန် စနစ်ဘရောက်ဆာကို အသုံးပြုပါ။"</string>
+    <string name="back" formatted="false">"ကျော"</string>
+    <string name="no_mic" formatted="false">"16 kHz ပံ့ပိုးပေးသည့် မိုက်ခရိုဖုန်းကို ရှာမတွေ့ပါ။"</string>
+    <string name="mic_busy" formatted="false">"မိုက်ခရိုဖုန်းကို အလုပ်ရှုပ်နေသည် သို့မဟုတ် ပိတ်ထားသည်။"</string>
+    <string name="recording" formatted="false">"မှတ်တမ်းတင်ခြင်း။"</string>
+    <string name="recording_error" formatted="false">"အသံသွင်းခြင်းကို မမျှော်လင့်ဘဲ ရပ်သွားသည်။ မိုက်ခရိုဖုန်းကို စစ်ဆေးပါ။"</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"မည်သည့်စကားမျှ မတွေ့ရှိရပါ။ မိုက်ခရိုဖုန်းကို စစ်ဆေးပြီး ထပ်စမ်းကြည့်ပါ။"</string>
+    <string name="recognizing" formatted="false">"အပြောအဆိုကို အသိအမှတ်ပြုသည်။"</string>
+    <string name="unclear" formatted="false">"စကားစုကို နားမလည်နိုင်ခဲ့ပါ။ ပြန်လုပ်ပါ။"</string>
+    <string name="record_failed" formatted="false">"မှတ်တမ်းမတင်နိုင်ခဲ့ပါ။ မိုက်ခရိုဖုန်းအသုံးပြုခွင့်နှင့် နောက်ခံကန့်သတ်ချက်များကို စစ်ဆေးပါ။"</string>
+    <string name="recognize_failed" formatted="false">"စကားပြောမှတ်သားမှု မအောင်မြင်ပါ။ နေရာလွတ်ကို စစ်ဆေးပြီး အက်ပ်ကို ပြန်လည်စတင်ပါ။"</string>
+    <string name="editing_status" formatted="false">"တည်းဖြတ်ခြင်း။"</string>
+    <string name="timeout" formatted="false">"အချိန်ကုန်သွားပြီ။"</string>
+    <string name="editor_changed" formatted="false">"ထည့်သွင်းမှုအကွက် သို့မဟုတ် ကာဆာကို ပြောင်းထားသည်။ သတ်ပုံပယ်ဖျက်လိုက်သည်။"</string>
+    <string name="dictation_cancelled" formatted="false">"သတ်ပုံပယ်ဖျက်လိုက်သည်။"</string>
+    <string name="overlay_failed" formatted="false">"မိုက်ခရိုဖုန်းကို မပြနိုင်ပါ။ ဝင်ရောက်နိုင်မှု ဆက်တင်များကို စစ်ဆေးပါ။"</string>
+    <string name="start_dictation" formatted="false">"သတ်ပုံစတင်ပါ။ ရွှေ့ရန် ဖိထားပါ။"</string>
+    <string name="hold_cancel" formatted="false">"ပယ်ဖျက်ရန် ဖိထားပါ။"</string>
+    <string name="start" formatted="false">"စတင်ပါ။"</string>
+    <string name="finishing" formatted="false">"ပြီးသွားတယ်။"</string>
+    <string name="deselect" formatted="false">"စာမရေးခင် ရွေးချယ်မှုကို ရှင်းပါ။"</string>
+    <string name="mic_permission" formatted="false">"Diktovka 27 အတွက် မိုက်ခရိုဖုန်း အသုံးပြုခွင့်ကို ခွင့်ပြုပါ။"</string>
+    <string name="select_again" formatted="false">"ထည့်သွင်းမှုအကွက်ကို ထပ်မံရွေးချယ်ပါ။"</string>
+    <string name="starting" formatted="false">"စတင်နေသည်…"</string>
+    <string name="insert_original" formatted="false">"တည်းဖြတ်ခြင်းမပြုဘဲ ထည့်သွင်းပါ။"</string>
+    <string name="insert_failed" formatted="false">"အက်ပ်သည် စာသားကို လက်မခံပါ။"</string>
+    <string name="test_dictation" formatted="false">"သတ်ပုံစာမေးပွဲ"</string>
+    <string name="tap_mic" formatted="false">"ကီးဘုတ်အပေါ်ရှိ မိုက်ခရိုဖုန်းကို နှိပ်ပါ။"</string>
+    <string name="timed_out" formatted="false">"အချိန်ကုန်သွားပြီ။ ထပ်ကြိုးစားပါ။"</string>
+    <string name="enter_text" formatted="false">"စာသားရိုက်ပါ။"</string>
+    <string name="listen" formatted="false">"နားထောင်ပါ။"</string>
+    <string name="swap" formatted="false">"ဘာသာစကားများ ဖလှယ်ပါ။"</string>
+    <string name="clear_both" formatted="false">"စကားစုနှစ်ခုလုံးကို ရှင်းလင်းပါ။"</string>
+    <string name="choose_language" formatted="false">"ဘာသာစကားကို ရွေးပါ။"</string>
+    <string name="your_phrase" formatted="false">"မင်းရဲ့စကား"</string>
+    <string name="their_phrase" formatted="false">"အခြားဟောပြောသူ၏ စကားစု"</string>
+    <string name="stop" formatted="false">"ရပ်လိုက်ပါ။"</string>
+    <string name="abort" formatted="false">"မလုပ်တော့"</string>
+    <string name="speak_language" formatted="false">"စကားပြောပါ။"</string>
+    <string name="select_mic" formatted="false">"မိုက်ခရိုဖုန်းကို ရွေးပါ။"</string>
+    <string name="login_translate" formatted="false">"ဘာသာပြန်ရန် ဝင်ရောက်ပါ။"</string>
+    <string name="speaker_language" formatted="false">"စကားပြောသူ၏ဘာသာစကား"</string>
+    <string name="enter_phrase" formatted="false">"စကားစုတစ်ခု ထည့်ပါ။"</string>
+    <string name="translate" formatted="false">"ဘာသာပြန်ပါ။"</string>
+    <string name="recognizing_wait" formatted="false">"မိန့်ခွန်းကို အသိအမှတ်ပြုနေသည်..."</string>
+    <string name="record_interrupted" formatted="false">"ရိုက်ကူးမှု ပြတ်တောက်သွားသည်။"</string>
+    <string name="preparing" formatted="false">"ပြင်ဆင်နေသည်..."</string>
+    <string name="no_recognizer" formatted="false">"စကားပြောမှတ်သားခြင်းဝန်ဆောင်မှုမရှိပါ။ ထိုအစား စာသားကို ရိုက်ထည့်ပါ။"</string>
+    <string name="recognition" formatted="false">"အပြောအဆို မှတ်မိခြင်း။"</string>
+    <string name="cloud_permission" formatted="false">"စက်ပေါ်တွင် အသိအမှတ်ပြုခြင်း မရနိုင်ပါ။ Android သည် စကားပြောဝန်ဆောင်မှုပေးသူထံ အသံပေးပို့နိုင်သည်။ ဤအရာကို စကားစုတစ်ခုအတွက် ခွင့်ပြုမလား။"</string>
+    <string name="allow" formatted="false">"ခွင့်ပြုပါ။"</string>
+    <string name="speak_now" formatted="false">"ယခုစကားပြောပါ။"</string>
+    <string name="listening" formatted="false">"မှတ်တမ်းတင်နေသည်..."</string>
+    <string name="try_again" formatted="false">"စကားစုကို နားမလည်နိုင်ခဲ့ပါ။ ထပ်ကြိုးစားပါ။"</string>
+    <string name="allow_mic" formatted="false">"မိုက်ခရိုဖုန်းကို အသုံးပြုခွင့်ပေးပါ။"</string>
+    <string name="no_result" formatted="false">"အပြောအဆိုကို အသိအမှတ်မပြုပါ။ ဘာသာစကားအစုံကို စစ်ဆေးပါ သို့မဟုတ် စာသားကို ရိုက်ထည့်ပါ။"</string>
+    <string name="repeat_phrase" formatted="false">"စကားစုကို ပြန်လုပ်ပါ။"</string>
+    <string name="type_instead" formatted="false">"စကားပြောမှတ်သားမှု မရရှိနိုင်ပါ။ ထိုအစား စာသားကို ရိုက်ထည့်ပါ။"</string>
+    <string name="translating" formatted="false">"ဘာသာပြန်နေသည်..."</string>
+    <string name="tts_too_long" formatted="false">"ဤစာပိုဒ်သည် အသံထွက်ဖတ်ရန် ရှည်လွန်းသည်။"</string>
+    <string name="check_voices" formatted="false">"Android တွင် ထည့်သွင်းထားသည့် အသံများကို စစ်ဆေးပါ။"</string>
+    <string name="login_success" formatted="false">"တုံ့ပြန်မှု ရရှိခဲ့သည်။ လက်မှတ်ထိုးဝင်ခြင်းကို အပြီးသတ်ရန် အက်ပ်သို့ ပြန်သွားပါ။"</string>
+    <string name="login_failed" formatted="false">"လက်မှတ်ထိုးဝင်ခြင်း မအောင်မြင်ပါ။ အက်ပ်သို့ ပြန်သွားပြီး ထပ်စမ်းကြည့်ပါ။"</string>
+    <string name="login_timeout" formatted="false">"အကောင့်ဝင်ရန် အချိန်ကုန်သွားသည်။ ထပ်ကြိုးစားပါ။"</string>
+    <string name="code_expired" formatted="false">"အကောင့်ဝင်ကုဒ် သက်တမ်းကုန်သွားပါပြီ။ အကောင့်တစ်ခုကို ရွေးချယ်ပြီး ထပ်မံဝင်ရောက်ပါ။"</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT အကောင့်"</string>
+    <string name="no_plan" formatted="false">"အစီအစဉ်သုံးခွင့်မရှိဘဲ လက်မှတ်ထိုးဝင်ထားသည်။ သင်၏ ChatGPT အစီအစဉ်ကို အသုံးပြုရန် အက်ပ်အား ခွင့်ပြုပါ။"</string>
+    <string name="refresh_models" formatted="false">"မော်ဒယ်များစာရင်းကို ပြန်လည်စတင်ပါ။"</string>
+    <string name="connect_account" formatted="false">"အက်ပ်ဆက်တင်များတွင် ChatGPT ကို ချိတ်ဆက်ပါ။"</string>
+    <string name="key_unavailable" formatted="false">"Android ကီး မရနိုင်ပါ။ သင့်စက်ပစ္စည်းကို လော့ခ်ဖွင့်ပြီး ထပ်စမ်းကြည့်ပါ။"</string>
+    <string name="save_failed" formatted="false">"သင့်အကောင့်ဝင်ခြင်းကို ဤစက်ပစ္စည်းတွင် မသိမ်းဆည်းနိုင်ပါ။"</string>
+    <string name="invalid_response" formatted="false">"OpenAI တုံ့ပြန်မှုကို အတည်မပြုနိုင်ပါ။ ထပ်မံဝင်ရောက်ပါ။"</string>
+    <string name="permission_denied" formatted="false">"ခွင့်မပြုခဲ့ပါ။ ထပ်မံဝင်ရောက်ပါ သို့မဟုတ် အော့ဖ်လိုင်းသတ်ပုံသုံးပါ။"</string>
+    <string name="no_models" formatted="false">"OpenAI သည် မရရှိနိုင်သော မော်ဒယ်များကို ပြန်ပေးခဲ့သည်။ သင့်အစီအစဉ်ကို အသုံးပြုရန် ခွင့်ပြုချက်ကို စစ်ဆေးပါ။"</string>
+    <string name="answer_long" formatted="false">"တုံ့ပြန်မှု ရှည်လွန်းသည်။"</string>
+    <string name="refusal" formatted="false">"ChatGPT သည် တောင်းဆိုချက်ကို ငြင်းဆိုခဲ့သည်။"</string>
+    <string name="answer_large" formatted="false">"တုံ့ပြန်မှုက အရမ်းကြီးတယ်။"</string>
+    <string name="interrupted" formatted="false">"လုပ်ဆောင်နေစဉ် ပြတ်တောက်သွားသည်။"</string>
+    <string name="invalid_text" formatted="false">"တုံ့ပြန်မှုကို ထည့်သွင်း၍မရပါ။"</string>
+    <string name="not_finished" formatted="false">"ChatGPT လုပ်ဆောင်ခြင်း မပြီးဆုံးပါ။"</string>
+    <string name="incomplete" formatted="false">"ချိတ်ဆက်မှု ပြတ်တောက်သွားသည်။ မပြည့်စုံသော တုံ့ပြန်မှုကို ထည့်သွင်းမထားပါ။"</string>
+    <string name="reauthorize" formatted="false">"အက်ပ်ဆက်တင်များတွင် ChatGPT သို့ ထပ်မံဝင်ရောက်ပါ။"</string>
+    <string name="access_denied" formatted="false">"OpenAI သည် ဝင်ရောက်ခွင့်ကို ငြင်းဆိုထားသည်။ ခွင့်ပြုချက်များ၊ ဒေသနှင့် အစီအစဉ်ရရှိနိုင်မှုကို စစ်ဆေးပါ။"</string>
+    <string name="usage_limit" formatted="false">"ChatGPT ကန့်သတ်ချက် ပြည့်သွားပါပြီ။ ဆက်တင်များတွင် အသုံးပြုမှုနှင့် ကန့်သတ်ချက်များကို ဖွင့်ပါ။"</string>
+    <string name="openai_error" formatted="false">"OpenAI အမှား"</string>
+    <string name="check_account" formatted="false">"သင့်အကောင့်ဝင်ခြင်းနှင့် ရွေးချယ်ထားသော မော်ဒယ်ကို စစ်ဆေးပါ။"</string>
+    <string name="network_timeout" formatted="false">"အချိန်ကုန်သွားပြီ။ သင်၏အင်တာနက်ချိတ်ဆက်မှုကိုစစ်ဆေးပါ။"</string>
+    <string name="no_connection" formatted="false">"OpenAI ကို ဆက်သွယ်၍မရပါ။ သင်၏အင်တာနက်ချိတ်ဆက်မှုကိုစစ်ဆေးပါ။"</string>
+    <string name="verify_failed" formatted="false">"တုံ့ပြန်မှုကို အတည်မပြုနိုင်ပါ။ ရက်စွဲနှင့် အချိန်ကို စစ်ဆေးပြီး ထပ်မံဝင်ရောက်ပါ။"</string>
+    <string name="large_response" formatted="false">"OpenAI တုံ့ပြန်မှုသည် အလွန်ကြီးမားသည်။"</string>
+    <string name="app_language" formatted="false">"အက်ပ်ဘာသာစကား"</string>
+    <string name="original_style" formatted="false">"ဟောသည်အတိုင်း"</string>
+    <string name="friendly" formatted="false">"အဆင်ပြေတယ်။"</string>
+    <string name="business" formatted="false">"အတတ်ပညာ"</string>
+    <string name="technical" formatted="false">"နည်းပညာပိုင်း"</string>
+    <string name="brief" formatted="false">"တိကျတယ်။"</string>
+    <string name="gen_z" formatted="false">"Gen Z ဘန်းစကား"</string>
+    <string name="no_swearing" formatted="false">"ဆဲဆိုခြင်း မရှိပါ။"</string>
+    <string name="swearing" formatted="false">"ရှုတ်ချသောအားဖြင့်"</string>
+    <string name="why" formatted="false">"ဤဝန်ဆောင်မှုသည် ကီးဘုတ်အပေါ်ရှိ မိုက်ခရိုဖုန်းကိုပြသပြီး ရွေးချယ်ထားသောအကွက်ထဲသို့ စာသားထည့်ပါ။ မှတ်တမ်းတင်ရန် တို့ပါ။ တည်းဖြတ်ခြင်းကို ဖွင့်သောအခါ၊ စာသားသည် ChatGPT သို့သွားပါသည်။ အက်ပ်သည် မက်ဆေ့ချ်များ မပို့ပါ။"</string>
+</resources>

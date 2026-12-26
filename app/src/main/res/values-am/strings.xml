@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"ዝማኔዎች"</string>
+    <string name="update_failed" formatted="false">"GitHub መድረስ አልተቻለም። ቆይተው እንደገና ይሞክሩ።"</string>
+    <string name="up_to_date" formatted="false">"የዘመነ. የተጫነው ስሪት"</string>
+    <string name="new_version" formatted="false">"አዲስ ስሪት ይገኛል።"</string>
+    <string name="release_intro" formatted="false">"ይህ በ GitHub ላይ ልቀቱን ይከፍታል። የእርስዎን ውሂብ ለማቆየት ኤፒኬውን አሁን ባለው ስሪት ላይ ይጫኑት።"</string>
+    <string name="open_github" formatted="false">"GitHubን ይክፈቱ"</string>
+    <string name="later" formatted="false">"በኋላ"</string>
+    <string name="hide_version" formatted="false">"እስከሚቀጥለው እትም ደብቅ"</string>
+    <string name="update_now" formatted="false">"በ GitHub ላይ ያዘምኑ"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"አንድሮይድ ማከማቻ የለም። ስልክዎን ይክፈቱ እና እንደገና ይሞክሩ።"</string>
+    <string name="account_connected" formatted="false">"መለያ ተገናኝቷል።"</string>
+    <string name="usage_note" formatted="false">"ጽሑፍን ማረም እና መተርጎም የእርስዎን የChatGPT ዕቅድ አበል ወይም ያሉትን ክሬዲቶች ይጠቀሙ።"</string>
+    <string name="done" formatted="false">"ተከናውኗል"</string>
+    <string name="limits" formatted="false">"ገደቦች"</string>
+    <string name="settings" formatted="false">"ቅንብሮች"</string>
+    <string name="complete_login" formatted="false">"በአምስት ደቂቃ ውስጥ በአሳሽዎ መግባትን ይጨርሱ።"</string>
+    <string name="cancel_login" formatted="false">"መግባትን ሰርዝ"</string>
+    <string name="dictation" formatted="false">"የቃላት መፍቻ"</string>
+    <string name="conversation" formatted="false">"ውይይት"</string>
+    <string name="full_required" formatted="false">"ሙሉ ስሪት ያስፈልጋል"</string>
+    <string name="missing_model" formatted="false">"ይህ ትንሽ ዝማኔ ነባር የንግግር ፋይሎችን ይፈልጋል። መተግበሪያውን ሳያራግፍ ሙሉውን ተመሳሳይ ወይም አዲሱን ኤፒኬ ይጫኑ።"</string>
+    <string name="open_releases" formatted="false">"የተለቀቁትን ይመልከቱ"</string>
+    <string name="preparing_model" formatted="false">"የንግግር ማወቂያን በማዘጋጀት ላይ…"</string>
+    <string name="model_failed" formatted="false">"የንግግር ሞዴሉን መጫን አልተቻለም"</string>
+    <string name="model_space" formatted="false">"ሞዴሉን ለመክፈት 250 ሜባ ነፃ ቦታ ያስፈልግዎታል።"</string>
+    <string name="retry" formatted="false">"እንደገና ይሞክሩ"</string>
+    <string name="mic_access" formatted="false">"የማይክሮፎን መዳረሻ"</string>
+    <string name="mic_note" formatted="false">"ቀረጻ የሚጀምረው ማይክሮፎኑን ሲነኩት ነው።"</string>
+    <string name="grant_access" formatted="false">"መዳረሻ ፍቀድ"</string>
+    <string name="voice_input" formatted="false">"የድምጽ ግቤት"</string>
+    <string name="enable_note" formatted="false">"በአንድሮይድ ተደራሽነት ቅንብሮች ውስጥ Diktovka 27 ን አንቃ። ማይክሮፎኑ ከቁልፍ ሰሌዳው በላይ ይታያል."</string>
+    <string name="enable_service" formatted="false">"አገልግሎትን አንቃ"</string>
+    <string name="android_setup" formatted="false">"አንድሮይድ ማዋቀር"</string>
+    <string name="editing" formatted="false">"የጽሑፍ ማረም"</string>
+    <string name="editing_note" formatted="false">"ChatGPT ጽሑፉን ለአርትዖት ይቀበላል። ኦዲዮ በስልክዎ ላይ ይቆያል።"</string>
+    <string name="sign_in" formatted="false">"ወደ ChatGPT ይግቡ"</string>
+    <string name="dictate_offline" formatted="false">"ከመስመር ውጭ ይፃፉ"</string>
+    <string name="ready" formatted="false">"ዝግጁ"</string>
+    <string name="try_dictation" formatted="false">"የቃላት መፍቻን ይሞክሩ"</string>
+    <string name="no_edit" formatted="false">"ምንም አርትዖት የለም።"</string>
+    <string name="with_chatgpt" formatted="false">"ከChatGPT ጋር"</string>
+    <string name="edit_chatgpt" formatted="false">"በChatGPT ያርትዑ"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT ለአርትዖት የታወቀውን ጽሑፍ ይቀበላል። ኦዲዮ በስልክዎ ላይ ይቆያል።"</string>
+    <string name="login" formatted="false">"ይግቡ"</string>
+    <string name="cancel" formatted="false">"ሰርዝ"</string>
+    <string name="chatgpt_style" formatted="false">"የGPT ቅጥ"</string>
+    <string name="style" formatted="false">"ቅጥ"</string>
+    <string name="message_style" formatted="false">"የመልእክት ዘይቤ"</string>
+    <string name="vocabulary" formatted="false">"የቃል ምርጫ"</string>
+    <string name="stop_recording" formatted="false">"መቅዳት አቁም"</string>
+    <string name="pause_short" formatted="false">"1.5 ሰአታት ቆም ይበሉ"</string>
+    <string name="pause_long" formatted="false">"3 ዎች ለአፍታ አቁም"</string>
+    <string name="manual" formatted="false">"በእጅ"</string>
+    <string name="close" formatted="false">"ዝጋ"</string>
+    <string name="switch_sound" formatted="false">"ድምፅ በመቀያየር ላይ"</string>
+    <string name="accounts" formatted="false">"መለያዎች"</string>
+    <string name="model" formatted="false">"ሞዴል"</string>
+    <string name="choose" formatted="false">"ይምረጡ"</string>
+    <string name="loading_models" formatted="false">"ሞዴሎችን በመጫን ላይ…"</string>
+    <string name="usage" formatted="false">"አጠቃቀም እና ገደቦች"</string>
+    <string name="test_style" formatted="false">"የሙከራ ዘይቤ እና ግንኙነት"</string>
+    <string name="how_to" formatted="false">"እንዴት መጠቀም እንደሚቻል"</string>
+    <string name="check_now" formatted="false">"ይፈትሹ"</string>
+    <string name="checking_updates" formatted="false">"ዝማኔዎችን በመፈተሽ ላይ…"</string>
+    <string name="about" formatted="false">"ስለ"</string>
+    <string name="style_words" formatted="false">"ቅጥ እና የቃላት ምርጫ"</string>
+    <string name="test_cost" formatted="false">"ይህ ናሙና ብቻ ወደ ChatGPT ይላካል። ይህ ከእቅድዎ አንድ ጥያቄ ይጠቀማል።"</string>
+    <string name="working_sample" formatted="false">"ናሙናውን በማርትዕ ላይ…"</string>
+    <string name="manual_settings" formatted="false">"ቅንብሮችን በእጅ ይክፈቱ።"</string>
+    <string name="instructions" formatted="false">"የቃላት መፍቻ\nከቁልፍ ሰሌዳው በላይ ያለውን ማይክሮፎን ይንኩ። ለማቆም ወይም ለመሰረዝ እንደገና ይንኩ። ቀረጻ እስከ 30 ሰከንድ ሊቆይ ይችላል።\n\nወደ ሌላኛው ጎን ለማንቀሳቀስ ከመቅዳትዎ በፊት ማይክሮፎኑን ይያዙ።\n\nማረም\nግንኙነቱ ከተቋረጠ ዋናውን ጽሑፍ ለማስገባት 15 ሰከንድ አለዎት። ከመላክዎ በፊት ስሞችን እና ቁጥሮችን ያረጋግጡ።\n\nውይይት\nሁለት ቋንቋዎችን ይምረጡ። ከተናገረው ሰው ጎን ያለውን ማይክሮፎን ይንኩ። ትርጉም ChatGPT ያስፈልገዋል።"</string>
+    <string name="setup_text" formatted="false">"በአንድሮይድ ተደራሽነት ቅንብሮች ውስጥ Diktovka 27 ን አንቃ። የአሁኑን ቁልፍ ሰሌዳ አቆይ።\n\nአንድሮይድ መዳረሻን የሚገድብ ከሆነ የመተግበሪያ መረጃ ስክሪን ይክፈቱ። ፍቀድ የተከለከሉ ቅንብሮች በላይኛው ቀኝ ምናሌ ላይ ሊታዩ ይችላሉ። ለሚያምኗቸው መተግበሪያዎች ብቻ መዳረሻን ይስጡ።\n\nስልኩን ከቆለፈ በኋላ ማይክሮፎኑ ከጠፋ, አውቶማቲክ ጅምርን, የጀርባ እንቅስቃሴን እና የባትሪ ቅንብሮችን ያረጋግጡ."</string>
+    <string name="app_info" formatted="false">"የመተግበሪያ መረጃ"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"የድምጽ ግቤት እና የንግግር ትርጉም.\n\nየቃላት መፍቻ\nየሩስያ ንግግር በመሣሪያዎ ላይ ይታወቃል። መተግበሪያው በጠቋሚው በሁለቱም በኩል ያለውን አንድ ቁምፊ ለቦታ ይፈትሻል። የውይይት ታሪክዎን አይልክም።\n\nውይይት\nአንድሮይድ ሌሎች ቋንቋዎችን ያውቃል። የመስመር ላይ ንግግር ማወቂያ የተለየ ፈቃድ ያስፈልገዋል። የንግግር መልሶ ማጫወት በተጫኑ ድምፆች ላይ ይወሰናል.\n\nውሂብ\nየአሁኑ ጽሑፍ እና መመሪያዎች ብቻ ለአርትዖት ወይም ለትርጉም ወደ OpenAI ይሂዱ። መተግበሪያው ኦዲዮን ወይም ታሪክን ወደ ዲስክ አያስቀምጥም. አንድሮይድ ቁልፍ ማከማቻ የመግባት ውሂብን ይከላከላል።\n\nዝማኔዎች\nመተግበሪያው GitHub ሲከፈት የቅርብ ጊዜውን ልቀት ይፈትሻል። እነዚህ ቼኮች ጽሑፍ፣ ኦዲዮ ወይም የመግባት ውሂብ አያካትቱም።\n\nየንግግር ማወቂያ በጎቮሩን 2 ስሪት 2.3.2፣ © 2025–2026 Dmitrii Kiselev፣ MIT ላይ የተመሰረተ ነው። GigaAM v4 እና Silero VAD። ፍቃዶች ​​ተካትተዋል."</string>
+    <string name="choose_model" formatted="false">"ሞዴል ይምረጡ"</string>
+    <string name="saving" formatted="false">"በማስቀመጥ ላይ…"</string>
+    <string name="unfinished_login" formatted="false">"በመለያ መግባት አልተጠናቀቀም።"</string>
+    <string name="new_account" formatted="false">"ሌላ መለያ ያክሉ"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT መለያዎች"</string>
+    <string name="select_account" formatted="false">"መለያ ይምረጡ"</string>
+    <string name="login_again" formatted="false">"እንደገና ይግቡ"</string>
+    <string name="sign_out" formatted="false">"ዘግተህ ውጣ"</string>
+    <string name="signing_out" formatted="false">"በመውጣት ላይ…"</string>
+    <string name="signed_out" formatted="false">"ዘግተው ወጥተዋል።"</string>
+    <string name="signed_out_local" formatted="false">"በዚህ መሣሪያ ላይ ዘግተው ወጥተዋል። በChatGPT ቅንብሮች ውስጥ መዳረሻን ያረጋግጡ።"</string>
+    <string name="connecting" formatted="false">"በማገናኘት ላይ…"</string>
+    <string name="signing_in" formatted="false">"ወደ ChatGPT በመግባት ላይ…"</string>
+    <string name="checking_access" formatted="false">"መዳረሻን በመፈተሽ ላይ…"</string>
+    <string name="login_cancelled" formatted="false">"መግባት ተሰርዟል። ለመግባት የስርዓት አሳሽ ይጠቀሙ።"</string>
+    <string name="back" formatted="false">"ተመለስ"</string>
+    <string name="no_mic" formatted="false">"16 kHz የሚደግፍ ማይክሮፎን አልተገኘም።"</string>
+    <string name="mic_busy" formatted="false">"ማይክሮፎኑ ስራ ላይ ነው ወይም ተሰናክሏል።"</string>
+    <string name="recording" formatted="false">"መቅዳት"</string>
+    <string name="recording_error" formatted="false">"ቀረጻው ሳይታሰብ ቆሟል። ማይክሮፎኑን ይፈትሹ."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"ምንም ንግግር አልተገኘም። የማይክሮፎን መዳረሻ ይፈትሹ እና እንደገና ይሞክሩ።"</string>
+    <string name="recognizing" formatted="false">"ንግግርን እውቅና መስጠት"</string>
+    <string name="unclear" formatted="false">"ሐረጉን መረዳት አልተቻለም። እባክዎ ይድገሙት።"</string>
+    <string name="record_failed" formatted="false">"መቅዳት አልተቻለም። የማይክሮፎን መዳረሻ እና የጀርባ ገደቦችን ያረጋግጡ።"</string>
+    <string name="recognize_failed" formatted="false">"የንግግር ማወቂያ አልተሳካም። ነፃ ቦታን ይፈትሹ እና መተግበሪያውን እንደገና ያስጀምሩ።"</string>
+    <string name="editing_status" formatted="false">"ማረም"</string>
+    <string name="timeout" formatted="false">"ጊዜው አልፎበታል።"</string>
+    <string name="editor_changed" formatted="false">"የግቤት መስኩ ወይም ጠቋሚው ተቀይሯል። የቃላት መፍቻ ተሰርዟል።"</string>
+    <string name="dictation_cancelled" formatted="false">"የቃላት መፍቻ ተሰርዟል።"</string>
+    <string name="overlay_failed" formatted="false">"ማይክሮፎኑን ማሳየት አልተቻለም። የተደራሽነት ቅንብሮችን ያረጋግጡ።"</string>
+    <string name="start_dictation" formatted="false">"የቃላት መፍቻ ጀምር። ለመንቀሳቀስ ይያዙ።"</string>
+    <string name="hold_cancel" formatted="false">"ለመሰረዝ ይያዙ።"</string>
+    <string name="start" formatted="false">"ጀምር"</string>
+    <string name="finishing" formatted="false">"በማጠናቀቅ ላይ"</string>
+    <string name="deselect" formatted="false">"ከመናገርዎ በፊት ምርጫውን ያጽዱ።"</string>
+    <string name="mic_permission" formatted="false">"ለዲክቶቭካ 27 የማይክሮፎን መዳረሻ ፍቀድ።"</string>
+    <string name="select_again" formatted="false">"የግቤት መስኩን እንደገና ይምረጡ።"</string>
+    <string name="starting" formatted="false">"በመጀመር ላይ…"</string>
+    <string name="insert_original" formatted="false">"ያለ አርትዖት ያስገቡ"</string>
+    <string name="insert_failed" formatted="false">"መተግበሪያው ጽሑፉን አልተቀበለም።"</string>
+    <string name="test_dictation" formatted="false">"የቃል ፈተና"</string>
+    <string name="tap_mic" formatted="false">"ከቁልፍ ሰሌዳው በላይ ያለውን ማይክሮፎን ይንኩ።"</string>
+    <string name="timed_out" formatted="false">"ጊዜው አልፎበታል። እንደገና ይሞክሩ።"</string>
+    <string name="enter_text" formatted="false">"ጽሑፍ ይተይቡ"</string>
+    <string name="listen" formatted="false">"ያዳምጡ"</string>
+    <string name="swap" formatted="false">"ቋንቋዎችን ይቀያይሩ"</string>
+    <string name="clear_both" formatted="false">"ሁለቱንም ሀረጎች አጽዳ"</string>
+    <string name="choose_language" formatted="false">"ቋንቋ ይምረጡ"</string>
+    <string name="your_phrase" formatted="false">"የእርስዎ ሐረግ"</string>
+    <string name="their_phrase" formatted="false">"የሌላ ተናጋሪ ሐረግ"</string>
+    <string name="stop" formatted="false">"አቁም"</string>
+    <string name="abort" formatted="false">"ሰርዝ"</string>
+    <string name="speak_language" formatted="false">"ተናገር"</string>
+    <string name="select_mic" formatted="false">"ማይክሮፎን ይምረጡ"</string>
+    <string name="login_translate" formatted="false">"ለመተርጎም ይግቡ"</string>
+    <string name="speaker_language" formatted="false">"የተናጋሪ ቋንቋ"</string>
+    <string name="enter_phrase" formatted="false">"ሀረግ አስገባ"</string>
+    <string name="translate" formatted="false">"ተርጉም።"</string>
+    <string name="recognizing_wait" formatted="false">"ንግግርን በማወቅ ላይ…"</string>
+    <string name="record_interrupted" formatted="false">"ቀረጻ ተቋርጧል።"</string>
+    <string name="preparing" formatted="false">"በማዘጋጀት ላይ…"</string>
+    <string name="no_recognizer" formatted="false">"የንግግር ማወቂያ አገልግሎት የለም። በምትኩ ጽሑፉን ይተይቡ።"</string>
+    <string name="recognition" formatted="false">"የንግግር ማወቂያ"</string>
+    <string name="cloud_permission" formatted="false">"በመሣሪያ ላይ ማወቂያ አይገኝም። አንድሮይድ ኦዲዮን ወደ የንግግር አገልግሎት አቅራቢው ሊልክ ይችላል። ይህ ለአንድ ሐረግ ፍቀድ?"</string>
+    <string name="allow" formatted="false">"ፍቀድ"</string>
+    <string name="speak_now" formatted="false">"አሁን ተናገር"</string>
+    <string name="listening" formatted="false">"በመቅዳት ላይ…"</string>
+    <string name="try_again" formatted="false">"ሐረጉን መረዳት አልተቻለም። እንደገና ይሞክሩ።"</string>
+    <string name="allow_mic" formatted="false">"የማይክሮፎን መዳረሻ ፍቀድ።"</string>
+    <string name="no_result" formatted="false">"ንግግር አልታወቀም። የቋንቋ ጥቅልን ያረጋግጡ ወይም ጽሑፉን ይተይቡ።"</string>
+    <string name="repeat_phrase" formatted="false">"ሐረጉን ይድገሙት."</string>
+    <string name="type_instead" formatted="false">"የንግግር ማወቂያ የለም። በምትኩ ጽሑፉን ይተይቡ።"</string>
+    <string name="translating" formatted="false">"በመተርጎም ላይ…"</string>
+    <string name="tts_too_long" formatted="false">"ይህ ሐረግ ጮክ ብሎ ለማንበብ በጣም ረጅም ነው።"</string>
+    <string name="check_voices" formatted="false">"በአንድሮይድ ላይ የተጫኑትን ድምፆች ያረጋግጡ።"</string>
+    <string name="login_success" formatted="false">"ምላሽ አግኝቷል። በመለያ ለመግባት ወደ መተግበሪያው ይመለሱ።"</string>
+    <string name="login_failed" formatted="false">"መግባት አልተሳካም። ወደ መተግበሪያው ይመለሱ እና እንደገና ይሞክሩ።"</string>
+    <string name="login_timeout" formatted="false">"የመግባት ጊዜ አልቋል። እንደገና ይሞክሩ።"</string>
+    <string name="code_expired" formatted="false">"የመግቢያ ኮድ ጊዜው አልፎበታል። መለያ ይምረጡ እና እንደገና ይግቡ።"</string>
+    <string name="chatgpt_account" formatted="false">"የቻት ጂፒቲ መለያ"</string>
+    <string name="no_plan" formatted="false">"የዕቅድ መዳረሻ ሳይኖር ገብቷል። መተግበሪያው የእርስዎን የChatGPT ዕቅድ እንዲጠቀም ይፍቀዱለት።"</string>
+    <string name="refresh_models" formatted="false">"የሞዴሎችን ዝርዝር ያድሱ።"</string>
+    <string name="connect_account" formatted="false">"በመተግበሪያው ቅንብሮች ውስጥ ChatGPT ያገናኙ።"</string>
+    <string name="key_unavailable" formatted="false">"የአንድሮይድ ቁልፍ የለም። መሣሪያዎን ይክፈቱ እና እንደገና ይሞክሩ።"</string>
+    <string name="save_failed" formatted="false">"መግባትህን በዚህ መሳሪያ ላይ ማስቀመጥ አልተቻለም።"</string>
+    <string name="invalid_response" formatted="false">"የOpenAI ምላሽ ማረጋገጥ አልተቻለም። እንደገና ይግቡ።"</string>
+    <string name="permission_denied" formatted="false">"ፍቃድ አልተሰጠም። እንደገና ይግቡ ወይም ከመስመር ውጭ ቃላትን ይጠቀሙ።"</string>
+    <string name="no_models" formatted="false">"OpenAI ምንም የሚገኙ ሞዴሎችን አልመለሰም። እቅድዎን ለመጠቀም ፍቃድ ያረጋግጡ።"</string>
+    <string name="answer_long" formatted="false">"ምላሽ በጣም ረጅም ነው።"</string>
+    <string name="refusal" formatted="false">"ChatGPT ጥያቄውን አልተቀበለውም።"</string>
+    <string name="answer_large" formatted="false">"ምላሽ በጣም ትልቅ ነው።"</string>
+    <string name="interrupted" formatted="false">"ሂደት ተቋርጧል።"</string>
+    <string name="invalid_text" formatted="false">"ምላሹን ማስገባት አይቻልም."</string>
+    <string name="not_finished" formatted="false">"ChatGPT ሂደቱን አላጠናቀቀም።"</string>
+    <string name="incomplete" formatted="false">"ግንኙነት ጠፍቷል። ያልተሟላ ምላሽ አልገባም።"</string>
+    <string name="reauthorize" formatted="false">"በመተግበሪያው ቅንብሮች ውስጥ እንደገና ወደ ChatGPT ይግቡ።"</string>
+    <string name="access_denied" formatted="false">"ክፍት AI መዳረሻ ተከልክሏል። ፈቃዶችን፣ ክልልን እና የዕቅድ መገኘትን ያረጋግጡ።"</string>
+    <string name="usage_limit" formatted="false">"የቻትጂፒቲ ገደብ ላይ ደርሷል። በቅንብሮች ውስጥ የአጠቃቀም እና ገደቦችን ይክፈቱ።"</string>
+    <string name="openai_error" formatted="false">"ክፍት AI ስህተት"</string>
+    <string name="check_account" formatted="false">"የመግቢያ እና የተመረጠውን ሞዴል ያረጋግጡ።"</string>
+    <string name="network_timeout" formatted="false">"ጊዜው አልፎበታል። የበይነመረብ ግንኙነትዎን ያረጋግጡ።"</string>
+    <string name="no_connection" formatted="false">"OpenAI መድረስ አልተቻለም። የበይነመረብ ግንኙነትዎን ያረጋግጡ።"</string>
+    <string name="verify_failed" formatted="false">"ምላሹን ማረጋገጥ አልተቻለም። ቀኑን እና ሰዓቱን ያረጋግጡ እና እንደገና ይግቡ።"</string>
+    <string name="large_response" formatted="false">"ክፍት AI ምላሽ በጣም ትልቅ ነው።"</string>
+    <string name="app_language" formatted="false">"የመተግበሪያ ቋንቋ"</string>
+    <string name="original_style" formatted="false">"እንደተናገረው"</string>
+    <string name="friendly" formatted="false">"ወዳጃዊ"</string>
+    <string name="business" formatted="false">"ፕሮፌሽናል"</string>
+    <string name="technical" formatted="false">"ቴክኒካል"</string>
+    <string name="brief" formatted="false">"አጭር"</string>
+    <string name="gen_z" formatted="false">"ጄኔራል ዜድ ቅላፄ"</string>
+    <string name="no_swearing" formatted="false">"ስድብ የለም።"</string>
+    <string name="swearing" formatted="false">"ከስድብ ጋር"</string>
+    <string name="why" formatted="false">"ይህ አገልግሎት ከቁልፍ ሰሌዳው በላይ ያለውን ማይክሮፎን ያሳያል እና በተመረጠው መስክ ላይ ጽሑፍ ያስገባል. ለመቅረጽ መታ ያድርጉ። ማረም ሲነቃ ጽሁፍ ወደ ChatGPT ይሄዳል። መተግበሪያው መልዕክቶችን አይልክም።"</string>
+</resources>

@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Թարմացումներ"</string>
+    <string name="update_failed" formatted="false">"Չհաջողվեց հասնել GitHub-ին: Փորձեք ավելի ուշ:"</string>
+    <string name="up_to_date" formatted="false">"Թարմ. Տեղադրված տարբերակը"</string>
+    <string name="new_version" formatted="false">"Նոր տարբերակը հասանելի է"</string>
+    <string name="release_intro" formatted="false">"Սա բացում է թողարկումը GitHub-ում: Տեղադրեք APK-ն ընթացիկ տարբերակի վրա՝ ձեր տվյալները պահելու համար:"</string>
+    <string name="open_github" formatted="false">"Բացեք GitHub-ը"</string>
+    <string name="later" formatted="false">"Ավելի ուշ"</string>
+    <string name="hide_version" formatted="false">"Թաքցնել մինչև հաջորդ տարբերակը"</string>
+    <string name="update_now" formatted="false">"Թարմացում GitHub-ում"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android հիշողությունն անհասանելի է: Ապակողպեք ձեր հեռախոսը և նորից փորձեք:"</string>
+    <string name="account_connected" formatted="false">"Հաշիվը միացված է"</string>
+    <string name="usage_note" formatted="false">"Տեքստը խմբագրելու և թարգմանելու համար օգտագործեք ձեր ChatGPT պլանի նպաստը կամ հասանելի վարկերը:"</string>
+    <string name="done" formatted="false">"Կատարված է"</string>
+    <string name="limits" formatted="false">"Սահմանափակումներ"</string>
+    <string name="settings" formatted="false">"Կարգավորումներ"</string>
+    <string name="complete_login" formatted="false">"Ավարտեք մուտքը ձեր դիտարկիչի միջոցով հինգ րոպեի ընթացքում:"</string>
+    <string name="cancel_login" formatted="false">"Չեղարկել մուտքը"</string>
+    <string name="dictation" formatted="false">"թելադրանք"</string>
+    <string name="conversation" formatted="false">"Զրույց"</string>
+    <string name="full_required" formatted="false">"Ամբողջական տարբերակը պարտադիր է"</string>
+    <string name="missing_model" formatted="false">"Այս փոքրիկ թարմացումը պահանջում է գոյություն ունեցող խոսքի ֆայլեր: Տեղադրեք նույն կամ ավելի նոր տարբերակի ամբողջական APK-ն՝ առանց հավելվածը հեռացնելու:"</string>
+    <string name="open_releases" formatted="false">"Դիտեք թողարկումները"</string>
+    <string name="preparing_model" formatted="false">"Խոսքի ճանաչման պատրաստում…"</string>
+    <string name="model_failed" formatted="false">"Չհաջողվեց տեղադրել խոսքի մոդելը"</string>
+    <string name="model_space" formatted="false">"Մոդելը բացելու համար ձեզ հարկավոր է 250 ՄԲ ազատ տարածություն:"</string>
+    <string name="retry" formatted="false">"Նորից փորձեք"</string>
+    <string name="mic_access" formatted="false">"Միկրոֆոնի հասանելիություն"</string>
+    <string name="mic_note" formatted="false">"Ձայնագրումը սկսվում է, երբ հպում եք խոսափողին:"</string>
+    <string name="grant_access" formatted="false">"Թույլատրել մուտքը"</string>
+    <string name="voice_input" formatted="false">"Ձայնային մուտքագրում"</string>
+    <string name="enable_note" formatted="false">"Միացնել Diktovka 27-ը Android-ի հասանելիության կարգավորումներում: Միկրոֆոնը կհայտնվի ստեղնաշարի վերևում:"</string>
+    <string name="enable_service" formatted="false">"Միացնել ծառայությունը"</string>
+    <string name="android_setup" formatted="false">"Android կարգավորում"</string>
+    <string name="editing" formatted="false">"Տեքստի խմբագրում"</string>
+    <string name="editing_note" formatted="false">"ChatGPT-ն ստանում է տեքստը խմբագրելու համար: Ձայնը մնում է ձեր հեռախոսում:"</string>
+    <string name="sign_in" formatted="false">"Մուտք գործեք ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Թելադրել անցանց"</string>
+    <string name="ready" formatted="false">"Պատրաստ"</string>
+    <string name="try_dictation" formatted="false">"Փորձեք թելադրանքը"</string>
+    <string name="no_edit" formatted="false">"Ոչ մի խմբագրում"</string>
+    <string name="with_chatgpt" formatted="false">"ChatGPT-ով"</string>
+    <string name="edit_chatgpt" formatted="false">"Խմբագրել ChatGPT-ով"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT-ն ստանում է ճանաչված տեքստը խմբագրման համար: Ձայնը մնում է ձեր հեռախոսում:"</string>
+    <string name="login" formatted="false">"Մուտք գործեք"</string>
+    <string name="cancel" formatted="false">"Չեղարկել"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT ոճը"</string>
+    <string name="style" formatted="false">"Ոճ"</string>
+    <string name="message_style" formatted="false">"Հաղորդագրության ոճը"</string>
+    <string name="vocabulary" formatted="false">"Բառի ընտրություն"</string>
+    <string name="stop_recording" formatted="false">"Դադարեցնել ձայնագրումը"</string>
+    <string name="pause_short" formatted="false">"1,5 վ դադար"</string>
+    <string name="pause_long" formatted="false">"3 վ դադար"</string>
+    <string name="manual" formatted="false">"Ձեռքով"</string>
+    <string name="close" formatted="false">"Փակել"</string>
+    <string name="switch_sound" formatted="false">"Անցման ձայն"</string>
+    <string name="accounts" formatted="false">"Հաշիվներ"</string>
+    <string name="model" formatted="false">"Մոդել"</string>
+    <string name="choose" formatted="false">"Ընտրեք"</string>
+    <string name="loading_models" formatted="false">"Մոդելների բեռնում…"</string>
+    <string name="usage" formatted="false">"Օգտագործումը և սահմանափակումները"</string>
+    <string name="test_style" formatted="false">"Փորձարկման ոճ և կապ"</string>
+    <string name="how_to" formatted="false">"Ինչպես օգտագործել"</string>
+    <string name="check_now" formatted="false">"Ստուգեք"</string>
+    <string name="checking_updates" formatted="false">"Թարմացումների ստուգում…"</string>
+    <string name="about" formatted="false">"Մոտ"</string>
+    <string name="style_words" formatted="false">"Ոճ և բառի ընտրություն"</string>
+    <string name="test_cost" formatted="false">"Միայն այս նմուշը կուղարկվի ChatGPT: Սա օգտագործում է մեկ հարցում ձեր պլանից:"</string>
+    <string name="working_sample" formatted="false">"Նմուշի խմբագրում…"</string>
+    <string name="manual_settings" formatted="false">"Բացեք կարգավորումները ձեռքով:"</string>
+    <string name="instructions" formatted="false">"թելադրանք\nՀպեք խոսափողին ստեղնաշարի վերևում: Կրկին հպեք՝ դադարեցնելու համար կամ պահեք՝ չեղարկելու համար: Ձայնագրությունը կարող է տևել մինչև 30 վայրկյան:\n\nՁայնագրելուց առաջ պահեք խոսափողը՝ այն մյուս կողմ տեղափոխելու համար:\n\nԽմբագրում\nԵթե կապը դադարում է, դուք ունեք 15 վայրկյան բնօրինակ տեքստը տեղադրելու համար: Ստուգեք անուններն ու համարները նախքան ուղարկելը:\n\nԶրույց\nԸնտրեք երկու լեզու: Հպեք խոսափողին խոսող անձի կողքին: Թարգմանությունը պահանջում է ChatGPT:"</string>
+    <string name="setup_text" formatted="false">"Միացնել Diktovka 27-ը Android-ի հասանելիության կարգավորումներում: Պահպանեք ձեր ընթացիկ ստեղնաշարը:\n\nԵթե ​​Android-ը սահմանափակում է մուտքը, բացեք հավելվածի տեղեկատվության էկրանը: Թույլատրել սահմանափակ կարգավորումները կարող են հայտնվել վերևի աջ ընտրացանկում: Թույլ տվեք մուտք գործել միայն այն հավելվածներին, որոնց վստահում եք:\n\nԵթե ​​հեռախոսը կողպելուց հետո խոսափողը անհետանում է, ստուգեք ավտոմատ գործարկումը, ֆոնային ակտիվությունը և մարտկոցի կարգավորումները:"</string>
+    <string name="app_info" formatted="false">"Հավելվածի տվյալներ"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Ձայնի մուտքագրում և խոսքի թարգմանություն:\n\nթելադրանք\nՌուսերեն խոսքը ճանաչված է ձեր սարքում: Հավելվածը ստուգում է մեկ նիշը կուրսորի երկու կողմերում՝ հեռավորության համար: Այն չի ուղարկում ձեր խոսակցության պատմությունը:\n\nԶրույց\nAndroid-ը ճանաչում է այլ լեզուներ: Առցանց խոսքի ճանաչումը պահանջում է առանձին թույլտվություն: Խոսքի նվագարկումը կախված է տեղադրված ձայներից:\n\nՏվյալներ\nՄիայն ընթացիկ տեքստը և հրահանգները գնում են OpenAI խմբագրման կամ թարգմանության համար: Հավելվածը ձայնագրությունը կամ պատմությունը չի պահում սկավառակի վրա: Android Keystore-ը պաշտպանում է մուտքի տվյալները:\n\nԹարմացումներ\nՀավելվածը բացելիս ստուգում է GitHub-ը վերջին թողարկման համար: Այս ստուգումները չեն ներառում տեքստային, աուդիո կամ մուտքի տվյալներ:\n\nԽոսքի ճանաչումը հիմնված է Govorun 2 տարբերակի 2.3.2-ի վրա, © 2025–2026 Դմիտրի Կիսելև, MIT: GigaAM v4 և Silero VAD: Լիցենզիաները ներառված են:"</string>
+    <string name="choose_model" formatted="false">"Ընտրեք մոդել"</string>
+    <string name="saving" formatted="false">"Պահվում է…"</string>
+    <string name="unfinished_login" formatted="false">"Մուտքը թերի է"</string>
+    <string name="new_account" formatted="false">"Ավելացնել մեկ այլ հաշիվ"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT հաշիվներ"</string>
+    <string name="select_account" formatted="false">"Ընտրեք հաշիվ"</string>
+    <string name="login_again" formatted="false">"Նորից մուտք գործեք"</string>
+    <string name="sign_out" formatted="false">"Դուրս գալ"</string>
+    <string name="signing_out" formatted="false">"Դուրս գալ…"</string>
+    <string name="signed_out" formatted="false">"Դուրս է եկել:"</string>
+    <string name="signed_out_local" formatted="false">"Դուրս եք եկել այս սարքից: Ստուգեք մուտքը ChatGPT կարգավորումներում:"</string>
+    <string name="connecting" formatted="false">"Միացում…"</string>
+    <string name="signing_in" formatted="false">"Մուտք գործել ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Մուտքի ստուգում…"</string>
+    <string name="login_cancelled" formatted="false">"Մուտքը չեղարկվել է: Մուտք գործելու համար օգտագործեք համակարգի դիտարկիչ:"</string>
+    <string name="back" formatted="false">"Ետ"</string>
+    <string name="no_mic" formatted="false">"16 կՀց աջակցող խոսափող չի գտնվել:"</string>
+    <string name="mic_busy" formatted="false">"Խոսափողը զբաղված է կամ անջատված է:"</string>
+    <string name="recording" formatted="false">"Ձայնագրում"</string>
+    <string name="recording_error" formatted="false">"Ձայնագրումն անսպասելիորեն դադարեց: Ստուգեք խոսափողը:"</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Խոսք չի հայտնաբերվել: Ստուգեք խոսափողի հասանելիությունը և նորից փորձեք:"</string>
+    <string name="recognizing" formatted="false">"Խոսքի ճանաչում"</string>
+    <string name="unclear" formatted="false">"Չհաջողվեց հասկանալ արտահայտությունը: Խնդրում եմ կրկնել:"</string>
+    <string name="record_failed" formatted="false">"Չհաջողվեց ձայնագրել: Ստուգեք խոսափողի հասանելիությունը և ֆոնային սահմանափակումները:"</string>
+    <string name="recognize_failed" formatted="false">"Խոսքի ճանաչումը ձախողվեց: Ստուգեք ազատ տարածքը և վերագործարկեք հավելվածը:"</string>
+    <string name="editing_status" formatted="false">"Խմբագրում"</string>
+    <string name="timeout" formatted="false">"Ժամանակը սպառվել է:"</string>
+    <string name="editor_changed" formatted="false">"Մուտքի դաշտը կամ կուրսորը փոխվել է: Թելադրությունը չեղարկվել է։"</string>
+    <string name="dictation_cancelled" formatted="false">"Թելադրությունը չեղարկվել է։"</string>
+    <string name="overlay_failed" formatted="false">"Չհաջողվեց ցույց տալ խոսափողը: Ստուգեք մատչելիության կարգավորումները:"</string>
+    <string name="start_dictation" formatted="false">"Սկսեք թելադրությունը. Պահեք՝ շարժվելու համար:"</string>
+    <string name="hold_cancel" formatted="false">"Պահեք՝ չեղարկելու համար:"</string>
+    <string name="start" formatted="false">"Սկսել"</string>
+    <string name="finishing" formatted="false">"Հարդարում"</string>
+    <string name="deselect" formatted="false">"Թելադրելուց առաջ մաքրեք ընտրությունը:"</string>
+    <string name="mic_permission" formatted="false">"Թույլատրել խոսափողի մուտքը Դիկտովկա 27:"</string>
+    <string name="select_again" formatted="false">"Կրկին ընտրեք մուտքագրման դաշտը:"</string>
+    <string name="starting" formatted="false">"Սկսվում է…"</string>
+    <string name="insert_original" formatted="false">"Տեղադրել առանց խմբագրման"</string>
+    <string name="insert_failed" formatted="false">"Հավելվածը չի ընդունել տեքստը:"</string>
+    <string name="test_dictation" formatted="false">"Թելադրության թեստ"</string>
+    <string name="tap_mic" formatted="false">"Հպեք խոսափողին ստեղնաշարի վերևում"</string>
+    <string name="timed_out" formatted="false">"Ժամանակը սպառվել է: Նորից փորձեք:"</string>
+    <string name="enter_text" formatted="false">"Մուտքագրեք տեքստը"</string>
+    <string name="listen" formatted="false">"Լսիր"</string>
+    <string name="swap" formatted="false">"Փոխանակեք լեզուները"</string>
+    <string name="clear_both" formatted="false">"Մաքրել երկու արտահայտությունները"</string>
+    <string name="choose_language" formatted="false">"Ընտրեք լեզուն"</string>
+    <string name="your_phrase" formatted="false">"Ձեր արտահայտությունը"</string>
+    <string name="their_phrase" formatted="false">"Այլ բանախոսի արտահայտություն"</string>
+    <string name="stop" formatted="false">"Դադարեցրեք"</string>
+    <string name="abort" formatted="false">"Չեղարկել"</string>
+    <string name="speak_language" formatted="false">"Խոսեք"</string>
+    <string name="select_mic" formatted="false">"Ընտրեք խոսափող"</string>
+    <string name="login_translate" formatted="false">"Մուտք գործեք թարգմանելու համար"</string>
+    <string name="speaker_language" formatted="false">"Բանախոսի լեզուն"</string>
+    <string name="enter_phrase" formatted="false">"Մուտքագրեք արտահայտություն"</string>
+    <string name="translate" formatted="false">"Թարգմանել"</string>
+    <string name="recognizing_wait" formatted="false">"Խոսքի ճանաչում…"</string>
+    <string name="record_interrupted" formatted="false">"Ձայնագրումն ընդհատվեց:"</string>
+    <string name="preparing" formatted="false">"Պատրաստվում է…"</string>
+    <string name="no_recognizer" formatted="false">"Խոսքի ճանաչման ծառայություն չկա: Փոխարենը մուտքագրեք տեքստը:"</string>
+    <string name="recognition" formatted="false">"Խոսքի ճանաչում"</string>
+    <string name="cloud_permission" formatted="false">"Սարքի վրա ճանաչումն անհասանելի է: Android-ը կարող է աուդիո ուղարկել խոսքի ծառայության մատակարարին: Թույլատրե՞լ սա մեկ արտահայտություն:"</string>
+    <string name="allow" formatted="false">"Թույլատրել"</string>
+    <string name="speak_now" formatted="false">"Խոսի՛ր հիմա"</string>
+    <string name="listening" formatted="false">"Ձայնագրվում է…"</string>
+    <string name="try_again" formatted="false">"Չհաջողվեց հասկանալ արտահայտությունը: Նորից փորձեք:"</string>
+    <string name="allow_mic" formatted="false">"Թույլատրել խոսափողի մուտքը:"</string>
+    <string name="no_result" formatted="false">"Խոսքը չի ճանաչվել: Ստուգեք լեզվի փաթեթը կամ մուտքագրեք տեքստը:"</string>
+    <string name="repeat_phrase" formatted="false">"Կրկնել արտահայտությունը."</string>
+    <string name="type_instead" formatted="false">"Խոսքի ճանաչումն անհասանելի է: Փոխարենը մուտքագրեք տեքստը:"</string>
+    <string name="translating" formatted="false">"Թարգմանվում է…"</string>
+    <string name="tts_too_long" formatted="false">"Այս արտահայտությունը չափազանց երկար է բարձրաձայն կարդալու համար:"</string>
+    <string name="check_voices" formatted="false">"Ստուգեք Android-ում տեղադրված ձայները:"</string>
+    <string name="login_success" formatted="false">"Պատասխանը ստացվել է. Մուտքն ավարտելու համար վերադարձեք հավելված:"</string>
+    <string name="login_failed" formatted="false">"Մուտքը ձախողվեց: Վերադարձեք հավելված և նորից փորձեք։"</string>
+    <string name="login_timeout" formatted="false">"Մուտք գործելու ժամանակը սպառվել է: Նորից փորձեք:"</string>
+    <string name="code_expired" formatted="false">"Մուտքի կոդը սպառվել է: Ընտրեք հաշիվ և նորից մուտք գործեք:"</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT հաշիվ"</string>
+    <string name="no_plan" formatted="false">"Մուտք եք գործել առանց պլանի հասանելիության: Թույլ տվեք հավելվածին օգտագործել ձեր ChatGPT պլանը:"</string>
+    <string name="refresh_models" formatted="false">"Թարմացրեք մոդելների ցանկը:"</string>
+    <string name="connect_account" formatted="false">"Հավելվածի կարգավորումներում միացրեք ChatGPT-ին:"</string>
+    <string name="key_unavailable" formatted="false">"Android-ի բանալին անհասանելի է: Ապակողպեք ձեր սարքը և նորից փորձեք:"</string>
+    <string name="save_failed" formatted="false">"Չհաջողվեց պահել ձեր մուտքն այս սարքում:"</string>
+    <string name="invalid_response" formatted="false">"Չհաջողվեց ստուգել OpenAI-ի պատասխանը: Նորից մուտք գործեք:"</string>
+    <string name="permission_denied" formatted="false">"Թույլտվություն չի տրվել։ Նորից մուտք գործեք կամ օգտագործեք անցանց թելադրություն:"</string>
+    <string name="no_models" formatted="false">"OpenAI-ը հասանելի մոդելներ չի վերադարձրել: Ստուգեք ձեր պլանն օգտագործելու թույլտվությունը:"</string>
+    <string name="answer_long" formatted="false">"Պատասխանը չափազանց երկար է:"</string>
+    <string name="refusal" formatted="false">"ChatGPT-ն մերժել է հարցումը:"</string>
+    <string name="answer_large" formatted="false">"Պատասխանը չափազանց մեծ է:"</string>
+    <string name="interrupted" formatted="false">"Մշակումն ընդհատվեց:"</string>
+    <string name="invalid_text" formatted="false">"Պատասխանը չի կարող տեղադրվել:"</string>
+    <string name="not_finished" formatted="false">"ChatGPT-ն չավարտեց մշակումը:"</string>
+    <string name="incomplete" formatted="false">"Կապը կորել է: Թերի պատասխանը չի տեղադրվել։"</string>
+    <string name="reauthorize" formatted="false">"Կրկին մուտք գործեք ChatGPT հավելվածի կարգավորումներում:"</string>
+    <string name="access_denied" formatted="false">"OpenAI-ը մերժել է մուտքը: Ստուգեք թույլտվությունները, տարածաշրջանը և պլանի առկայությունը:"</string>
+    <string name="usage_limit" formatted="false">"ChatGPT սահմանաչափը հասել է: Բացեք «Օգտագործում և սահմանափակումներ» կարգավորումներում:"</string>
+    <string name="openai_error" formatted="false">"OpenAI սխալ"</string>
+    <string name="check_account" formatted="false">"Ստուգեք ձեր մուտքը և ընտրված մոդելը:"</string>
+    <string name="network_timeout" formatted="false">"Ժամանակը սպառվել է: Ստուգեք ձեր ինտերնետային կապը:"</string>
+    <string name="no_connection" formatted="false">"Չհաջողվեց հասնել OpenAI-ին: Ստուգեք ձեր ինտերնետային կապը:"</string>
+    <string name="verify_failed" formatted="false">"Չհաջողվեց ստուգել պատասխանը: Ստուգեք ամսաթիվը և ժամը և նորից մուտք գործեք:"</string>
+    <string name="large_response" formatted="false">"OpenAI-ի պատասխանը չափազանց մեծ է:"</string>
+    <string name="app_language" formatted="false">"Հավելվածի լեզուն"</string>
+    <string name="original_style" formatted="false">"Ինչպես ասվում է"</string>
+    <string name="friendly" formatted="false">"Ընկերական"</string>
+    <string name="business" formatted="false">"Պրոֆեսիոնալ"</string>
+    <string name="technical" formatted="false">"Տեխնիկական"</string>
+    <string name="brief" formatted="false">"Հակիրճ"</string>
+    <string name="gen_z" formatted="false">"Gen Z ժարգոն"</string>
+    <string name="no_swearing" formatted="false">"Ոչ մի հայհոյանք"</string>
+    <string name="swearing" formatted="false">"Հայհոյանքով"</string>
+    <string name="why" formatted="false">"Այս ծառայությունը ցույց է տալիս խոսափողը ստեղնաշարի վերևում և տեղադրում է տեքստ ընտրված դաշտում: Հպեք՝ ձայնագրելու համար: Երբ խմբագրումը միացված է, տեքստը գնում է ChatGPT: Հավելվածը հաղորդագրություններ չի ուղարկում:"</string>
+</resources>

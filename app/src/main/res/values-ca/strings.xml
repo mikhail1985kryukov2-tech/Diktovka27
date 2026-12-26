@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Actualitzacions"</string>
+    <string name="update_failed" formatted="false">"No s'ha pogut arribar a GitHub. Torna-ho a provar més tard."</string>
+    <string name="up_to_date" formatted="false">"Actualitzat. Versió instal·lada"</string>
+    <string name="new_version" formatted="false">"Nova versió disponible"</string>
+    <string name="release_intro" formatted="false">"Això obre la versió a GitHub. Instal·leu l'APK sobre la versió actual per conservar les vostres dades."</string>
+    <string name="open_github" formatted="false">"Obriu GitHub"</string>
+    <string name="later" formatted="false">"Més tard"</string>
+    <string name="hide_version" formatted="false">"Amaga fins a la següent versió"</string>
+    <string name="update_now" formatted="false">"Actualització a GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"L'emmagatzematge d'Android no està disponible. Desbloqueja el telèfon i torna-ho a provar."</string>
+    <string name="account_connected" formatted="false">"Compte connectat"</string>
+    <string name="usage_note" formatted="false">"L'edició i la traducció de text utilitza el teu pla de ChatGPT o els crèdits disponibles."</string>
+    <string name="done" formatted="false">"Fet"</string>
+    <string name="limits" formatted="false">"Límits"</string>
+    <string name="settings" formatted="false">"Configuració"</string>
+    <string name="complete_login" formatted="false">"Acaba d'iniciar la sessió amb el navegador en cinc minuts."</string>
+    <string name="cancel_login" formatted="false">"Cancel·la l'inici de sessió"</string>
+    <string name="dictation" formatted="false">"Dictat"</string>
+    <string name="conversation" formatted="false">"Conversa"</string>
+    <string name="full_required" formatted="false">"Es requereix la versió completa"</string>
+    <string name="missing_model" formatted="false">"Aquesta petita actualització requereix fitxers de veu existents. Instal·leu l'APK complet de la mateixa versió o d'una versió més recent sense desinstal·lar l'aplicació."</string>
+    <string name="open_releases" formatted="false">"Veure llançaments"</string>
+    <string name="preparing_model" formatted="false">"S'està preparant el reconeixement de veu..."</string>
+    <string name="model_failed" formatted="false">"No s'ha pogut instal·lar el model de veu"</string>
+    <string name="model_space" formatted="false">"Necessites 250 MB d'espai lliure per desempaquetar el model."</string>
+    <string name="retry" formatted="false">"Torna-ho a provar"</string>
+    <string name="mic_access" formatted="false">"Accés al micròfon"</string>
+    <string name="mic_note" formatted="false">"La gravació comença quan toqueu el micròfon."</string>
+    <string name="grant_access" formatted="false">"Permet l'accés"</string>
+    <string name="voice_input" formatted="false">"Entrada de veu"</string>
+    <string name="enable_note" formatted="false">"Activeu Diktovka 27 a la configuració d'accessibilitat d'Android. El micròfon apareixerà a sobre del teclat."</string>
+    <string name="enable_service" formatted="false">"Activa el servei"</string>
+    <string name="android_setup" formatted="false">"Configuració d'Android"</string>
+    <string name="editing" formatted="false">"Edició de textos"</string>
+    <string name="editing_note" formatted="false">"ChatGPT rep el text per editar-lo. L'àudio es manté al telèfon."</string>
+    <string name="sign_in" formatted="false">"Inicieu la sessió a ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Dictar fora de línia"</string>
+    <string name="ready" formatted="false">"A punt"</string>
+    <string name="try_dictation" formatted="false">"Prova el dictat"</string>
+    <string name="no_edit" formatted="false">"Sense edició"</string>
+    <string name="with_chatgpt" formatted="false">"Amb ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Edita amb ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT rep el text reconegut per editar-lo. L'àudio es manté al telèfon."</string>
+    <string name="login" formatted="false">"Inicia sessió"</string>
+    <string name="cancel" formatted="false">"Cancel·la"</string>
+    <string name="chatgpt_style" formatted="false">"Estil ChatGPT"</string>
+    <string name="style" formatted="false">"Estil"</string>
+    <string name="message_style" formatted="false">"Estil de missatge"</string>
+    <string name="vocabulary" formatted="false">"Selecció de paraules"</string>
+    <string name="stop_recording" formatted="false">"Atura la gravació"</string>
+    <string name="pause_short" formatted="false">"Pausa d'1,5 s"</string>
+    <string name="pause_long" formatted="false">"Pausa de 3 s"</string>
+    <string name="manual" formatted="false">"Manualment"</string>
+    <string name="close" formatted="false">"Tancar"</string>
+    <string name="switch_sound" formatted="false">"Canvi de so"</string>
+    <string name="accounts" formatted="false">"Comptes"</string>
+    <string name="model" formatted="false">"Model"</string>
+    <string name="choose" formatted="false">"Tria"</string>
+    <string name="loading_models" formatted="false">"S'estan carregant models..."</string>
+    <string name="usage" formatted="false">"Ús i límits"</string>
+    <string name="test_style" formatted="false">"Estil de prova i connexió"</string>
+    <string name="how_to" formatted="false">"Com utilitzar"</string>
+    <string name="check_now" formatted="false">"Comproveu"</string>
+    <string name="checking_updates" formatted="false">"S'estan buscant actualitzacions..."</string>
+    <string name="about" formatted="false">"Sobre"</string>
+    <string name="style_words" formatted="false">"Estil i elecció de paraules"</string>
+    <string name="test_cost" formatted="false">"Només aquesta mostra s'enviarà a ChatGPT. Això utilitza una sol·licitud del vostre pla."</string>
+    <string name="working_sample" formatted="false">"S'està editant la mostra..."</string>
+    <string name="manual_settings" formatted="false">"Obriu la configuració manualment."</string>
+    <string name="instructions" formatted="false">"Dictat\nToqueu el micròfon a sobre del teclat. Torneu a tocar per aturar-lo o manteniu premut per cancel·lar. Una gravació pot durar fins a 30 segons.\n\nAgafeu el micròfon abans de gravar per moure'l a l'altre costat.\n\nEdició\nSi la connexió cau, teniu 15 segons per inserir el text original. Comproveu noms i números abans d'enviar.\n\nConversa\nTrieu dos idiomes. Toqueu el micròfon al costat de la persona que parla. La traducció requereix ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Activeu Diktovka 27 a la configuració d'accessibilitat d'Android. Conserva el teu teclat actual.\n\nSi Android restringeix l'accés, obriu la pantalla d'informació de l'aplicació. Permet la configuració restringida pot aparèixer al menú superior dret. Concediu només accés a les aplicacions en què confieu.\n\nSi el micròfon desapareix després de bloquejar el telèfon, comproveu l'inici automàtic, l'activitat en segon pla i la configuració de la bateria."</string>
+    <string name="app_info" formatted="false">"Informació de l'aplicació"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Entrada de veu i traducció de veu.\n\nDictat\nLa parla russa es reconeix al vostre dispositiu. L'aplicació comprova l'espaiat d'un caràcter a cada costat del cursor. No envia el vostre historial de converses.\n\nConversa\nAndroid reconeix altres idiomes. El reconeixement de veu en línia requereix un permís separat. La reproducció de veu depèn de les veus instal·lades.\n\nDades\nNomés el text i les instruccions actuals van a OpenAI per editar-los o traduir-los. L'aplicació no desa l'àudio ni l'historial al disc. Android Keystore protegeix les dades d'inici de sessió.\n\nActualitzacions\nL'aplicació comprova a GitHub l'última versió quan s'obre. Aquestes comprovacions no inclouen text, àudio o dades d'inici de sessió.\n\nEl reconeixement de veu es basa en la versió 2.3.2 de Govorun 2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 i Silero VAD. S'inclouen les llicències."</string>
+    <string name="choose_model" formatted="false">"Trieu un model"</string>
+    <string name="saving" formatted="false">"S'està desant…"</string>
+    <string name="unfinished_login" formatted="false">"Inici de sessió incomplet"</string>
+    <string name="new_account" formatted="false">"Afegeix un altre compte"</string>
+    <string name="chatgpt_accounts" formatted="false">"Comptes de ChatGPT"</string>
+    <string name="select_account" formatted="false">"Seleccioneu el compte"</string>
+    <string name="login_again" formatted="false">"Torna a iniciar la sessió"</string>
+    <string name="sign_out" formatted="false">"Tanca la sessió"</string>
+    <string name="signing_out" formatted="false">"Tancant la sessió..."</string>
+    <string name="signed_out" formatted="false">"Tancat la sessió."</string>
+    <string name="signed_out_local" formatted="false">"S'ha tancat la sessió en aquest dispositiu. Comprova l'accés a la configuració de ChatGPT."</string>
+    <string name="connecting" formatted="false">"S'està connectant…"</string>
+    <string name="signing_in" formatted="false">"S'està iniciant la sessió a ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"S'està comprovant l'accés..."</string>
+    <string name="login_cancelled" formatted="false">"S'ha cancel·lat l'inici de sessió. Utilitzeu un navegador del sistema per iniciar la sessió."</string>
+    <string name="back" formatted="false">"Enrere"</string>
+    <string name="no_mic" formatted="false">"No s'ha trobat cap micròfon compatible amb 16 kHz."</string>
+    <string name="mic_busy" formatted="false">"El micròfon està ocupat o desactivat."</string>
+    <string name="recording" formatted="false">"Gravació"</string>
+    <string name="recording_error" formatted="false">"La gravació es va aturar de manera inesperada. Comproveu el micròfon."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"No s'ha detectat cap parla. Comprova l'accés al micròfon i torna-ho a provar."</string>
+    <string name="recognizing" formatted="false">"Reconeixement de la parla"</string>
+    <string name="unclear" formatted="false">"No he pogut entendre la frase. Si us plau, repeteix-ho."</string>
+    <string name="record_failed" formatted="false">"No s'ha pogut gravar. Comproveu l'accés al micròfon i les restriccions de fons."</string>
+    <string name="recognize_failed" formatted="false">"El reconeixement de veu ha fallat. Comproveu l'espai lliure i reinicieu l'aplicació."</string>
+    <string name="editing_status" formatted="false">"Edició"</string>
+    <string name="timeout" formatted="false">"Temps esgotat."</string>
+    <string name="editor_changed" formatted="false">"El camp d'entrada o el cursor ha canviat. Dictat cancel·lat."</string>
+    <string name="dictation_cancelled" formatted="false">"Dictat cancel·lat."</string>
+    <string name="overlay_failed" formatted="false">"No s'ha pogut mostrar el micròfon. Comproveu la configuració d'accessibilitat."</string>
+    <string name="start_dictation" formatted="false">"Comença el dictat. Mantén premut per moure't."</string>
+    <string name="hold_cancel" formatted="false">"Mantén premut per cancel·lar."</string>
+    <string name="start" formatted="false">"Comença"</string>
+    <string name="finishing" formatted="false">"Acabat"</string>
+    <string name="deselect" formatted="false">"Esborra la selecció abans de dictar."</string>
+    <string name="mic_permission" formatted="false">"Permet l'accés al micròfon per a Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Torneu a seleccionar el camp d'entrada."</string>
+    <string name="starting" formatted="false">"S'està començant…"</string>
+    <string name="insert_original" formatted="false">"Inserir sense editar"</string>
+    <string name="insert_failed" formatted="false">"L'aplicació no va acceptar el text."</string>
+    <string name="test_dictation" formatted="false">"Prova de dictat"</string>
+    <string name="tap_mic" formatted="false">"Toqueu el micròfon a sobre del teclat"</string>
+    <string name="timed_out" formatted="false">"Temps esgotat. Torna-ho a provar."</string>
+    <string name="enter_text" formatted="false">"Escriu text"</string>
+    <string name="listen" formatted="false">"Escolta"</string>
+    <string name="swap" formatted="false">"Canviar idiomes"</string>
+    <string name="clear_both" formatted="false">"Esborra les dues frases"</string>
+    <string name="choose_language" formatted="false">"Trieu l'idioma"</string>
+    <string name="your_phrase" formatted="false">"La teva frase"</string>
+    <string name="their_phrase" formatted="false">"Frase de l'altre parlant"</string>
+    <string name="stop" formatted="false">"Atureu-vos"</string>
+    <string name="abort" formatted="false">"Cancel·la"</string>
+    <string name="speak_language" formatted="false">"Parla"</string>
+    <string name="select_mic" formatted="false">"Trieu un micròfon"</string>
+    <string name="login_translate" formatted="false">"Inicia sessió per traduir"</string>
+    <string name="speaker_language" formatted="false">"Llengua del parlant"</string>
+    <string name="enter_phrase" formatted="false">"Introduïu una frase"</string>
+    <string name="translate" formatted="false">"Traduir"</string>
+    <string name="recognizing_wait" formatted="false">"Reconeixent el discurs..."</string>
+    <string name="record_interrupted" formatted="false">"Enregistrament interromput."</string>
+    <string name="preparing" formatted="false">"S'està preparant…"</string>
+    <string name="no_recognizer" formatted="false">"No hi ha servei de reconeixement de veu. En lloc d'això, escriviu el text."</string>
+    <string name="recognition" formatted="false">"Reconeixement de la parla"</string>
+    <string name="cloud_permission" formatted="false">"El reconeixement al dispositiu no està disponible. Android pot enviar àudio al proveïdor de serveis de veu. Vols permetre això per a una frase?"</string>
+    <string name="allow" formatted="false">"Permetre"</string>
+    <string name="speak_now" formatted="false">"Parla ara"</string>
+    <string name="listening" formatted="false">"Enregistrament..."</string>
+    <string name="try_again" formatted="false">"No he pogut entendre la frase. Torna-ho a provar."</string>
+    <string name="allow_mic" formatted="false">"Permet l'accés al micròfon."</string>
+    <string name="no_result" formatted="false">"Discurs no reconegut. Comproveu el paquet d'idioma o escriviu el text."</string>
+    <string name="repeat_phrase" formatted="false">"Repetiu la frase."</string>
+    <string name="type_instead" formatted="false">"El reconeixement de veu no està disponible. En lloc d'això, escriviu el text."</string>
+    <string name="translating" formatted="false">"S'està traduint…"</string>
+    <string name="tts_too_long" formatted="false">"Aquesta frase és massa llarga per llegir-la en veu alta."</string>
+    <string name="check_voices" formatted="false">"Comproveu les veus instal·lades a Android."</string>
+    <string name="login_success" formatted="false">"Resposta rebuda. Torna a l'aplicació per acabar d'iniciar la sessió."</string>
+    <string name="login_failed" formatted="false">"No s'ha pogut iniciar la sessió. Torna a l'aplicació i torna-ho a provar."</string>
+    <string name="login_timeout" formatted="false">"S'ha esgotat el temps d'inici de sessió. Torna-ho a provar."</string>
+    <string name="code_expired" formatted="false">"El codi d'inici de sessió ha caducat. Trieu un compte i torneu a iniciar la sessió."</string>
+    <string name="chatgpt_account" formatted="false">"Compte de ChatGPT"</string>
+    <string name="no_plan" formatted="false">"S'ha iniciat la sessió sense accés al pla. Permet que l'aplicació utilitzi el teu pla de ChatGPT."</string>
+    <string name="refresh_models" formatted="false">"Actualitza la llista de models."</string>
+    <string name="connect_account" formatted="false">"Connecta ChatGPT a la configuració de l'aplicació."</string>
+    <string name="key_unavailable" formatted="false">"La clau d'Android no està disponible. Desbloqueja el teu dispositiu i torna-ho a provar."</string>
+    <string name="save_failed" formatted="false">"No s'ha pogut desar el vostre inici de sessió en aquest dispositiu."</string>
+    <string name="invalid_response" formatted="false">"No s'ha pogut verificar la resposta d'OpenAI. Torna a iniciar la sessió."</string>
+    <string name="permission_denied" formatted="false">"No es va concedir el permís. Torna a iniciar la sessió o utilitza el dictat fora de línia."</string>
+    <string name="no_models" formatted="false">"OpenAI no ha retornat cap model disponible. Comproveu el permís per utilitzar el vostre pla."</string>
+    <string name="answer_long" formatted="false">"Resposta massa llarga."</string>
+    <string name="refusal" formatted="false">"ChatGPT ha rebutjat la sol·licitud."</string>
+    <string name="answer_large" formatted="false">"Resposta massa gran."</string>
+    <string name="interrupted" formatted="false">"S'ha interromput el processament."</string>
+    <string name="invalid_text" formatted="false">"La resposta no es pot inserir."</string>
+    <string name="not_finished" formatted="false">"ChatGPT no s'ha acabat de processar."</string>
+    <string name="incomplete" formatted="false">"Connexió perduda. La resposta incompleta no s'ha inserit."</string>
+    <string name="reauthorize" formatted="false">"Torna a iniciar la sessió a ChatGPT a la configuració de l'aplicació."</string>
+    <string name="access_denied" formatted="false">"OpenAI ha denegat l'accés. Comproveu els permisos, la regió i la disponibilitat del pla."</string>
+    <string name="usage_limit" formatted="false">"S'ha arribat al límit de ChatGPT. Obriu Ús i límits a la configuració."</string>
+    <string name="openai_error" formatted="false">"Error d'OpenAI"</string>
+    <string name="check_account" formatted="false">"Comproveu el vostre inici de sessió i el model seleccionat."</string>
+    <string name="network_timeout" formatted="false">"Temps esgotat. Comproveu la vostra connexió a Internet."</string>
+    <string name="no_connection" formatted="false">"No s'ha pogut arribar a OpenAI. Comproveu la vostra connexió a Internet."</string>
+    <string name="verify_failed" formatted="false">"No s'ha pogut verificar la resposta. Comproveu la data i l'hora i torneu a iniciar la sessió."</string>
+    <string name="large_response" formatted="false">"Resposta OpenAI massa gran."</string>
+    <string name="app_language" formatted="false">"Idioma de l'aplicació"</string>
+    <string name="original_style" formatted="false">"Tal com es parla"</string>
+    <string name="friendly" formatted="false">"Amable"</string>
+    <string name="business" formatted="false">"Professional"</string>
+    <string name="technical" formatted="false">"Tècnic"</string>
+    <string name="brief" formatted="false">"Concís"</string>
+    <string name="gen_z" formatted="false">"Argot de la generació Z"</string>
+    <string name="no_swearing" formatted="false">"Sense insults"</string>
+    <string name="swearing" formatted="false">"Amb blasfemia"</string>
+    <string name="why" formatted="false">"Aquest servei mostra un micròfon a sobre del teclat i insereix text al camp seleccionat. Toqueu per gravar. Quan l'edició està activada, el text va a ChatGPT. L'aplicació no envia missatges."</string>
+</resources>

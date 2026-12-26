@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Aktualizácie"</string>
+    <string name="update_failed" formatted="false">"Nepodarilo sa pripojiť na GitHub. Skúste to znova neskôr."</string>
+    <string name="up_to_date" formatted="false">"Aktuálne. Nainštalovaná verzia"</string>
+    <string name="new_version" formatted="false">"K dispozícii je nová verzia"</string>
+    <string name="release_intro" formatted="false">"Tým sa otvorí vydanie na GitHub. Ak chcete zachovať svoje údaje, nainštalujte súbor APK cez aktuálnu verziu."</string>
+    <string name="open_github" formatted="false">"Otvorte GitHub"</string>
+    <string name="later" formatted="false">"Neskôr"</string>
+    <string name="hide_version" formatted="false">"Skryť do ďalšej verzie"</string>
+    <string name="update_now" formatted="false">"Aktualizácia na GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Úložisko Androidu nie je k dispozícii. Odomknite telefón a skúste to znova."</string>
+    <string name="account_connected" formatted="false">"Účet je pripojený"</string>
+    <string name="usage_note" formatted="false">"Úpravy a preklady textu využívajú váš príspevok na plán ChatGPT alebo dostupné kredity."</string>
+    <string name="done" formatted="false">"Hotovo"</string>
+    <string name="limits" formatted="false">"Limity"</string>
+    <string name="settings" formatted="false">"Nastavenia"</string>
+    <string name="complete_login" formatted="false">"Dokončite prihlasovanie cez prehliadač do piatich minút."</string>
+    <string name="cancel_login" formatted="false">"Zrušiť prihlásenie"</string>
+    <string name="dictation" formatted="false">"Diktát"</string>
+    <string name="conversation" formatted="false">"Konverzácia"</string>
+    <string name="full_required" formatted="false">"Vyžaduje sa plná verzia"</string>
+    <string name="missing_model" formatted="false">"Táto malá aktualizácia vyžaduje existujúce súbory reči. Nainštalujte celý súbor APK rovnakej alebo novšej verzie bez odinštalovania aplikácie."</string>
+    <string name="open_releases" formatted="false">"Zobraziť vydania"</string>
+    <string name="preparing_model" formatted="false">"Pripravuje sa rozpoznávanie reči…"</string>
+    <string name="model_failed" formatted="false">"Model reči sa nepodarilo nainštalovať"</string>
+    <string name="model_space" formatted="false">"Na rozbalenie modelu potrebujete 250 MB voľného miesta."</string>
+    <string name="retry" formatted="false">"Skúste to znova"</string>
+    <string name="mic_access" formatted="false">"Prístup k mikrofónu"</string>
+    <string name="mic_note" formatted="false">"Nahrávanie sa spustí, keď klepnete na mikrofón."</string>
+    <string name="grant_access" formatted="false">"Povoliť prístup"</string>
+    <string name="voice_input" formatted="false">"Hlasový vstup"</string>
+    <string name="enable_note" formatted="false">"Povoľte Diktovka 27 v nastaveniach dostupnosti systému Android. Mikrofón sa zobrazí nad klávesnicou."</string>
+    <string name="enable_service" formatted="false">"Povoliť službu"</string>
+    <string name="android_setup" formatted="false">"Nastavenie systému Android"</string>
+    <string name="editing" formatted="false">"Úprava textu"</string>
+    <string name="editing_note" formatted="false">"ChatGPT dostane text na úpravu. Zvuk zostane v telefóne."</string>
+    <string name="sign_in" formatted="false">"Prihláste sa do ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Diktovať offline"</string>
+    <string name="ready" formatted="false">"Pripravený"</string>
+    <string name="try_dictation" formatted="false">"Skúste diktát"</string>
+    <string name="no_edit" formatted="false">"Žiadne úpravy"</string>
+    <string name="with_chatgpt" formatted="false">"S ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Upravte pomocou ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT dostane rozpoznaný text na úpravu. Zvuk zostane v telefóne."</string>
+    <string name="login" formatted="false">"Prihláste sa"</string>
+    <string name="cancel" formatted="false">"Zrušiť"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT štýl"</string>
+    <string name="style" formatted="false">"štýl"</string>
+    <string name="message_style" formatted="false">"Štýl správy"</string>
+    <string name="vocabulary" formatted="false">"Výber slov"</string>
+    <string name="stop_recording" formatted="false">"Zastavte nahrávanie"</string>
+    <string name="pause_short" formatted="false">"pauza 1,5 s"</string>
+    <string name="pause_long" formatted="false">"3 s pauza"</string>
+    <string name="manual" formatted="false">"Manuálne"</string>
+    <string name="close" formatted="false">"Zavrieť"</string>
+    <string name="switch_sound" formatted="false">"Prepínanie zvuku"</string>
+    <string name="accounts" formatted="false">"účty"</string>
+    <string name="model" formatted="false">"Model"</string>
+    <string name="choose" formatted="false">"Vyberte si"</string>
+    <string name="loading_models" formatted="false">"Načítavajú sa modely…"</string>
+    <string name="usage" formatted="false">"Použitie a limity"</string>
+    <string name="test_style" formatted="false">"Testovací štýl a pripojenie"</string>
+    <string name="how_to" formatted="false">"Ako používať"</string>
+    <string name="check_now" formatted="false">"Skontrolujte"</string>
+    <string name="checking_updates" formatted="false">"Kontrolujú sa aktualizácie…"</string>
+    <string name="about" formatted="false">"O"</string>
+    <string name="style_words" formatted="false">"Výber štýlu a slov"</string>
+    <string name="test_cost" formatted="false">"Do ChatGPT bude odoslaná iba táto vzorka. Toto používa jednu požiadavku z vášho plánu."</string>
+    <string name="working_sample" formatted="false">"Upravuje sa ukážka…"</string>
+    <string name="manual_settings" formatted="false">"Otvorte nastavenia manuálne."</string>
+    <string name="instructions" formatted="false">"Diktát\nKlepnite na mikrofón nad klávesnicou. Opätovným klepnutím zastavíte alebo podržaním zrušíte. Záznam môže trvať až 30 sekúnd.\n\nPred nahrávaním podržte mikrofón, aby ste ho presunuli na druhú stranu.\n\nÚprava\nAk sa spojenie preruší, máte 15 sekúnd na vloženie pôvodného textu. Pred odoslaním skontrolujte mená a čísla.\n\nKonverzácia\nVyberte dva jazyky. Klepnite na mikrofón na strane hovoriacej osoby. Preklad vyžaduje ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Povoľte Diktovka 27 v nastaveniach dostupnosti systému Android. Ponechajte si aktuálnu klávesnicu.\n\nAk Android obmedzuje prístup, otvorte informačnú obrazovku aplikácie. Povoliť obmedzené nastavenia sa môže zobraziť v ponuke vpravo hore. Udeľujte prístup iba aplikáciám, ktorým dôverujete.\n\nAk mikrofón po uzamknutí telefónu zmizne, skontrolujte automatické spustenie, aktivitu na pozadí a nastavenia batérie."</string>
+    <string name="app_info" formatted="false">"Informácie o aplikácii"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Hlasový vstup a preklad reči.\n\nDiktát\nVaše zariadenie rozpoznáva ruskú reč. Aplikácia kontroluje medzery v jednom znaku na každej strane kurzora. Neposiela vašu históriu konverzácií.\n\nKonverzácia\nAndroid rozpoznáva iné jazyky. Online rozpoznávanie reči vyžaduje samostatné povolenie. Prehrávanie reči závisí od nainštalovaných hlasov.\n\nÚdaje\nIba aktuálny text a pokyny idú do OpenAI na úpravu alebo preklad. Aplikácia neukladá zvuk ani históriu na disk. Android Keystore chráni prihlasovacie údaje.\n\nAktualizácie\nAplikácia po otvorení skontroluje GitHub pre najnovšie vydanie. Tieto kontroly nezahŕňajú textové, zvukové ani prihlasovacie údaje.\n\nRozpoznávanie reči je založené na Govorun 2 verzie 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 a Silero VAD. Licencie sú zahrnuté."</string>
+    <string name="choose_model" formatted="false">"Vyberte si model"</string>
+    <string name="saving" formatted="false">"Ukladá sa…"</string>
+    <string name="unfinished_login" formatted="false">"Prihlásenie nebolo dokončené"</string>
+    <string name="new_account" formatted="false">"Pridať ďalší účet"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT účty"</string>
+    <string name="select_account" formatted="false">"Vyberte účet"</string>
+    <string name="login_again" formatted="false">"Prihláste sa znova"</string>
+    <string name="sign_out" formatted="false">"Odhláste sa"</string>
+    <string name="signing_out" formatted="false">"Prebieha odhlasovanie..."</string>
+    <string name="signed_out" formatted="false">"Odhlásený."</string>
+    <string name="signed_out_local" formatted="false">"Odhlásený/-á z tohto zariadenia. Skontrolujte prístup v nastaveniach ChatGPT."</string>
+    <string name="connecting" formatted="false">"Pripája sa…"</string>
+    <string name="signing_in" formatted="false">"Prihlasovanie do ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Kontroluje sa prístup…"</string>
+    <string name="login_cancelled" formatted="false">"Prihlásenie bolo zrušené. Na prihlásenie použite systémový prehliadač."</string>
+    <string name="back" formatted="false">"Späť"</string>
+    <string name="no_mic" formatted="false">"Nenašiel sa žiadny mikrofón podporujúci frekvenciu 16 kHz."</string>
+    <string name="mic_busy" formatted="false">"Mikrofón je zaneprázdnený alebo vypnutý."</string>
+    <string name="recording" formatted="false">"Nahrávanie"</string>
+    <string name="recording_error" formatted="false">"Nahrávanie sa neočakávane zastavilo. Skontrolujte mikrofón."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Nezistila sa žiadna reč. Skontrolujte prístup k mikrofónu a skúste to znova."</string>
+    <string name="recognizing" formatted="false">"Rozpoznávanie reči"</string>
+    <string name="unclear" formatted="false">"Nerozumel som fráze. Prosím, zopakujte to."</string>
+    <string name="record_failed" formatted="false">"Nepodarilo sa nahrať. Skontrolujte prístup k mikrofónu a obmedzenia na pozadí."</string>
+    <string name="recognize_failed" formatted="false">"Rozpoznávanie reči zlyhalo. Skontrolujte voľné miesto a reštartujte aplikáciu."</string>
+    <string name="editing_status" formatted="false">"Úprava"</string>
+    <string name="timeout" formatted="false">"Časový limit vypršal."</string>
+    <string name="editor_changed" formatted="false">"Vstupné pole alebo kurzor sa zmenili. Diktát zrušený."</string>
+    <string name="dictation_cancelled" formatted="false">"Diktát zrušený."</string>
+    <string name="overlay_failed" formatted="false">"Mikrofón sa nepodarilo zobraziť. Skontrolujte nastavenia dostupnosti."</string>
+    <string name="start_dictation" formatted="false">"Začnite diktovať. Podržaním sa pohnete."</string>
+    <string name="hold_cancel" formatted="false">"Podržaním zrušíte."</string>
+    <string name="start" formatted="false">"Štart"</string>
+    <string name="finishing" formatted="false">"Dokončovanie"</string>
+    <string name="deselect" formatted="false">"Pred diktovaním zrušte výber."</string>
+    <string name="mic_permission" formatted="false">"Povoliť prístup k mikrofónu pre Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Znova vyberte vstupné pole."</string>
+    <string name="starting" formatted="false">"Začína sa…"</string>
+    <string name="insert_original" formatted="false">"Vložiť bez úprav"</string>
+    <string name="insert_failed" formatted="false">"Aplikácia text neprijala."</string>
+    <string name="test_dictation" formatted="false">"Diktátový test"</string>
+    <string name="tap_mic" formatted="false">"Klepnite na mikrofón nad klávesnicou"</string>
+    <string name="timed_out" formatted="false">"Časový limit vypršal. Skúste to znova."</string>
+    <string name="enter_text" formatted="false">"Zadajte text"</string>
+    <string name="listen" formatted="false">"Počúvaj"</string>
+    <string name="swap" formatted="false">"Vymeňte jazyky"</string>
+    <string name="clear_both" formatted="false">"Vymažte obe frázy"</string>
+    <string name="choose_language" formatted="false">"Vyberte jazyk"</string>
+    <string name="your_phrase" formatted="false">"Vaša fráza"</string>
+    <string name="their_phrase" formatted="false">"Fráza iného rečníka"</string>
+    <string name="stop" formatted="false">"Stop"</string>
+    <string name="abort" formatted="false">"Zrušiť"</string>
+    <string name="speak_language" formatted="false">"Hovorte"</string>
+    <string name="select_mic" formatted="false">"Vyberte mikrofón"</string>
+    <string name="login_translate" formatted="false">"Ak chcete prekladať, prihláste sa"</string>
+    <string name="speaker_language" formatted="false">"Jazyk hovoriaceho"</string>
+    <string name="enter_phrase" formatted="false">"Zadajte frázu"</string>
+    <string name="translate" formatted="false">"Preložiť"</string>
+    <string name="recognizing_wait" formatted="false">"Rozpoznávanie reči…"</string>
+    <string name="record_interrupted" formatted="false">"Nahrávanie bolo prerušené."</string>
+    <string name="preparing" formatted="false">"Pripravuje sa…"</string>
+    <string name="no_recognizer" formatted="false">"Žiadna služba rozpoznávania reči. Namiesto toho zadajte text."</string>
+    <string name="recognition" formatted="false">"Rozpoznávanie reči"</string>
+    <string name="cloud_permission" formatted="false">"Rozpoznávanie na zariadení nie je k dispozícii. Android môže odosielať zvuk poskytovateľovi rečových služieb. Povoliť toto pre jednu frázu?"</string>
+    <string name="allow" formatted="false">"Povoliť"</string>
+    <string name="speak_now" formatted="false">"Hovorte teraz"</string>
+    <string name="listening" formatted="false">"Nahráva sa…"</string>
+    <string name="try_again" formatted="false">"Nerozumel som fráze. Skúste to znova."</string>
+    <string name="allow_mic" formatted="false">"Povoliť prístup k mikrofónu."</string>
+    <string name="no_result" formatted="false">"Reč nebola rozpoznaná. Skontrolujte jazykový balík alebo zadajte text."</string>
+    <string name="repeat_phrase" formatted="false">"Zopakujte frázu."</string>
+    <string name="type_instead" formatted="false">"Rozpoznávanie reči nie je k dispozícii. Namiesto toho zadajte text."</string>
+    <string name="translating" formatted="false">"Prekladá sa…"</string>
+    <string name="tts_too_long" formatted="false">"Táto fráza je príliš dlhá na to, aby sa dala prečítať nahlas."</string>
+    <string name="check_voices" formatted="false">"Skontrolujte hlasy nainštalované v systéme Android."</string>
+    <string name="login_success" formatted="false">"Prijatá odpoveď. Vráťte sa do aplikácie a dokončite prihlásenie."</string>
+    <string name="login_failed" formatted="false">"Prihlásenie zlyhalo. Vráťte sa do aplikácie a skúste to znova."</string>
+    <string name="login_timeout" formatted="false">"Časový limit prihlásenia vypršal. Skúste to znova."</string>
+    <string name="code_expired" formatted="false">"Platnosť prihlasovacieho kódu vypršala. Vyberte účet a znova sa prihláste."</string>
+    <string name="chatgpt_account" formatted="false">"Účet ChatGPT"</string>
+    <string name="no_plan" formatted="false">"Prihlásený bez prístupu k tarifu. Povoľte aplikácii používať váš plán ChatGPT."</string>
+    <string name="refresh_models" formatted="false">"Obnovte zoznam modelov."</string>
+    <string name="connect_account" formatted="false">"Pripojte ChatGPT v nastaveniach aplikácie."</string>
+    <string name="key_unavailable" formatted="false">"Kľúč Android nie je k dispozícii. Odomknite svoje zariadenie a skúste to znova."</string>
+    <string name="save_failed" formatted="false">"Nepodarilo sa uložiť vaše prihlásenie na tomto zariadení."</string>
+    <string name="invalid_response" formatted="false">"Nepodarilo sa overiť odpoveď OpenAI. Prihláste sa znova."</string>
+    <string name="permission_denied" formatted="false">"Povolenie nebolo udelené. Znova sa prihláste alebo použite offline diktovanie."</string>
+    <string name="no_models" formatted="false">"OpenAI nevrátilo žiadne dostupné modely. Skontrolujte povolenie na používanie vášho plánu."</string>
+    <string name="answer_long" formatted="false">"Odpoveď je príliš dlhá."</string>
+    <string name="refusal" formatted="false">"ChatGPT žiadosť zamietol."</string>
+    <string name="answer_large" formatted="false">"Odpoveď je príliš veľká."</string>
+    <string name="interrupted" formatted="false">"Spracovanie bolo prerušené."</string>
+    <string name="invalid_text" formatted="false">"Odpoveď sa nedá vložiť."</string>
+    <string name="not_finished" formatted="false">"ChatGPT nedokončilo spracovanie."</string>
+    <string name="incomplete" formatted="false">"Spojenie sa stratilo. Neúplná odpoveď nebola vložená."</string>
+    <string name="reauthorize" formatted="false">"Znova sa prihláste do ChatGPT v nastaveniach aplikácie."</string>
+    <string name="access_denied" formatted="false">"OpenAI odmietnutý prístup. Skontrolujte povolenia, oblasť a dostupnosť plánu."</string>
+    <string name="usage_limit" formatted="false">"Bol dosiahnutý limit ChatGPT. Otvorte Využitie a limity v nastaveniach."</string>
+    <string name="openai_error" formatted="false">"Chyba OpenAI"</string>
+    <string name="check_account" formatted="false">"Skontrolujte svoje prihlásenie a vybraný model."</string>
+    <string name="network_timeout" formatted="false">"Časový limit vypršal. Skontrolujte svoje internetové pripojenie."</string>
+    <string name="no_connection" formatted="false">"Nepodarilo sa spojiť s OpenAI. Skontrolujte svoje internetové pripojenie."</string>
+    <string name="verify_failed" formatted="false">"Nepodarilo sa overiť odpoveď. Skontrolujte dátum a čas a znova sa prihláste."</string>
+    <string name="large_response" formatted="false">"Odozva OpenAI je príliš veľká."</string>
+    <string name="app_language" formatted="false">"Jazyk aplikácie"</string>
+    <string name="original_style" formatted="false">"Ako sa hovorí"</string>
+    <string name="friendly" formatted="false">"Priateľský"</string>
+    <string name="business" formatted="false">"Profesionálny"</string>
+    <string name="technical" formatted="false">"Technická"</string>
+    <string name="brief" formatted="false">"Stručný"</string>
+    <string name="gen_z" formatted="false">"Slang Gen Z"</string>
+    <string name="no_swearing" formatted="false">"Žiadne nadávky"</string>
+    <string name="swearing" formatted="false">"S nadávkami"</string>
+    <string name="why" formatted="false">"Táto služba zobrazuje mikrofón nad klávesnicou a vkladá text do vybraného poľa. Klepnutím nahrajte. Keď sú úpravy povolené, text prejde do ChatGPT. Aplikácia neposiela správy."</string>
+</resources>

@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Sasisho"</string>
+    <string name="update_failed" formatted="false">"Haikuweza kufikia GitHub. Jaribu tena baadaye."</string>
+    <string name="up_to_date" formatted="false">"Imesasishwa. Toleo lililosakinishwa"</string>
+    <string name="new_version" formatted="false">"Toleo jipya linapatikana"</string>
+    <string name="release_intro" formatted="false">"Hii inafungua kutolewa kwenye GitHub. Sakinisha APK juu ya toleo la sasa ili kuhifadhi data yako."</string>
+    <string name="open_github" formatted="false">"Fungua GitHub"</string>
+    <string name="later" formatted="false">"Baadaye"</string>
+    <string name="hide_version" formatted="false">"Ficha hadi toleo linalofuata"</string>
+    <string name="update_now" formatted="false">"Sasisha kwenye GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Hifadhi ya Android haipatikani. Fungua simu yako na ujaribu tena."</string>
+    <string name="account_connected" formatted="false">"Akaunti imeunganishwa"</string>
+    <string name="usage_note" formatted="false">"Kuhariri na kutafsiri maandishi tumia posho ya mpango wako wa ChatGPT au mikopo inayopatikana."</string>
+    <string name="done" formatted="false">"Imekamilika"</string>
+    <string name="limits" formatted="false">"Mipaka"</string>
+    <string name="settings" formatted="false">"Mipangilio"</string>
+    <string name="complete_login" formatted="false">"Maliza kuingia kupitia kivinjari chako ndani ya dakika tano."</string>
+    <string name="cancel_login" formatted="false">"Ghairi kuingia"</string>
+    <string name="dictation" formatted="false">"Kuamuru"</string>
+    <string name="conversation" formatted="false">"Mazungumzo"</string>
+    <string name="full_required" formatted="false">"Toleo kamili linahitajika"</string>
+    <string name="missing_model" formatted="false">"Sasisho hili dogo linahitaji faili za hotuba zilizopo. Sakinisha APK kamili ya toleo lile lile au jipya zaidi bila kusanidua programu."</string>
+    <string name="open_releases" formatted="false">"Tazama matoleo"</string>
+    <string name="preparing_model" formatted="false">"Inatayarisha utambuzi wa matamshi..."</string>
+    <string name="model_failed" formatted="false">"Haikuweza kusakinisha muundo wa hotuba"</string>
+    <string name="model_space" formatted="false">"Unahitaji MB 250 za nafasi isiyolipishwa ili kufungua muundo."</string>
+    <string name="retry" formatted="false">"Jaribu tena"</string>
+    <string name="mic_access" formatted="false">"Ufikiaji wa maikrofoni"</string>
+    <string name="mic_note" formatted="false">"Kurekodi huanza unapogusa maikrofoni."</string>
+    <string name="grant_access" formatted="false">"Ruhusu ufikiaji"</string>
+    <string name="voice_input" formatted="false">"Ingizo la sauti"</string>
+    <string name="enable_note" formatted="false">"Washa Diktovka 27 katika mipangilio ya ufikivu wa Android. Maikrofoni itaonekana juu ya kibodi."</string>
+    <string name="enable_service" formatted="false">"Washa huduma"</string>
+    <string name="android_setup" formatted="false">"Mpangilio wa Android"</string>
+    <string name="editing" formatted="false">"Uhariri wa maandishi"</string>
+    <string name="editing_note" formatted="false">"ChatGPT hupokea maandishi kwa ajili ya kuhaririwa. Sauti hubaki kwenye simu yako."</string>
+    <string name="sign_in" formatted="false">"Ingia kwa ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Agiza nje ya mtandao"</string>
+    <string name="ready" formatted="false">"Tayari"</string>
+    <string name="try_dictation" formatted="false">"Jaribu kuamuru"</string>
+    <string name="no_edit" formatted="false">"Hakuna uhariri"</string>
+    <string name="with_chatgpt" formatted="false">"Na ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Hariri ukitumia ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT hupokea maandishi yanayotambulika kwa ajili ya kuhaririwa. Sauti hubaki kwenye simu yako."</string>
+    <string name="login" formatted="false">"Ingia"</string>
+    <string name="cancel" formatted="false">"Ghairi"</string>
+    <string name="chatgpt_style" formatted="false">"Mtindo wa ChatGPT"</string>
+    <string name="style" formatted="false">"Mtindo"</string>
+    <string name="message_style" formatted="false">"Mtindo wa ujumbe"</string>
+    <string name="vocabulary" formatted="false">"Chaguo la maneno"</string>
+    <string name="stop_recording" formatted="false">"Acha kurekodi"</string>
+    <string name="pause_short" formatted="false">"Sekunde 1.5 kusitisha"</string>
+    <string name="pause_long" formatted="false">"3 s pause"</string>
+    <string name="manual" formatted="false">"Kwa mikono"</string>
+    <string name="close" formatted="false">"Funga"</string>
+    <string name="switch_sound" formatted="false">"Kubadilisha sauti"</string>
+    <string name="accounts" formatted="false">"Hesabu"</string>
+    <string name="model" formatted="false">"Mfano"</string>
+    <string name="choose" formatted="false">"Chagua"</string>
+    <string name="loading_models" formatted="false">"Inapakia miundo..."</string>
+    <string name="usage" formatted="false">"Matumizi na mipaka"</string>
+    <string name="test_style" formatted="false">"Mtindo wa mtihani na uunganisho"</string>
+    <string name="how_to" formatted="false">"Jinsi ya kutumia"</string>
+    <string name="check_now" formatted="false">"Angalia"</string>
+    <string name="checking_updates" formatted="false">"Inatafuta masasisho..."</string>
+    <string name="about" formatted="false">"Kuhusu"</string>
+    <string name="style_words" formatted="false">"Mtindo na uchaguzi wa maneno"</string>
+    <string name="test_cost" formatted="false">"Sampuli hii pekee ndiyo itatumwa kwa ChatGPT. Hii hutumia ombi moja kutoka kwa mpango wako."</string>
+    <string name="working_sample" formatted="false">"Inahariri sampuli..."</string>
+    <string name="manual_settings" formatted="false">"Fungua mipangilio mwenyewe."</string>
+    <string name="instructions" formatted="false">"Kuamuru\nGusa maikrofoni juu ya kibodi. Gusa tena ili kusimamisha au kushikilia ili kughairi. Rekodi inaweza kudumu hadi sekunde 30.\n\nShikilia maikrofoni kabla ya kurekodi ili kuisogeza hadi upande mwingine.\n\nKuhariri\nMuunganisho ukishuka, una sekunde 15 za kuingiza maandishi asili. Angalia majina na nambari kabla ya kutuma.\n\nMazungumzo\nChagua lugha mbili. Gusa maikrofoni upande wa mtu anayezungumza. Tafsiri inahitaji ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Washa Diktovka 27 katika mipangilio ya ufikivu wa Android. Weka kibodi yako ya sasa.\n\nIkiwa Android inazuia ufikiaji, fungua skrini ya maelezo ya programu. Ruhusu mipangilio iliyozuiliwa inaweza kuonekana kwenye menyu ya juu kulia. Toa idhini ya kufikia programu unazoamini pekee.\n\nIkiwa kipaza sauti itatoweka baada ya kuifunga simu, angalia uanzishaji wa kiotomatiki, shughuli za usuli na mipangilio ya betri."</string>
+    <string name="app_info" formatted="false">"Maelezo ya programu"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Ingizo la sauti na tafsiri ya matamshi.\n\nKuamuru\nHotuba ya Kirusi inatambulika kwenye kifaa chako. Programu hukagua herufi moja kila upande wa kishale ili kupata nafasi. Haitumi historia ya mazungumzo yako.\n\nMazungumzo\nAndroid inatambua lugha zingine. Utambuzi wa usemi mtandaoni unahitaji ruhusa tofauti. Uchezaji wa usemi unategemea sauti zilizosakinishwa.\n\nData\nMaandishi na maagizo ya sasa pekee ndiyo yanaenda kwa OpenAI kwa kuhaririwa au kutafsiri. Programu haihifadhi sauti au historia kwenye diski. Android Keystore hulinda data ya kuingia.\n\nSasisho\nProgramu hukagua GitHub kwa toleo jipya zaidi linapofunguliwa. Ukaguzi huu haujumuishi maandishi, sauti au data ya kuingia.\n\nUtambuzi wa usemi unatokana na toleo la Govorun 2 la 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 na Silero VAD. Leseni zimejumuishwa."</string>
+    <string name="choose_model" formatted="false">"Chagua mfano"</string>
+    <string name="saving" formatted="false">"Inahifadhi..."</string>
+    <string name="unfinished_login" formatted="false">"Kuingia hakujakamilika"</string>
+    <string name="new_account" formatted="false">"Ongeza akaunti nyingine"</string>
+    <string name="chatgpt_accounts" formatted="false">"Akaunti za ChatGPT"</string>
+    <string name="select_account" formatted="false">"Chagua akaunti"</string>
+    <string name="login_again" formatted="false">"Ingia tena"</string>
+    <string name="sign_out" formatted="false">"Ondoka"</string>
+    <string name="signing_out" formatted="false">"Inatoka..."</string>
+    <string name="signed_out" formatted="false">"Umeondoka."</string>
+    <string name="signed_out_local" formatted="false">"Umeondoka kwenye kifaa hiki. Angalia ufikiaji katika mipangilio ya ChatGPT."</string>
+    <string name="connecting" formatted="false">"Inaunganisha..."</string>
+    <string name="signing_in" formatted="false">"Inaingia kwenye ChatGPT..."</string>
+    <string name="checking_access" formatted="false">"Inakagua ufikiaji..."</string>
+    <string name="login_cancelled" formatted="false">"Kuingia kumeghairiwa. Tumia kivinjari cha mfumo kuingia."</string>
+    <string name="back" formatted="false">"Nyuma"</string>
+    <string name="no_mic" formatted="false">"Hakuna maikrofoni inayoauni 16 kHz iliyopatikana."</string>
+    <string name="mic_busy" formatted="false">"Maikrofoni ina shughuli nyingi au imezimwa."</string>
+    <string name="recording" formatted="false">"Kurekodi"</string>
+    <string name="recording_error" formatted="false">"Kurekodi kumesimamishwa bila kutarajiwa. Angalia kipaza sauti."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Hakuna hotuba iliyotambuliwa. Angalia ufikiaji wa maikrofoni na ujaribu tena."</string>
+    <string name="recognizing" formatted="false">"Kutambua hotuba"</string>
+    <string name="unclear" formatted="false">"Haikuweza kuelewa kifungu. Tafadhali rudia."</string>
+    <string name="record_failed" formatted="false">"Haikuweza kurekodi. Angalia ufikiaji wa maikrofoni na vikwazo vya usuli."</string>
+    <string name="recognize_failed" formatted="false">"Imeshindwa kutambua usemi. Angalia nafasi ya bure na uanze upya programu."</string>
+    <string name="editing_status" formatted="false">"Kuhariri"</string>
+    <string name="timeout" formatted="false">"Muda umekwisha."</string>
+    <string name="editor_changed" formatted="false">"Sehemu ya ingizo au kishale imebadilika. Imeghairiwa."</string>
+    <string name="dictation_cancelled" formatted="false">"Imeghairiwa."</string>
+    <string name="overlay_failed" formatted="false">"Haikuweza kuonyesha maikrofoni. Angalia mipangilio ya ufikivu."</string>
+    <string name="start_dictation" formatted="false">"Anza kuamuru. Shikilia ili usogeze."</string>
+    <string name="hold_cancel" formatted="false">"Shikilia ili kughairi."</string>
+    <string name="start" formatted="false">"Anza"</string>
+    <string name="finishing" formatted="false">"Kumaliza"</string>
+    <string name="deselect" formatted="false">"Futa uteuzi kabla ya kuamuru."</string>
+    <string name="mic_permission" formatted="false">"Ruhusu ufikiaji wa maikrofoni kwa Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Teua uga wa ingizo tena."</string>
+    <string name="starting" formatted="false">"Inaanza..."</string>
+    <string name="insert_original" formatted="false">"Ingiza bila kuhariri"</string>
+    <string name="insert_failed" formatted="false">"Programu haikukubali maandishi."</string>
+    <string name="test_dictation" formatted="false">"Mtihani wa kuamuru"</string>
+    <string name="tap_mic" formatted="false">"Gusa maikrofoni juu ya kibodi"</string>
+    <string name="timed_out" formatted="false">"Muda umekwisha. Jaribu tena."</string>
+    <string name="enter_text" formatted="false">"Andika maandishi"</string>
+    <string name="listen" formatted="false">"Sikiliza"</string>
+    <string name="swap" formatted="false">"Badilisha lugha"</string>
+    <string name="clear_both" formatted="false">"Futa misemo yote miwili"</string>
+    <string name="choose_language" formatted="false">"Chagua lugha"</string>
+    <string name="your_phrase" formatted="false">"Neno lako"</string>
+    <string name="their_phrase" formatted="false">"Maneno mengine ya mzungumzaji"</string>
+    <string name="stop" formatted="false">"Acha"</string>
+    <string name="abort" formatted="false">"Ghairi"</string>
+    <string name="speak_language" formatted="false">"Ongea"</string>
+    <string name="select_mic" formatted="false">"Chagua maikrofoni"</string>
+    <string name="login_translate" formatted="false">"Ingia ili kutafsiri"</string>
+    <string name="speaker_language" formatted="false">"Lugha ya mzungumzaji"</string>
+    <string name="enter_phrase" formatted="false">"Weka kifungu cha maneno"</string>
+    <string name="translate" formatted="false">"Tafsiri"</string>
+    <string name="recognizing_wait" formatted="false">"Inatambua hotuba..."</string>
+    <string name="record_interrupted" formatted="false">"Kurekodi kumekatizwa."</string>
+    <string name="preparing" formatted="false">"Inatayarisha..."</string>
+    <string name="no_recognizer" formatted="false">"Hakuna huduma ya utambuzi wa usemi. Andika maandishi badala yake."</string>
+    <string name="recognition" formatted="false">"Utambuzi wa hotuba"</string>
+    <string name="cloud_permission" formatted="false">"Utambuzi wa kifaa haupatikani. Android inaweza kutuma sauti kwa mtoa huduma wa hotuba. Ungependa kuruhusu kifungu hiki kwa kifungu kimoja?"</string>
+    <string name="allow" formatted="false">"Ruhusu"</string>
+    <string name="speak_now" formatted="false">"Zungumza sasa"</string>
+    <string name="listening" formatted="false">"Inarekodi..."</string>
+    <string name="try_again" formatted="false">"Haikuweza kuelewa kifungu. Jaribu tena."</string>
+    <string name="allow_mic" formatted="false">"Ruhusu ufikiaji wa maikrofoni."</string>
+    <string name="no_result" formatted="false">"Hotuba haitambuliki. Angalia pakiti ya lugha au charaza maandishi."</string>
+    <string name="repeat_phrase" formatted="false">"Rudia neno."</string>
+    <string name="type_instead" formatted="false">"Utambuzi wa usemi haupatikani. Andika maandishi badala yake."</string>
+    <string name="translating" formatted="false">"Inatafsiri..."</string>
+    <string name="tts_too_long" formatted="false">"Kifungu hiki cha maneno ni kirefu sana kusomeka kwa sauti."</string>
+    <string name="check_voices" formatted="false">"Angalia sauti zilizosakinishwa kwenye Android."</string>
+    <string name="login_success" formatted="false">"Majibu yamepokelewa. Rudi kwenye programu ili ukamilishe kuingia."</string>
+    <string name="login_failed" formatted="false">"Kuingia kumeshindwa. Rudi kwenye programu na ujaribu tena."</string>
+    <string name="login_timeout" formatted="false">"Muda wa kuingia umeisha. Jaribu tena."</string>
+    <string name="code_expired" formatted="false">"Msimbo wa kuingia umekwisha. Chagua akaunti na uingie tena."</string>
+    <string name="chatgpt_account" formatted="false">"Akaunti ya ChatGPT"</string>
+    <string name="no_plan" formatted="false">"Umeingia bila ufikiaji wa mpango. Ruhusu programu kutumia mpango wako wa ChatGPT."</string>
+    <string name="refresh_models" formatted="false">"Onyesha upya orodha ya mifano."</string>
+    <string name="connect_account" formatted="false">"Unganisha ChatGPT katika mipangilio ya programu."</string>
+    <string name="key_unavailable" formatted="false">"Ufunguo wa Android haupatikani. Fungua kifaa chako na ujaribu tena."</string>
+    <string name="save_failed" formatted="false">"Haikuweza kuhifadhi kuingia kwako kwenye kifaa hiki."</string>
+    <string name="invalid_response" formatted="false">"Haikuweza kuthibitisha jibu la OpenAI. Ingia tena."</string>
+    <string name="permission_denied" formatted="false">"Ruhusa haikutolewa. Ingia tena au utumie maagizo ya nje ya mtandao."</string>
+    <string name="no_models" formatted="false">"OpenAI haikurejesha miundo inayopatikana. Angalia ruhusa ili kutumia mpango wako."</string>
+    <string name="answer_long" formatted="false">"Jibu ni refu sana."</string>
+    <string name="refusal" formatted="false">"ChatGPT ilikataa ombi."</string>
+    <string name="answer_large" formatted="false">"Jibu ni kubwa mno."</string>
+    <string name="interrupted" formatted="false">"Uchakataji umekatizwa."</string>
+    <string name="invalid_text" formatted="false">"Jibu haliwezi kuingizwa."</string>
+    <string name="not_finished" formatted="false">"ChatGPT haikumaliza kuchakata."</string>
+    <string name="incomplete" formatted="false">"Muunganisho umepotea. Jibu ambalo halijakamilika halikuwekwa."</string>
+    <string name="reauthorize" formatted="false">"Ingia katika ChatGPT tena katika mipangilio ya programu."</string>
+    <string name="access_denied" formatted="false">"OpenAI imenyimwa ufikiaji. Angalia ruhusa, eneo na upatikanaji wa mpango."</string>
+    <string name="usage_limit" formatted="false">"Kikomo cha ChatGPT kimefikiwa. Fungua Matumizi na mipaka katika mipangilio."</string>
+    <string name="openai_error" formatted="false">"Hitilafu ya OpenAI"</string>
+    <string name="check_account" formatted="false">"Angalia kuingia kwako na muundo uliochaguliwa."</string>
+    <string name="network_timeout" formatted="false">"Muda umekwisha. Angalia muunganisho wako wa mtandao."</string>
+    <string name="no_connection" formatted="false">"Haikuweza kufikia OpenAI. Angalia muunganisho wako wa mtandao."</string>
+    <string name="verify_failed" formatted="false">"Haikuweza kuthibitisha jibu. Angalia tarehe na saa na uingie tena."</string>
+    <string name="large_response" formatted="false">"Jibu la OpenAI ni kubwa mno."</string>
+    <string name="app_language" formatted="false">"Lugha ya programu"</string>
+    <string name="original_style" formatted="false">"Kama ilivyosemwa"</string>
+    <string name="friendly" formatted="false">"Kirafiki"</string>
+    <string name="business" formatted="false">"Mtaalamu"</string>
+    <string name="technical" formatted="false">"Kiufundi"</string>
+    <string name="brief" formatted="false">"Kwa ufupi"</string>
+    <string name="gen_z" formatted="false">"Gen Z misimu"</string>
+    <string name="no_swearing" formatted="false">"Hakuna lugha chafu"</string>
+    <string name="swearing" formatted="false">"Pamoja na lugha chafu"</string>
+    <string name="why" formatted="false">"Huduma hii inaonyesha maikrofoni juu ya kibodi na kuingiza maandishi kwenye sehemu iliyochaguliwa. Gusa ili kurekodi. Wakati uhariri umewashwa, maandishi huenda kwa ChatGPT. Programu haitumi ujumbe."</string>
+</resources>

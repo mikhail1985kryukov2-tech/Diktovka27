@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Updates"</string>
+    <string name="update_failed" formatted="false">"Kan GitHub niet bereiken. Probeer het later opnieuw."</string>
+    <string name="up_to_date" formatted="false">"Up-to-date. Geïnstalleerde versie"</string>
+    <string name="new_version" formatted="false">"Nieuwe versie beschikbaar"</string>
+    <string name="release_intro" formatted="false">"Hiermee wordt de release op GitHub geopend. Installeer de APK over de huidige versie om uw gegevens te behouden."</string>
+    <string name="open_github" formatted="false">"Open GitHub"</string>
+    <string name="later" formatted="false">"Later"</string>
+    <string name="hide_version" formatted="false">"Verbergen tot de volgende versie"</string>
+    <string name="update_now" formatted="false">"Update op GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android-opslag is niet beschikbaar. Ontgrendel je telefoon en probeer het opnieuw."</string>
+    <string name="account_connected" formatted="false">"Account verbonden"</string>
+    <string name="usage_note" formatted="false">"Voor het bewerken en vertalen van tekst maakt u gebruik van uw ChatGPT-abonnementsbedrag of beschikbare tegoeden."</string>
+    <string name="done" formatted="false">"Klaar"</string>
+    <string name="limits" formatted="false">"Grenzen"</string>
+    <string name="settings" formatted="false">"Instellingen"</string>
+    <string name="complete_login" formatted="false">"Voltooi het inloggen via uw browser binnen vijf minuten."</string>
+    <string name="cancel_login" formatted="false">"Annuleer het inloggen"</string>
+    <string name="dictation" formatted="false">"Dicteren"</string>
+    <string name="conversation" formatted="false">"Gesprek"</string>
+    <string name="full_required" formatted="false">"Volledige versie vereist"</string>
+    <string name="missing_model" formatted="false">"Voor deze kleine update zijn bestaande spraakbestanden vereist. Installeer de volledige APK van dezelfde of een nieuwere versie zonder de app te verwijderen."</string>
+    <string name="open_releases" formatted="false">"Bekijk releases"</string>
+    <string name="preparing_model" formatted="false">"Spraakherkenning voorbereiden…"</string>
+    <string name="model_failed" formatted="false">"Kan het spraakmodel niet installeren"</string>
+    <string name="model_space" formatted="false">"Om het model uit te pakken, hebt u 250 MB vrije ruimte nodig."</string>
+    <string name="retry" formatted="false">"Probeer het opnieuw"</string>
+    <string name="mic_access" formatted="false">"Microfoontoegang"</string>
+    <string name="mic_note" formatted="false">"De opname start wanneer u op de microfoon tikt."</string>
+    <string name="grant_access" formatted="false">"Toegang toestaan"</string>
+    <string name="voice_input" formatted="false">"Spraakinvoer"</string>
+    <string name="enable_note" formatted="false">"Schakel Diktovka 27 in in de toegankelijkheidsinstellingen van Android. De microfoon verschijnt boven het toetsenbord."</string>
+    <string name="enable_service" formatted="false">"Dienst inschakelen"</string>
+    <string name="android_setup" formatted="false">"Android-installatie"</string>
+    <string name="editing" formatted="false">"Tekst bewerken"</string>
+    <string name="editing_note" formatted="false">"ChatGPT ontvangt de tekst om te bewerken. Audio blijft op je telefoon staan."</string>
+    <string name="sign_in" formatted="false">"Meld u aan bij ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Offline dicteren"</string>
+    <string name="ready" formatted="false">"Klaar"</string>
+    <string name="try_dictation" formatted="false">"Probeer dicteren"</string>
+    <string name="no_edit" formatted="false">"Geen bewerking"</string>
+    <string name="with_chatgpt" formatted="false">"Met ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Bewerken met ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT ontvangt de herkende tekst om te bewerken. Audio blijft op je telefoon staan."</string>
+    <string name="login" formatted="false">"Log in"</string>
+    <string name="cancel" formatted="false">"Annuleer"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT-stijl"</string>
+    <string name="style" formatted="false">"Stijl"</string>
+    <string name="message_style" formatted="false">"Berichtstijl"</string>
+    <string name="vocabulary" formatted="false">"Woordkeuze"</string>
+    <string name="stop_recording" formatted="false">"Stop met opnemen"</string>
+    <string name="pause_short" formatted="false">"1,5 sec pauze"</string>
+    <string name="pause_long" formatted="false">"3 seconden pauze"</string>
+    <string name="manual" formatted="false">"Handmatig"</string>
+    <string name="close" formatted="false">"Sluiten"</string>
+    <string name="switch_sound" formatted="false">"Geluid wisselen"</string>
+    <string name="accounts" formatted="false">"Rekeningen"</string>
+    <string name="model" formatted="false">"Model"</string>
+    <string name="choose" formatted="false">"Kies"</string>
+    <string name="loading_models" formatted="false">"Modellen laden…"</string>
+    <string name="usage" formatted="false">"Gebruik en limieten"</string>
+    <string name="test_style" formatted="false">"Test stijl en verbinding"</string>
+    <string name="how_to" formatted="false">"Hoe te gebruiken"</string>
+    <string name="check_now" formatted="false">"Controleer"</string>
+    <string name="checking_updates" formatted="false">"Controleren op updates…"</string>
+    <string name="about" formatted="false">"Over"</string>
+    <string name="style_words" formatted="false">"Stijl en woordkeuze"</string>
+    <string name="test_cost" formatted="false">"Alleen dit voorbeeld wordt naar ChatGPT verzonden. Hierbij wordt één verzoek uit uw abonnement gebruikt."</string>
+    <string name="working_sample" formatted="false">"Het voorbeeld bewerken..."</string>
+    <string name="manual_settings" formatted="false">"Instellingen handmatig openen."</string>
+    <string name="instructions" formatted="false">"Dicteren\nTik op de microfoon boven het toetsenbord. Tik nogmaals om te stoppen of houd vast om te annuleren. Een opname kan maximaal 30 seconden duren.\n\nHoud de microfoon vast voordat u gaat opnemen om deze naar de andere kant te verplaatsen.\n\nBewerken\nAls de verbinding wegvalt, heb je 15 seconden om de originele tekst in te voegen. Controleer namen en nummers voordat u verzendt.\n\nGesprek\nKies twee talen. Tik met de microfoon aan de zijkant van de spreker. Voor vertaling is ChatGPT vereist."</string>
+    <string name="setup_text" formatted="false">"Schakel Diktovka 27 in in de toegankelijkheidsinstellingen van Android. Behoud uw huidige toetsenbord.\n\nAls Android de toegang beperkt, opent u het app-infoscherm. Beperkte instellingen toestaan ​​kan verschijnen in het menu rechtsboven. Verleen alleen toegang aan apps die u vertrouwt.\n\nAls de microfoon verdwijnt nadat u de telefoon hebt vergrendeld, controleer dan het automatisch opstarten, de achtergrondactiviteit en de batterij-instellingen."</string>
+    <string name="app_info" formatted="false">"App-info"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Spraakinvoer en spraakvertaling.\n\nDicteren\nRussische spraak wordt herkend op uw apparaat. De app controleert één teken aan weerszijden van de cursor op spatiëring. Het verzendt uw gespreksgeschiedenis niet.\n\nGesprek\nAndroid herkent andere talen. Voor online spraakherkenning is aparte toestemming vereist. Het afspelen van spraak is afhankelijk van de geïnstalleerde stemmen.\n\nGegevens\nAlleen de huidige tekst en instructies gaan naar OpenAI voor bewerking of vertaling. De app slaat geen audio of geschiedenis op schijf op. Android Keystore beschermt inloggegevens.\n\nUpdates\nDe app controleert GitHub op de nieuwste release wanneer deze wordt geopend. Deze controles omvatten geen tekst-, audio- of inloggegevens.\n\nSpraakherkenning is gebaseerd op Govorun 2 versie 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 en Silero VAD. Licenties zijn inbegrepen."</string>
+    <string name="choose_model" formatted="false">"Kies een model"</string>
+    <string name="saving" formatted="false">"Opslaan…"</string>
+    <string name="unfinished_login" formatted="false">"Inloggen onvolledig"</string>
+    <string name="new_account" formatted="false">"Voeg nog een account toe"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT-accounts"</string>
+    <string name="select_account" formatted="false">"Selecteer rekening"</string>
+    <string name="login_again" formatted="false">"Meld u opnieuw aan"</string>
+    <string name="sign_out" formatted="false">"Meld u af"</string>
+    <string name="signing_out" formatted="false">"Afmelden…"</string>
+    <string name="signed_out" formatted="false">"Uitgelogd."</string>
+    <string name="signed_out_local" formatted="false">"Uitgelogd op dit apparaat. Controleer de toegang in ChatGPT-instellingen."</string>
+    <string name="connecting" formatted="false">"Verbinden…"</string>
+    <string name="signing_in" formatted="false">"Aanmelden bij ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Toegang controleren…"</string>
+    <string name="login_cancelled" formatted="false">"Inloggen geannuleerd. Gebruik een systeembrowser om in te loggen."</string>
+    <string name="back" formatted="false">"Terug"</string>
+    <string name="no_mic" formatted="false">"Er is geen microfoon gevonden die 16 kHz ondersteunt."</string>
+    <string name="mic_busy" formatted="false">"De microfoon is bezet of uitgeschakeld."</string>
+    <string name="recording" formatted="false">"Opname"</string>
+    <string name="recording_error" formatted="false">"De opname is onverwacht gestopt. Controleer de microfoon."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Geen spraak gedetecteerd. Controleer de toegang tot de microfoon en probeer het opnieuw."</string>
+    <string name="recognizing" formatted="false">"Spraak herkennen"</string>
+    <string name="unclear" formatted="false">"Kon de zin niet begrijpen. Herhaal het alstublieft."</string>
+    <string name="record_failed" formatted="false">"Kan niet opnemen. Controleer microfoontoegang en achtergrondbeperkingen."</string>
+    <string name="recognize_failed" formatted="false">"Spraakherkenning mislukt. Controleer de vrije ruimte en start de app opnieuw."</string>
+    <string name="editing_status" formatted="false">"Bewerken"</string>
+    <string name="timeout" formatted="false">"Time-out."</string>
+    <string name="editor_changed" formatted="false">"Het invoerveld of de cursor is gewijzigd. Dicteren geannuleerd."</string>
+    <string name="dictation_cancelled" formatted="false">"Dicteren geannuleerd."</string>
+    <string name="overlay_failed" formatted="false">"Kon de microfoon niet tonen. Controleer de toegankelijkheidsinstellingen."</string>
+    <string name="start_dictation" formatted="false">"Begin met dicteren. Houd ingedrukt om te bewegen."</string>
+    <string name="hold_cancel" formatted="false">"Houd ingedrukt om te annuleren."</string>
+    <string name="start" formatted="false">"Begin"</string>
+    <string name="finishing" formatted="false">"Afwerking"</string>
+    <string name="deselect" formatted="false">"Wis de selectie voordat u gaat dicteren."</string>
+    <string name="mic_permission" formatted="false">"Sta microfoontoegang toe voor Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Selecteer het invoerveld opnieuw."</string>
+    <string name="starting" formatted="false">"Beginnen…"</string>
+    <string name="insert_original" formatted="false">"Invoegen zonder bewerken"</string>
+    <string name="insert_failed" formatted="false">"De app accepteerde de tekst niet."</string>
+    <string name="test_dictation" formatted="false">"Dictee-test"</string>
+    <string name="tap_mic" formatted="false">"Tik op de microfoon boven het toetsenbord"</string>
+    <string name="timed_out" formatted="false">"Time-out. Probeer het opnieuw."</string>
+    <string name="enter_text" formatted="false">"Typ tekst"</string>
+    <string name="listen" formatted="false">"Luister"</string>
+    <string name="swap" formatted="false">"Wissel talen"</string>
+    <string name="clear_both" formatted="false">"Wis beide zinnen"</string>
+    <string name="choose_language" formatted="false">"Kies taal"</string>
+    <string name="your_phrase" formatted="false">"Jouw zin"</string>
+    <string name="their_phrase" formatted="false">"De zin van een andere spreker"</string>
+    <string name="stop" formatted="false">"Stop"</string>
+    <string name="abort" formatted="false">"Annuleer"</string>
+    <string name="speak_language" formatted="false">"Spreek"</string>
+    <string name="select_mic" formatted="false">"Kies een microfoon"</string>
+    <string name="login_translate" formatted="false">"Log in om te vertalen"</string>
+    <string name="speaker_language" formatted="false">"De taal van de spreker"</string>
+    <string name="enter_phrase" formatted="false">"Voer een zin in"</string>
+    <string name="translate" formatted="false">"Vertalen"</string>
+    <string name="recognizing_wait" formatted="false">"Spraak herkennen..."</string>
+    <string name="record_interrupted" formatted="false">"Opname onderbroken."</string>
+    <string name="preparing" formatted="false">"Voorbereiden…"</string>
+    <string name="no_recognizer" formatted="false">"Geen spraakherkenningsservice. Typ in plaats daarvan de tekst."</string>
+    <string name="recognition" formatted="false">"Spraakherkenning"</string>
+    <string name="cloud_permission" formatted="false">"Herkenning op het apparaat is niet beschikbaar. Android kan audio naar de spraakserviceprovider sturen. Sta je dit toe voor één zin?"</string>
+    <string name="allow" formatted="false">"Toestaan"</string>
+    <string name="speak_now" formatted="false">"Spreek nu"</string>
+    <string name="listening" formatted="false">"Opnemen…"</string>
+    <string name="try_again" formatted="false">"Kon de zin niet begrijpen. Probeer het opnieuw."</string>
+    <string name="allow_mic" formatted="false">"Sta microfoontoegang toe."</string>
+    <string name="no_result" formatted="false">"Spraak wordt niet herkend. Controleer het taalpakket of typ de tekst."</string>
+    <string name="repeat_phrase" formatted="false">"Herhaal de zin."</string>
+    <string name="type_instead" formatted="false">"Spraakherkenning niet beschikbaar. Typ in plaats daarvan de tekst."</string>
+    <string name="translating" formatted="false">"Vertalen…"</string>
+    <string name="tts_too_long" formatted="false">"Deze zin is te lang om voor te lezen."</string>
+    <string name="check_voices" formatted="false">"Controleer de stemmen die op Android zijn geïnstalleerd."</string>
+    <string name="login_success" formatted="false">"Reactie ontvangen. Keer terug naar de app om het inloggen te voltooien."</string>
+    <string name="login_failed" formatted="false">"Inloggen is mislukt. Ga terug naar de app en probeer het opnieuw."</string>
+    <string name="login_timeout" formatted="false">"Er is een time-out opgetreden bij het inloggen. Probeer het opnieuw."</string>
+    <string name="code_expired" formatted="false">"De inlogcode is verlopen. Kies een account en log opnieuw in."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT-account"</string>
+    <string name="no_plan" formatted="false">"Ingelogd zonder abonnementstoegang. Sta de app toe uw ChatGPT-abonnement te gebruiken."</string>
+    <string name="refresh_models" formatted="false">"Vernieuw de lijst met modellen."</string>
+    <string name="connect_account" formatted="false">"Verbind ChatGPT in de app-instellingen."</string>
+    <string name="key_unavailable" formatted="false">"Android-sleutel niet beschikbaar. Ontgrendel uw apparaat en probeer het opnieuw."</string>
+    <string name="save_failed" formatted="false">"Kan uw aanmelding op dit apparaat niet opslaan."</string>
+    <string name="invalid_response" formatted="false">"Kan het OpenAI-antwoord niet verifiëren. Meld u opnieuw aan."</string>
+    <string name="permission_denied" formatted="false">"Er werd geen toestemming verleend. Meld u opnieuw aan of gebruik offline dicteren."</string>
+    <string name="no_models" formatted="false">"OpenAI heeft geen beschikbare modellen geretourneerd. Controleer de toestemming om uw abonnement te gebruiken."</string>
+    <string name="answer_long" formatted="false">"Reactie te lang."</string>
+    <string name="refusal" formatted="false">"ChatGPT heeft het verzoek afgewezen."</string>
+    <string name="answer_large" formatted="false">"Reactie te groot."</string>
+    <string name="interrupted" formatted="false">"Verwerking onderbroken."</string>
+    <string name="invalid_text" formatted="false">"Het antwoord kan niet worden ingevoegd."</string>
+    <string name="not_finished" formatted="false">"ChatGPT heeft de verwerking niet voltooid."</string>
+    <string name="incomplete" formatted="false">"Verbinding verbroken. Het onvolledige antwoord is niet ingevoegd."</string>
+    <string name="reauthorize" formatted="false">"Meld u opnieuw aan bij ChatGPT in de app-instellingen."</string>
+    <string name="access_denied" formatted="false">"OpenAI heeft toegang geweigerd. Controleer machtigingen, regio en beschikbaarheid van plannen."</string>
+    <string name="usage_limit" formatted="false">"ChatGPT-limiet bereikt. Open Gebruik en limieten in instellingen."</string>
+    <string name="openai_error" formatted="false">"OpenAI-fout"</string>
+    <string name="check_account" formatted="false">"Controleer uw aanmelding en het geselecteerde model."</string>
+    <string name="network_timeout" formatted="false">"Time-out. Controleer uw internetverbinding."</string>
+    <string name="no_connection" formatted="false">"Kon OpenAI niet bereiken. Controleer uw internetverbinding."</string>
+    <string name="verify_failed" formatted="false">"Kan het antwoord niet verifiëren. Controleer de datum en tijd en log opnieuw in."</string>
+    <string name="large_response" formatted="false">"OpenAI-reactie te groot."</string>
+    <string name="app_language" formatted="false">"App-taal"</string>
+    <string name="original_style" formatted="false">"Zoals gesproken"</string>
+    <string name="friendly" formatted="false">"Vriendelijk"</string>
+    <string name="business" formatted="false">"Professioneel"</string>
+    <string name="technical" formatted="false">"Technisch"</string>
+    <string name="brief" formatted="false">"Beknopt"</string>
+    <string name="gen_z" formatted="false">"Gen Z-jargon"</string>
+    <string name="no_swearing" formatted="false">"Geen godslastering"</string>
+    <string name="swearing" formatted="false">"Met godslastering"</string>
+    <string name="why" formatted="false">"Deze service toont een microfoon boven het toetsenbord en voegt tekst in het geselecteerde veld in. Tik om op te nemen. Wanneer bewerken is ingeschakeld, gaat de tekst naar ChatGPT. De app verzendt geen berichten."</string>
+</resources>

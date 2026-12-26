@@ -1,5 +1,7 @@
 package dev.diktovka27;
 
+import static dev.diktovka27.Ui.t;
+
 import android.app.*;
 import android.content.*;
 import android.content.pm.*;
@@ -21,6 +23,60 @@ public final class Home extends Page {
     private static volatile Login pending;
     private static volatile String busy="",notice="";
     private static volatile boolean preparing;
+    private static boolean checking,manualCheck;
+    private String installed;
+    private String updateTag(){
+        String tag=prefs.getString("releaseTag","");
+        return Releases.newer(tag,installed)?tag:"";
+    }
+    private void checkUpdates(boolean manual){
+        if(manual)manualCheck=true;
+        if(checking)return;
+        long now=System.currentTimeMillis();
+        if(!manual&&!Releases.due(now,prefs.getLong("nextReleaseCheck",0)))return;
+        checking=true;
+        SharedPreferences store=prefs;
+        Engine.remote.execute(()->{
+            String tag=null;
+            try{tag=Releases.fetch();}catch(Exception ignored){}
+            SharedPreferences.Editor editor=store.edit();
+            if(tag!=null)editor.putString("releaseTag",tag);
+            editor.putLong("nextReleaseCheck",System.currentTimeMillis()+(tag==null?Releases.RETRY:Releases.INTERVAL)).apply();
+            boolean failed=tag==null;
+            Engine.ui.post(()->{
+                checking=false;
+                boolean requested=manualCheck;manualCheck=false;
+                Home h=active.get();
+                if(h==null||!h.foreground)return;
+                String available=h.updateTag();
+                if(busy.isEmpty()&&(h.settings||h.tab==0))h.draw();
+                if(requested){
+                    if(failed)h.message(t(R.string.updates),t(R.string.update_failed));
+                    else if(available.isEmpty())h.message(t(R.string.updates),t(R.string.up_to_date)+" "+h.installed+".");
+                    else h.releaseDialog(available);
+                }
+            });
+        });
+    }
+    private void releaseDialog(String tag){
+        new AlertDialog.Builder(this).setTitle(t(R.string.new_version)+" "+Releases.version(tag))
+            .setMessage(t(R.string.release_intro))
+            .setPositiveButton(t(R.string.open_github),(d,w)->open(new Intent(Intent.ACTION_VIEW,Uri.parse(Releases.page(tag)))))
+            .setNegativeButton(t(R.string.later),null).show();
+    }
+    private void updateBanner(){
+        String tag=updateTag();
+        if(tag.isEmpty()||tag.equals(prefs.getString("laterTag","")))return;
+        LinearLayout banner=card(Glass.FROST);
+        LinearLayout top=row(banner,0);
+        TextView title=label(top,t(R.string.new_version)+" "+Releases.version(tag),18,NAVY,true,0);
+        title.setLayoutParams(weight());title.setAccessibilityHeading(true);
+        icon(top,R.drawable.clear,t(R.string.hide_version),false,()->{
+            prefs.edit().putString("laterTag",tag).apply();draw();
+        });
+        button(banner,t(R.string.update_now),Glass.BLUE,WHITE,
+            ()->open(new Intent(Intent.ACTION_VIEW,Uri.parse(Releases.page(tag)))));
+    }
     private static volatile int refresh;
     private SharedPreferences prefs;
     private Vault vault;
@@ -41,13 +97,15 @@ public final class Home extends Page {
     @Override protected void onCreate(Bundle b){
         super.onCreate(b);
         prefs=getSharedPreferences("prefs",MODE_PRIVATE);
+        try{installed=getPackageManager().getPackageInfo(getPackageName(),0).versionName;}
+        catch(PackageManager.NameNotFoundException impossible){throw new IllegalStateException(impossible);}
         if(b!=null){tab=b.getInt("tab",0);settings=b.getBoolean("settings");}
         conversation=new Conversation(this,prefs);
-        header("Диктовка 27",null,null);
+        header(t(R.string.app_name),null,null);
         prepare();
     }
     private void prepare(){
-        if(!preparing&&!GigaAmModel.INSTANCE.isInstalled(this)){
+        if(!preparing&&!GigaAmModel.INSTANCE.isInstalled(this)&&GigaAmModel.INSTANCE.isBundled(this)){
             preparing=true;
             Engine.prepare(getApplicationContext(),()->{preparing=false;update();});
         }
@@ -56,7 +114,7 @@ public final class Home extends Page {
         super.onSaveInstanceState(b);b.putInt("tab",tab);b.putBoolean("settings",settings);
     }
     @Override protected void onResume(){
-        super.onResume();foreground=true;active=new WeakReference<>(this);load();
+        super.onResume();foreground=true;active=new WeakReference<>(this);load();checkUpdates(false);
     }
     @Override protected void onPause(){
         foreground=false;conversation.pause();super.onPause();
@@ -82,16 +140,16 @@ public final class Home extends Page {
                     if(foreground && request==refresh){vault=next;draw();welcome();}
                 });
             }catch(Exception e){
-                runOnUiThread(()->{if(foreground && request==refresh){vault=null;notice="Хранилище Android недоступно. Разблокируйте телефон и повторите попытку.";draw();}});
+                runOnUiThread(()->{if(foreground && request==refresh){vault=null;notice=t(R.string.storage_locked);draw();}});
             }
         });
     }
     private void welcome(){
         if(vault==null||!Vault.signed(vault.selected())||prefs.getBoolean("welcomed",false))return;
         prefs.edit().putBoolean("welcomed",true).apply();
-        new AlertDialog.Builder(this).setTitle("Аккаунт подключён")
-            .setMessage("Правка и перевод текста расходуют лимит вашего плана ChatGPT или доступные кредиты.")
-            .setPositiveButton("Готово",null).setNeutralButton("Лимиты",(d,w)->usage()).show();
+        new AlertDialog.Builder(this).setTitle(t(R.string.account_connected))
+            .setMessage(t(R.string.usage_note))
+            .setPositiveButton(t(R.string.done),null).setNeutralButton(t(R.string.limits),(d,w)->usage()).show();
     }
     boolean mic(){return checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)==PackageManager.PERMISSION_GRANTED;}
     private void draw(){
@@ -106,17 +164,18 @@ public final class Home extends Page {
             else getOnBackInvokedDispatcher().unregisterOnBackInvokedCallback(back);
             backEnabled=wantsBack;
         }
-        if(settings)header("Настройки",()->navigate(false,tab),null);
-        else header("Диктовка 27",null,()->navigate(true,tab));
+        if(settings)header(t(R.string.settings),()->navigate(false,tab),null);
+        else header(t(R.string.app_name),null,()->navigate(true,tab));
         if(!busy.isEmpty()){
             LinearLayout panel=card(Glass.ICE);h(panel,busy);
             if(pending!=null){
-                desc(panel,"Завершите вход в браузере в течение пяти минут.");
-                button(panel,"Отменить вход",Glass.FROST,NAVY,()->{Login l=pending;if(l!=null)l.cancel();});
+                desc(panel,t(R.string.complete_login));
+                button(panel,t(R.string.cancel_login),Glass.FROST,NAVY,()->{Login l=pending;if(l!=null)l.cancel();});
             }
             return;
         }
-        if(!settings)choices(body,new String[]{"Диктовка","Разговор"},tab,true,i->navigate(false,i));
+        if(!settings)choices(body,new String[]{t(R.string.dictation),t(R.string.conversation)},tab,true,i->navigate(false,i));
+        if(!settings&&tab==0)updateBanner();
         if(!notice.isEmpty()){
             LinearLayout n=card(Glass.FROST);
             label(n,notice,16,NAVY,false,0).setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
@@ -127,53 +186,58 @@ public final class Home extends Page {
         }else{
             if(!init){
                 LinearLayout a=card(Glass.ICE);
-                h(a,preparing?"Подготовка распознавания…":"Не удалось установить модель");
-                if(!preparing){
-                    desc(a,"Для установки требуется 250 МБ свободного места.");
-                    button(a,"Повторить",Glass.BLUE,WHITE,()->{prepare();draw();});
+                if(!GigaAmModel.INSTANCE.isBundled(this)){
+                    h(a,t(R.string.full_required));
+                    desc(a,t(R.string.missing_model));
+                    button(a,t(R.string.open_releases),Glass.BLUE,WHITE,
+                        ()->open(new Intent(Intent.ACTION_VIEW,Uri.parse(Releases.LATEST))));
+                }else if(preparing){
+                    h(a,t(R.string.preparing_model));
+                }else{
+                    h(a,t(R.string.model_failed));
+                    desc(a,t(R.string.model_space));
+                    button(a,t(R.string.retry),Glass.BLUE,WHITE,()->{prepare();draw();});
                 }
             }else if(!mic()){
-                LinearLayout a=card(Glass.ICE);h(a,"Доступ к микрофону");
-                desc(a,"Запись начинается при нажатии на микрофон.");
-                button(a,"Разрешить доступ",Glass.BLUE,WHITE,this::requestMic);
+                LinearLayout a=card(Glass.ICE);h(a,t(R.string.mic_access));
+                desc(a,t(R.string.mic_note));
+                button(a,t(R.string.grant_access),Glass.BLUE,WHITE,this::requestMic);
             }else if(!Dictation.connected){
-                LinearLayout a=card(Glass.ICE);h(a,"Голосовой ввод");
-                desc(a,"Включите «Диктовку 27» в специальных возможностях Android. Микрофон появится над клавиатурой.");
-                button(a,"Включить службу",Glass.BLUE,WHITE,this::accessibility);
-                button(a,"Настройка на vivo",Glass.FROST,TEAL,this::help);
+                LinearLayout a=card(Glass.ICE);h(a,t(R.string.voice_input));
+                desc(a,t(R.string.enable_note));
+                button(a,t(R.string.enable_service),Glass.BLUE,WHITE,this::accessibility);
+                button(a,t(R.string.android_setup),Glass.FROST,TEAL,this::help);
             }else if(!signed&&!offline){
                 LinearLayout a=card(Glass.ICE);
-                h(a,"Обработка текста");
-                desc(a,"Для правки в ChatGPT передаётся текст. Аудио остаётся на телефоне.");
-                button(a,"Войти в ChatGPT",Glass.BLUE,WHITE,()->signIn(saved()));
-                button(a,"Диктовать без сети",Glass.FROST,TEAL,()->mode(true));
+                h(a,t(R.string.editing));
+                desc(a,t(R.string.editing_note));
+                button(a,t(R.string.sign_in),Glass.BLUE,WHITE,()->signIn(saved()));
+                button(a,t(R.string.dictate_offline),Glass.FROST,TEAL,()->mode(true));
             }else{
                 LinearLayout main=card(Glass.ICE);
                 LinearLayout ready=row(main,0);
-                TextView status=label(ready,"Готово к работе",19,NAVY,true,0);
-                status.setCompoundDrawables(glyph(R.drawable.wave,24,0xff00755e),null,null,null);
+                TextView status=label(ready,t(R.string.ready),19,NAVY,true,0);
+                status.setCompoundDrawablesRelative(glyph(R.drawable.wave,24,0xff00755e),null,null,null);
                 status.setCompoundDrawablePadding(dp(9));
-                button(main,"Проверить диктовку",Glass.BLUE,WHITE,this::demo);
+                button(main,t(R.string.try_dictation),Glass.BLUE,WHITE,this::demo);
                 LinearLayout form=card(Glass.ICE);
-                h(form,"Обработка текста");
-                choices(form,new String[]{"Без правки","С ChatGPT"},offline?0:1,false,i->{
+                h(form,t(R.string.editing));
+                choices(form,new String[]{t(R.string.no_edit),t(R.string.with_chatgpt)},offline?0:1,false,i->{
                     if(i==1&&!signed){
-                        new AlertDialog.Builder(this).setTitle("Правка в ChatGPT")
-                            .setMessage("Для правки в ChatGPT передаётся распознанный текст. Аудио остаётся на телефоне.")
-                            .setPositiveButton("Войти",(d,w)->signIn(saved(),true)).setNegativeButton("Отмена",null).show();
+                        new AlertDialog.Builder(this).setTitle(t(R.string.edit_chatgpt))
+                            .setMessage(t(R.string.edit_permission))
+                            .setPositiveButton(t(R.string.login),(d,w)->signIn(saved(),true)).setNegativeButton(t(R.string.cancel),null).show();
                     }else mode(i==0);
                 });
-                {
-                    action(form,offline?"Стиль в ChatGPT":"Стиль",Options.STYLES[Options.style(prefs.getInt("style",0))],
-                        ()->choose("Стиль сообщения","style",Options.STYLES));
-                    line(form);
-                    action(form,"Лексика",Options.WORDS[Options.words(prefs.getInt("words",0))],
-                        ()->choose("Лексика","words",Options.WORDS));
-                    line(form);
-                }
+                action(form,offline?t(R.string.chatgpt_style):t(R.string.style),Ui.styles()[Options.style(prefs.getInt("style",0))],
+                    ()->choose(t(R.string.message_style),"style",Ui.styles()));
+                line(form);
+                action(form,t(R.string.vocabulary),Ui.words()[Options.words(prefs.getInt("words",0))],
+                    ()->choose(t(R.string.vocabulary),"words",Ui.words()));
+                line(form);
                 int pause=prefs.getInt("pause",1500);
-                label(form,"Остановка записи",17,NAVY,true,14);
-                choices(form,new String[]{"Пауза 1,5 с","Пауза 3 с","Вручную"},pause==0?2:pause==3000?1:0,false,i->{
+                label(form,t(R.string.stop_recording),17,NAVY,true,14);
+                choices(form,new String[]{t(R.string.pause_short),t(R.string.pause_long),t(R.string.manual)},pause==0?2:pause==3000?1:0,false,i->{
                     prefs.edit().putInt("pause",new int[]{1500,3000,0}[i]).apply();draw();
                 });
             }
@@ -190,7 +254,7 @@ public final class Home extends Page {
         list.setBackground(glass(Glass.FROST,29));sheet.addView(list);
         LinearLayout top=row(list,0);
         label(top,caption,20,NAVY,true,0).setLayoutParams(weight());
-        icon(top,R.drawable.clear,"Закрыть",false,d::dismiss);
+        icon(top,R.drawable.clear,t(R.string.close),false,d::dismiss);
         for(int i=0;i<labels.length;i++){
             int next=i;
             Button b=button(list,labels[i],i==index?Glass.BLUE:Glass.ICE,i==index?WHITE:NAVY,()->{
@@ -210,38 +274,69 @@ public final class Home extends Page {
         WindowManager.LayoutParams a=w.getAttributes();a.y=dp(12);w.setAttributes(a);
         d.setCanceledOnTouchOutside(true);d.show();
     }
+    private void chooseLanguage(){
+        LocaleManager manager=getSystemService(LocaleManager.class);
+        Locale current=Ui.locale();
+        LocaleList supported=Ui.supported(this);
+        String[] labels=new String[supported.size()];
+        int activeLanguage=-1;
+        for(int i=0;i<supported.size();i++){
+            Locale l=supported.get(i);
+            labels[i]=Ui.pair(Ui.nativeName(l),l.getDisplayLanguage(current));
+            if(current.getLanguage().equals(l.getLanguage()))activeLanguage=i;
+        }
+        new AlertDialog.Builder(this).setTitle(t(R.string.app_language))
+            .setSingleChoiceItems(labels,activeLanguage,(dialog,which)->{
+                dialog.dismiss();
+                Locale selected=supported.get(which);
+                if(!current.getLanguage().equals(selected.getLanguage())){
+                    notice="";
+                    manager.setApplicationLocales(new LocaleList(selected));
+                }
+            }).setNegativeButton(t(R.string.cancel),null).show();
+    }
     private void preferences(JSONObject user,boolean signed){
         LinearLayout app=card(Glass.ICE);
+        action(app,t(R.string.app_language),Ui.nativeName(Ui.locale()),this::chooseLanguage);
+        line(app);
         boolean audio=prefs.getBoolean("sound",true);
         Switch sound=new Switch(this);
-        sound.setText("Звук переключения");sound.setTextColor(NAVY);sound.setTextSize(16);sound.setMinHeight(dp(48));
+        sound.setText(t(R.string.switch_sound));sound.setTextColor(NAVY);sound.setTextSize(16);sound.setMinHeight(dp(48));
         sound.setSwitchPadding(dp(10));sound.setChecked(audio);sound.setSoundEffectsEnabled(false);
         sound.setOnCheckedChangeListener((v,on)->{prefs.edit().putBoolean("sound",on).apply();if(on)feedback.tap();});
         app.addView(sound,box(0));
         LinearLayout account=card(Glass.ICE);h(account,"ChatGPT");
         if(signed){
-            action(account,"Аккаунты","",this::accounts);line(account);
+            action(account,t(R.string.accounts),"",this::accounts);line(account);
             String model=selectedName(user);
-            action(account,"Модель",model.isEmpty()?"Выбрать":model,
-                ()->task("Загрузка моделей…",()->{Account.catalog(getApplicationContext());return "";},true));
-            line(account);action(account,"Расход и лимиты","",this::usage);line(account);
-            action(account,"Проверить подключение","",this::testConnection);
+            action(account,t(R.string.model),model.isEmpty()?t(R.string.choose):model,
+                ()->task(t(R.string.loading_models),()->{Account.catalog(getApplicationContext());return "";},true));
+            line(account);action(account,t(R.string.usage),"",this::usage);line(account);
+            action(account,t(R.string.test_style),"",this::testConnection);
         }else{
-            action(account,"Войти в ChatGPT","",()->signIn(saved()));
-            if(vault!=null&&vault.users.length()>0){line(account);action(account,"Аккаунты","",this::accounts);}
+            action(account,t(R.string.sign_in),"",()->signIn(saved()));
+            if(vault!=null&&vault.users.length()>0){line(account);action(account,t(R.string.accounts),"",this::accounts);}
         }
         LinearLayout details=card(Glass.ICE);
-        action(details,"Как пользоваться","",this::instructions);line(details);
-        action(details,"Настройка на vivo","",this::help);line(details);
-        action(details,"О приложении","1.1",this::about);
+        action(details,t(R.string.how_to),"",this::instructions);line(details);
+        action(details,t(R.string.android_setup),"",this::help);line(details);
+        String tag=updateTag();
+        action(details,t(R.string.updates),tag.isEmpty()?t(R.string.check_now):Releases.version(tag),()->{
+            if(!tag.isEmpty())releaseDialog(tag);
+            else{Toast.makeText(this,t(R.string.checking_updates),Toast.LENGTH_SHORT).show();checkUpdates(true);}
+        });line(details);
+        action(details,t(R.string.about),installed,this::about);
     }
     private void testConnection(){
-        new AlertDialog.Builder(this).setTitle("Проверка подключения")
-            .setMessage("В ChatGPT будет отправлена тестовая фраза «привет я буду через десять минут». Запрос расходует лимит плана.")
-            .setPositiveButton("Проверить",(d,w)->task("Проверка подключения…",()->{
-                Account.correct(getApplicationContext(),"привет я буду через десять минут",new java.util.concurrent.atomic.AtomicBoolean());
-                return "Подключение к ChatGPT установлено.";
-            },false)).setNegativeButton("Отмена",null).show();
+        int style=Options.style(prefs.getInt("style",0)), words=Options.words(prefs.getInt("words",0));
+        String title=Ui.styles()[style]+" · "+Ui.words()[words];
+        new AlertDialog.Builder(this).setTitle(t(R.string.test_style))
+            .setMessage(t(R.string.style_words)+" — "+title+"\n\n«"+Options.SAMPLE+"»\n\n"+t(R.string.test_cost))
+            .setPositiveButton(t(R.string.check_now),(d,w)->task(t(R.string.working_sample),()->{
+                String result=Account.process(getApplicationContext(),Options.SAMPLE,Options.editing(style,words),
+                    new java.util.concurrent.atomic.AtomicBoolean());
+                return title+"\n\n"+result;
+            },false)).setNegativeButton(t(R.string.cancel),null).show();
     }
     private String saved(){
         if(vault==null)return null;
@@ -266,20 +361,20 @@ public final class Home extends Page {
     }
     private void info(){open(new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS,Uri.parse("package:"+getPackageName())));}
     private void open(Intent intent){
-        try{startActivity(intent);}catch(Exception e){Toast.makeText(this,"Откройте настройки вручную.",Toast.LENGTH_LONG).show();}
+        try{startActivity(intent);}catch(Exception e){Toast.makeText(this,t(R.string.manual_settings),Toast.LENGTH_LONG).show();}
     }
     private void usage(){open(new Intent(Intent.ACTION_VIEW,Uri.parse("https://chatgpt.com/settings/usage")));}
     private void accessibility(){open(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));}
     private void instructions(){
-        message("Как пользоваться","Диктовка\nНажмите на микрофон над клавиатурой. Повторное нажатие завершает запись, удержание отменяет её. Одна запись длится до 30 секунд.\n\nУдерживайте микрофон до начала записи, чтобы перенести его на другой край экрана.\n\nПравка\nЕсли связь прервалась, в течение 15 секунд можно вставить исходный текст. Перед отправкой проверьте имена и числа.\n\nРазговор\nВыберите два языка. Нажмите на микрофон рядом с языком говорящего. Для перевода нужен доступ к ChatGPT.");
+        message(t(R.string.how_to),t(R.string.instructions));
     }
     private void help(){
-        new AlertDialog.Builder(this).setTitle("Настройка на vivo")
-            .setMessage("Включите «Диктовку 27» в специальных возможностях Android. Текущую клавиатуру можно оставить.\n\nЕсли Android ограничил доступ, откройте сведения о приложении. Пункт «Разрешить ограниченные настройки» может находиться в меню справа вверху. Предоставляйте доступ только доверенным приложениям.\n\nЕсли микрофон пропадает после блокировки экрана, проверьте автозапуск, работу в фоне и энергосбережение в OriginOS.")
-            .setPositiveButton("Закрыть",null).setNeutralButton("Сведения о приложении",(d,w)->info()).show();
+        new AlertDialog.Builder(this).setTitle(t(R.string.android_setup))
+            .setMessage(t(R.string.setup_text))
+            .setPositiveButton(t(R.string.close),null).setNeutralButton(t(R.string.app_info),(d,w)->info()).show();
     }
     private void about(){
-        message("Диктовка 27 · 1.1","Голосовой ввод и перевод речи.\n\nДиктовка\nРусская речь распознаётся на устройстве. Для расстановки пробелов приложение проверяет соседние с курсором символы. Переписка не передаётся.\n\nРазговор\nДругие языки распознаёт служба Android. Для сетевого распознавания требуется отдельное подтверждение. Озвучивание зависит от установленных голосов.\n\nОбработка данных\nДля правки и перевода в OpenAI передаётся текст текущей фразы. Приложение не сохраняет аудио и историю на диске. Данные входа защищены Android Keystore.\n\nМодуль распознавания основан на «Говоруне 2» 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 и Silero VAD. Лицензии включены в приложение.");
+        message(t(R.string.name_version)+" · "+installed,t(R.string.about_text));
     }
     private void task(String msg,Callable<String> action,boolean picker){
         if(!busy.isEmpty())return;
@@ -302,8 +397,8 @@ public final class Home extends Page {
                 JSONArray a=v.selected().getJSONArray("models");
                 String[] names=new String[a.length()],slugs=new String[a.length()];
                 for(int i=0;i<names.length;i++){names[i]=a.getJSONObject(i).getString("name");slugs[i]=a.getJSONObject(i).getString("slug");}
-                runOnUiThread(()->{if(foreground)new AlertDialog.Builder(this).setTitle("Выбор модели")
-                    .setItems(names,(d,i)->task("Сохранение…",()->{Account.model(getApplicationContext(),v.current(),slugs[i]);return "";},false)).show();});
+                runOnUiThread(()->{if(foreground)new AlertDialog.Builder(this).setTitle(t(R.string.choose_model))
+                    .setItems(names,(d,i)->task(t(R.string.saving),()->{Account.model(getApplicationContext(),v.current(),slugs[i]);return "";},false)).show();});
             }catch(Exception ignored){}
         });
     }
@@ -312,24 +407,24 @@ public final class Home extends Page {
         ArrayList<String> ids=new ArrayList<>(),labels=new ArrayList<>();
         for(Iterator<String> it=vault.users.keys();it.hasNext();){
             String id=it.next();JSONObject p=vault.users.optJSONObject(id);
-            ids.add(id);labels.add((id.equals(vault.current())?"✓  ":"")+p.optString("email","Незавершённый вход")+"   · "+id.substring(Math.max(0,id.length()-4)));
+            ids.add(id);labels.add((id.equals(vault.current())?"✓  ":"")+p.optString("email",t(R.string.unfinished_login))+"   · "+id.substring(Math.max(0,id.length()-4)));
         }
-        labels.add("Добавить другой аккаунт");
-        new AlertDialog.Builder(this).setTitle("Аккаунты ChatGPT").setItems(labels.toArray(new String[0]),(d,i)->{
+        labels.add(t(R.string.new_account));
+        new AlertDialog.Builder(this).setTitle(t(R.string.chatgpt_accounts)).setItems(labels.toArray(new String[0]),(d,i)->{
             if(i==ids.size()){signIn(null);return;}
             String id=ids.get(i);
             JSONObject p=vault.users.optJSONObject(id);
             if(!p.has("access_token")){signIn(id);return;}
-            new AlertDialog.Builder(this).setTitle(p.optString("email")).setItems(new String[]{"Выбрать аккаунт","Войти повторно","Выйти"},(dialog,j)->{
+            new AlertDialog.Builder(this).setTitle(p.optString("email")).setItems(new String[]{t(R.string.select_account),t(R.string.login_again),t(R.string.sign_out)},(dialog,j)->{
                 if(j==1){signIn(id);return;}
-                if(j==2)task("Выход из аккаунта…",()->Account.logout(getApplicationContext(),id)?"Выход выполнен.":"Вы вышли на этом устройстве. Проверьте доступ в настройках ChatGPT.",false);
-                else task("Подключение…",()->{if(!Vault.signed(p))throw httpError(403);Account.choose(getApplicationContext(),id);return "";},false);
+                if(j==2)task(t(R.string.signing_out),()->Account.logout(getApplicationContext(),id)?t(R.string.signed_out):t(R.string.signed_out_local),false);
+                else task(t(R.string.connecting),()->{if(!Vault.signed(p))throw httpError(403);Account.choose(getApplicationContext(),id);return "";},false);
             }).show();
         }).show();
     }
     private void signIn(String id){signIn(id,false);}
     private void signIn(String id,boolean switchMode){
-        task("Вход в ChatGPT…",()->{
+        task(t(R.string.signing_in),()->{
             try(Login l=Account.begin(getApplicationContext(),id)){
                 pending=l;
                 Engine.ui.post(()->{
@@ -347,11 +442,11 @@ public final class Home extends Page {
                     }catch(Exception ex){l.cancel();}
                 });
                 try{
-                    Map<String,String> params=l.receive();l.close();pending=null;busy="Проверка доступа…";Engine.ui.post(Home::update);
+                    Map<String,String> params=l.receive();l.close();pending=null;busy=t(R.string.checking_access);Engine.ui.post(Home::update);
                     Account.finish(getApplicationContext(),l,params);
                     if(switchMode&&!l.cancelled)prefs.edit().putBoolean("offline",false).apply();
                     return "";
-                }catch(Exception e){if(l.cancelled)return "Вход отменён. Для входа нужен системный браузер.";throw e;}
+                }catch(Exception e){if(l.cancelled)return t(R.string.login_cancelled);throw e;}
                 finally{pending=null;}
             }
         },false);

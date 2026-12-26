@@ -1,5 +1,7 @@
 package dev.diktovka27;
 
+import static dev.diktovka27.Ui.t;
+
 import java.io.*;
 import java.net.*;
 import javax.net.ssl.HttpsURLConnection;
@@ -11,9 +13,9 @@ import static dev.diktovka27.Protocol.*;
 final class Network {
     static String message(Throwable t) {
         if(t instanceof Problem)return t.getMessage();
-        if(t instanceof SocketTimeoutException)return "Истекло время ожидания. Проверьте подключение к интернету.";
-        if(t instanceof IOException)return "Нет связи с OpenAI. Проверьте подключение к интернету.";
-        return "Не удалось проверить ответ. Проверьте дату и время и войдите повторно.";
+        if(t instanceof SocketTimeoutException)return t(R.string.network_timeout);
+        if(t instanceof IOException)return t(R.string.no_connection);
+        return t(R.string.verify_failed);
     }
     static String request(String url,String token,String post,boolean stream,AtomicBoolean cancel) throws Exception {
         if(cancel!=null && cancel.get())throw new InterruptedIOException();
@@ -24,7 +26,7 @@ final class Network {
         c.setUseCaches(false);
         c.setRequestProperty("Accept",stream?"text/event-stream":"application/json");
         c.setRequestProperty("Accept-Encoding","identity");
-        c.setRequestProperty("User-Agent","Diktovka27/1.1 Android");
+        c.setRequestProperty("User-Agent","Diktovka27 Android");
         if(token!=null)c.setRequestProperty("Authorization","Bearer "+token);
         try{
             if(post!=null){
@@ -41,7 +43,7 @@ final class Network {
                 if(stream)return Protocol.stream(in);
                 StringBuilder json=new StringBuilder(); char[] buf=new char[4096];int n;
                 while((n=in.read(buf))!=-1) {
-                    if(json.length()+n>4194304)throw new Problem("Слишком большой ответ OpenAI.");
+                    if(json.length()+n>4194304)throw new Problem(t(R.string.large_response));
                     json.append(buf,0,n);
                 }
                 return json.toString();

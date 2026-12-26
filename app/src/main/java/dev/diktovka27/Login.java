@@ -1,5 +1,7 @@
 package dev.diktovka27;
 
+import static dev.diktovka27.Ui.t;
+
 import java.io.*;
 import java.net.*;
 import java.util.*;
@@ -27,9 +29,9 @@ final class Login implements Closeable {
     }
     private void reply(Socket s,boolean ok) {
         try {
-            String html="<!doctype html><html lang='ru'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"+
-                "<title>Диктовка 27</title><body style='padding:8%;color:#0e2832;background:#e0f4ef;font:18px system-ui'>"+
-                "<h2>Диктовка 27</h2>"+(ok?"Ответ получен. Вернитесь в приложение для завершения входа.":"Вход не выполнен. Вернитесь в приложение и повторите попытку.")+"</body></html>";
+            String html="<!doctype html><html lang='"+Ui.locale().getLanguage()+"' dir='auto'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"+
+                "<title>"+t(R.string.app_name)+"</title><body style='padding:8%;color:#0e2832;background:#e0f4ef;font:18px system-ui'>"+
+                "<h2>"+t(R.string.app_name)+"</h2>"+(ok?t(R.string.login_success):t(R.string.login_failed)).replace("&","&amp;").replace("<","&lt;").replace(">","&gt;")+"</body></html>";
             byte[] data=html.getBytes(UTF_8);
             OutputStream out=s.getOutputStream();
             out.write(("HTTP/1.1 "+(ok?"200 OK":"400 Bad Request")+"\r\nContent-Type: text/html; charset=utf-8\r\n"+
@@ -65,7 +67,7 @@ final class Login implements Closeable {
                 }
             }catch(SocketTimeoutException ignored){}
         }
-        throw new Problem("Время для входа истекло. Повторите попытку.");
+        throw new Problem(t(R.string.login_timeout));
     }
     void cancel(){cancelled=true;close();}
     @Override public void close(){try{socket.close();}catch(IOException ignored){}}

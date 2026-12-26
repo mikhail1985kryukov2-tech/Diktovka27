@@ -26,6 +26,11 @@ object GigaAmModel {
         File(modelDir(context), file.name).length() == file.sizeBytes
     }
 
+    fun isBundled(context: Context): Boolean = try {
+        val assets = context.assets.list(ASSETS_SUBDIR).orEmpty().toSet()
+        FILES.all { it.name in assets }
+    } catch (_: java.io.IOException) { false }
+
     @Synchronized
     fun ensureInstalled(context: Context) {
         val dir = modelDir(context)

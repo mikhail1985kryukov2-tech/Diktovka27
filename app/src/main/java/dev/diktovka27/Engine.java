@@ -1,5 +1,7 @@
 package dev.diktovka27;
 
+import static dev.diktovka27.Ui.t;
+
 import android.content.Context;
 import android.media.*;
 import com.govorun.lite.model.GigaAmModel;
@@ -19,7 +21,7 @@ final class Engine {
         final AtomicBoolean cancel=new AtomicBoolean(), stop=new AtomicBoolean();
         final boolean local;
         final int pause;
-        final String instructions;
+        final String instructions,styleName;
         Take(Context c){
             this(c,false);
         }
@@ -27,11 +29,13 @@ final class Engine {
             android.content.SharedPreferences prefs=c.getSharedPreferences("prefs",0);
             local=recognitionOnly || prefs.getBoolean("offline",false);
             pause=prefs.getInt("pause",1500);
-            instructions=Options.editing(prefs.getInt("style",0),prefs.getInt("words",0));
+            int style=Options.style(prefs.getInt("style",0));
+            styleName=Ui.styles()[style];
+            instructions=Options.editing(style,prefs.getInt("words",0));
         }
     }
     interface Listener {
-        void progress(Take t,String message);
+        void progress(Take t,boolean recording,String message);
         void result(Take t,String raw,String corrected,String error);
     }
     private static GigaAmRecognizer recognizer;
@@ -54,30 +58,30 @@ final class Engine {
             ui.post(callback);
         });
     }
-    private static void progress(Listener l,Take t,String msg){ui.post(()->{if(!t.cancel.get())l.progress(t,msg);});}
+    private static void progress(Listener l,Take t,boolean recording,String msg){ui.post(()->{if(!t.cancel.get())l.progress(t,recording,msg);});}
     private static void end(Listener l,Take t,String raw,String output,String error){
         ui.post(()->{if(!t.cancel.get())l.result(t,raw,output,error);});
     }
     private static void record(Context c,Take t,Listener l,Speech s) throws Exception {
         int min=AudioRecord.getMinBufferSize(Speech.RATE,AudioFormat.CHANNEL_IN_MONO,AudioFormat.ENCODING_PCM_16BIT);
-        if(min<=0)throw new Problem("Не найден микрофон с частотой 16 кГц.");
+        if(min<=0)throw new Problem(t(R.string.no_mic));
         AudioRecord mic=new AudioRecord(MediaRecorder.AudioSource.MIC,Speech.RATE,AudioFormat.CHANNEL_IN_MONO,
             AudioFormat.ENCODING_PCM_16BIT,Math.max(min,Speech.BYTES*16));
         try{
             if(t.cancel.get())return;
             mic.startRecording();
-            if(mic.getRecordingState()!=AudioRecord.RECORDSTATE_RECORDING)throw new Problem("Микрофон занят или отключён.");
-            progress(l,t,"■  Запись");
+            if(mic.getRecordingState()!=AudioRecord.RECORDSTATE_RECORDING)throw new Problem(t(R.string.mic_busy));
+            progress(l,t,true,"■  "+t(R.string.recording));
             byte[] data=new byte[Speech.BYTES];
             long until=SystemClock.elapsedRealtime()+31500;int frame=0;
             while(!t.cancel.get() && !t.stop.get() && SystemClock.elapsedRealtime()<until){
                 for(int pos=0;pos<data.length;){
                     int n=mic.read(data,pos,data.length-pos);
-                    if(n<=0)throw new Problem("Запись прервалась. Проверьте микрофон.");
+                    if(n<=0)throw new Problem(t(R.string.recording_error));
                     pos+=n;
                 }
                 if(s.accept(data))break;
-                if(++frame%12==0)progress(l,t,(s.heard()?"■  ":"●  ")+(s.millis()/1000)+" с");
+                if(++frame%12==0)progress(l,t,true,(s.heard()?"■  ":"●  ")+(s.millis()/1000)+" "+t(R.string.seconds));
             }
         }finally{
             try{mic.stop();}catch(Exception ignored){}mic.release();
@@ -93,23 +97,23 @@ final class Engine {
                 record(c,t,l,s);
                 if(t.cancel.get())return;
                 recording=false;
-                if(!s.heard())throw new Problem("Речь не обнаружена. Проверьте доступ к микрофону и повторите попытку.");
-                progress(l,t,"Распознавание");
+                if(!s.heard())throw new Problem(t(R.string.no_speech));
+                progress(l,t,false,t(R.string.recognizing));
                 GigaAmModel.INSTANCE.ensureInstalled(c);
                 if(t.cancel.get())return;
                 if(recognizer==null)recognizer=GigaAmRecognizer.Companion.open(GigaAmModel.INSTANCE.modelDir(c),4);
                 if(t.cancel.get())return;
                 words=s.decode(recognizer);
-                if(words.isEmpty())throw new Problem("Не удалось разобрать фразу. Повторите фразу.");
+                if(words.isEmpty())throw new Problem(t(R.string.unclear));
             }catch(Exception | LinkageError | OutOfMemoryError ex){
                 String why=ex instanceof Problem?ex.getMessage():recording?
-                    "Не удалось записать речь. Проверьте разрешение микрофона и ограничения vivo.":
-                    "Не удалось распознать речь. Проверьте свободное место и перезапустите приложение.";
+                    t(R.string.record_failed):
+                    t(R.string.recognize_failed);
                 end(l,t,"","",why);return;
             }finally{ui.postDelayed(unload,120000);}
             if(t.cancel.get())return;
             if(t.local){end(l,t,words,words,null);return;}
-            progress(l,t,"Правка");
+            progress(l,t,false,t(R.string.editing_status)+" · "+t.styleName);
             remote.execute(()->{
                 try{if(!t.cancel.get())end(l,t,words,Account.process(c,words,t.instructions,t.cancel),null);}
                 catch(Exception ex){end(l,t,words,"",Network.message(ex));}

@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Përditësimet"</string>
+    <string name="update_failed" formatted="false">"GitHub nuk arrita dot. Provo sërish më vonë."</string>
+    <string name="up_to_date" formatted="false">"Të përditësuar. Versioni i instaluar"</string>
+    <string name="new_version" formatted="false">"Versioni i ri në dispozicion"</string>
+    <string name="release_intro" formatted="false">"Kjo hap lëshimin në GitHub. Instaloni APK-në mbi versionin aktual për të ruajtur të dhënat tuaja."</string>
+    <string name="open_github" formatted="false">"Hapni GitHub"</string>
+    <string name="later" formatted="false">"Më vonë"</string>
+    <string name="hide_version" formatted="false">"Fshihe deri në versionin tjetër"</string>
+    <string name="update_now" formatted="false">"Përditëso në GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Hapësira ruajtëse Android është e padisponueshme. Zhblloko telefonin dhe provo sërish."</string>
+    <string name="account_connected" formatted="false">"Llogaria e lidhur"</string>
+    <string name="usage_note" formatted="false">"Redaktimi dhe përkthimi i tekstit përdor lejimin e planit të ChatGPT ose kreditet e disponueshme."</string>
+    <string name="done" formatted="false">"U krye"</string>
+    <string name="limits" formatted="false">"Limitet"</string>
+    <string name="settings" formatted="false">"Cilësimet"</string>
+    <string name="complete_login" formatted="false">"Përfundoni identifikimin përmes shfletuesit tuaj brenda pesë minutave."</string>
+    <string name="cancel_login" formatted="false">"Anulo identifikimin"</string>
+    <string name="dictation" formatted="false">"Diktim"</string>
+    <string name="conversation" formatted="false">"bashkëbisedim"</string>
+    <string name="full_required" formatted="false">"Kërkohet versioni i plotë"</string>
+    <string name="missing_model" formatted="false">"Ky përditësim i vogël kërkon skedarë ekzistues të të folurit. Instaloni APK-në e plotë të të njëjtit ose një versioni më të ri pa e çinstaluar aplikacionin."</string>
+    <string name="open_releases" formatted="false">"Shikoni publikimet"</string>
+    <string name="preparing_model" formatted="false">"Po përgatit njohjen e të folurit…"</string>
+    <string name="model_failed" formatted="false">"Modeli i të folurit nuk mund të instalohej"</string>
+    <string name="model_space" formatted="false">"Ju nevojiten 250 MB hapësirë të lirë për të shpaketuar modelin."</string>
+    <string name="retry" formatted="false">"Provo sërish"</string>
+    <string name="mic_access" formatted="false">"Qasje në mikrofon"</string>
+    <string name="mic_note" formatted="false">"Regjistrimi fillon kur prekni mikrofonin."</string>
+    <string name="grant_access" formatted="false">"Lejo qasjen"</string>
+    <string name="voice_input" formatted="false">"Hyrja zanore"</string>
+    <string name="enable_note" formatted="false">"Aktivizo Diktovka 27 në cilësimet e aksesueshmërisë së Android. Mikrofoni do të shfaqet mbi tastierë."</string>
+    <string name="enable_service" formatted="false">"Aktivizo shërbimin"</string>
+    <string name="android_setup" formatted="false">"Konfigurimi i Android"</string>
+    <string name="editing" formatted="false">"Redaktimi i tekstit"</string>
+    <string name="editing_note" formatted="false">"ChatGPT merr tekstin për redaktim. Audioja qëndron në telefonin tuaj."</string>
+    <string name="sign_in" formatted="false">"Hyni në ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Dikto jashtë linje"</string>
+    <string name="ready" formatted="false">"Gati"</string>
+    <string name="try_dictation" formatted="false">"Provoni diktimin"</string>
+    <string name="no_edit" formatted="false">"Asnjë redaktim"</string>
+    <string name="with_chatgpt" formatted="false">"Me ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Ndrysho me ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT merr tekstin e njohur për redaktim. Audioja qëndron në telefonin tuaj."</string>
+    <string name="login" formatted="false">"Identifikohu"</string>
+    <string name="cancel" formatted="false">"Anulo"</string>
+    <string name="chatgpt_style" formatted="false">"Stili ChatGPT"</string>
+    <string name="style" formatted="false">"Stili"</string>
+    <string name="message_style" formatted="false">"Stili i mesazhit"</string>
+    <string name="vocabulary" formatted="false">"Zgjedhja e fjalës"</string>
+    <string name="stop_recording" formatted="false">"Ndalo regjistrimin"</string>
+    <string name="pause_short" formatted="false">"Pauzë 1.5 s"</string>
+    <string name="pause_long" formatted="false">"3 s pauzë"</string>
+    <string name="manual" formatted="false">"Me dorë"</string>
+    <string name="close" formatted="false">"Mbylle"</string>
+    <string name="switch_sound" formatted="false">"Zëri i ndërrimit"</string>
+    <string name="accounts" formatted="false">"Llogaritë"</string>
+    <string name="model" formatted="false">"Model"</string>
+    <string name="choose" formatted="false">"Zgjidhni"</string>
+    <string name="loading_models" formatted="false">"Modelet po ngarkohen…"</string>
+    <string name="usage" formatted="false">"Përdorimi dhe kufizimet"</string>
+    <string name="test_style" formatted="false">"Testoni stilin dhe lidhjen"</string>
+    <string name="how_to" formatted="false">"Si të përdorni"</string>
+    <string name="check_now" formatted="false">"Kontrollo"</string>
+    <string name="checking_updates" formatted="false">"Po kontrollon për përditësime…"</string>
+    <string name="about" formatted="false">"Rreth"</string>
+    <string name="style_words" formatted="false">"Zgjedhja e stilit dhe fjalës"</string>
+    <string name="test_cost" formatted="false">"Vetëm ky mostër do të dërgohet në ChatGPT. Kjo përdor një kërkesë nga plani juaj."</string>
+    <string name="working_sample" formatted="false">"Modeli po modifikohet…"</string>
+    <string name="manual_settings" formatted="false">"Hapni cilësimet me dorë."</string>
+    <string name="instructions" formatted="false">"Diktim\nPrekni mikrofonin mbi tastierë. Prekni sërish për të ndaluar ose mbajeni për ta anuluar. Një regjistrim mund të zgjasë deri në 30 sekonda.\n\nMbajeni mikrofonin përpara se të regjistroni për ta zhvendosur në anën tjetër.\n\nRedaktimi\nNëse lidhja bie, keni 15 sekonda për të futur tekstin origjinal. Kontrolloni emrat dhe numrat përpara se të dërgoni.\n\nbashkëbisedim\nZgjidhni dy gjuhë. Prekni mikrofonin në anën e personit që flet. Përkthimi kërkon ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Aktivizo Diktovka 27 në cilësimet e aksesueshmërisë së Android. Mbani tastierën tuaj aktuale.\n\nNëse Android kufizon aksesin, hapni ekranin e informacionit të aplikacionit. Lejo cilësimet e kufizuara mund të shfaqen në menynë e sipërme djathtas. Jepni qasje vetëm tek aplikacionet që ju besoni.\n\nNëse mikrofoni zhduket pas kyçjes së telefonit, kontrolloni nisjen automatike, aktivitetin e sfondit dhe cilësimet e baterisë."</string>
+    <string name="app_info" formatted="false">"Informacioni i aplikacionit"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Hyrja e zërit dhe përkthimi i të folurit.\n\nDiktim\nFjalimi rus njihet në pajisjen tuaj. Aplikacioni kontrollon një karakter në të dyja anët e kursorit për ndarje. Nuk dërgon historinë tuaj të bisedave.\n\nbashkëbisedim\nAndroid njeh gjuhë të tjera. Njohja e të folurit në internet kërkon leje të veçantë. Riprodhimi i të folurit varet nga zërat e instaluar.\n\nTë dhënat\nVetëm teksti dhe udhëzimet aktuale shkojnë në OpenAI për redaktim ose përkthim. Aplikacioni nuk ruan audio ose histori në disk. Android Keystore mbron të dhënat e identifikimit.\n\nPërditësimet\nAplikacioni kontrollon GitHub për versionin më të fundit kur hapet. Këto kontrolle nuk përfshijnë tekst, audio ose të dhëna identifikimi.\n\nNjohja e të folurit bazohet në versionin 2.3.2 të Govorun 2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 dhe Silero VAD. Licencat janë të përfshira."</string>
+    <string name="choose_model" formatted="false">"Zgjidhni një model"</string>
+    <string name="saving" formatted="false">"Po ruan…"</string>
+    <string name="unfinished_login" formatted="false">"Identifikimi i paplotë"</string>
+    <string name="new_account" formatted="false">"Shto një llogari tjetër"</string>
+    <string name="chatgpt_accounts" formatted="false">"Llogaritë ChatGPT"</string>
+    <string name="select_account" formatted="false">"Zgjidhni llogarinë"</string>
+    <string name="login_again" formatted="false">"Hyni përsëri"</string>
+    <string name="sign_out" formatted="false">"Dilni"</string>
+    <string name="signing_out" formatted="false">"Po del…"</string>
+    <string name="signed_out" formatted="false">"Doli nga llogaria."</string>
+    <string name="signed_out_local" formatted="false">"Doli nga kjo pajisje. Kontrolloni aksesin në cilësimet e ChatGPT."</string>
+    <string name="connecting" formatted="false">"Po lidhet…"</string>
+    <string name="signing_in" formatted="false">"Po identifikohet në ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Po kontrollon qasjen…"</string>
+    <string name="login_cancelled" formatted="false">"Identifikimi u anulua. Përdorni një shfletues sistemi për t'u identifikuar."</string>
+    <string name="back" formatted="false">"Mbrapa"</string>
+    <string name="no_mic" formatted="false">"Nuk u gjet asnjë mikrofon që mbështet 16 kHz."</string>
+    <string name="mic_busy" formatted="false">"Mikrofoni është i zënë ose i çaktivizuar."</string>
+    <string name="recording" formatted="false">"Regjistrimi"</string>
+    <string name="recording_error" formatted="false">"Regjistrimi u ndal papritur. Kontrolloni mikrofonin."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Nuk u zbulua asnjë fjalim. Kontrollo qasjen në mikrofon dhe provo sërish."</string>
+    <string name="recognizing" formatted="false">"Njohja e të folurit"</string>
+    <string name="unclear" formatted="false">"Nuk mund ta kuptoj frazën. Ju lutem përsërisni."</string>
+    <string name="record_failed" formatted="false">"Nuk mund të regjistrohej. Kontrolloni aksesin e mikrofonit dhe kufizimet në sfond."</string>
+    <string name="recognize_failed" formatted="false">"Njohja e të folurit dështoi. Kontrolloni hapësirën e lirë dhe rinisni aplikacionin."</string>
+    <string name="editing_status" formatted="false">"Redaktimi"</string>
+    <string name="timeout" formatted="false">"Përfundoi koha."</string>
+    <string name="editor_changed" formatted="false">"Fusha e hyrjes ose kursori ndryshuan. Diktimi u anulua."</string>
+    <string name="dictation_cancelled" formatted="false">"Diktimi u anulua."</string>
+    <string name="overlay_failed" formatted="false">"Mikrofoni nuk mund të shfaqej. Kontrollo cilësimet e aksesueshmërisë."</string>
+    <string name="start_dictation" formatted="false">"Filloni diktimin. Mbajeni për të lëvizur."</string>
+    <string name="hold_cancel" formatted="false">"Mbajeni për të anuluar."</string>
+    <string name="start" formatted="false">"Filloni"</string>
+    <string name="finishing" formatted="false">"Përfundimi"</string>
+    <string name="deselect" formatted="false">"Pastro përzgjedhjen përpara se të diktosh."</string>
+    <string name="mic_permission" formatted="false">"Lejo qasjen e mikrofonit për Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Zgjidhni sërish fushën e hyrjes."</string>
+    <string name="starting" formatted="false">"Duke filluar…"</string>
+    <string name="insert_original" formatted="false">"Fut pa redaktim"</string>
+    <string name="insert_failed" formatted="false">"Aplikacioni nuk e pranoi tekstin."</string>
+    <string name="test_dictation" formatted="false">"Testi i diktimit"</string>
+    <string name="tap_mic" formatted="false">"Prekni mikrofonin mbi tastierë"</string>
+    <string name="timed_out" formatted="false">"Përfundoi koha. Provo sërish."</string>
+    <string name="enter_text" formatted="false">"Shkruani tekstin"</string>
+    <string name="listen" formatted="false">"Dëgjo"</string>
+    <string name="swap" formatted="false">"Ndërroni gjuhët"</string>
+    <string name="clear_both" formatted="false">"Pastro të dyja frazat"</string>
+    <string name="choose_language" formatted="false">"Zgjidhni gjuhën"</string>
+    <string name="your_phrase" formatted="false">"Fraza juaj"</string>
+    <string name="their_phrase" formatted="false">"Fraza e folësit tjetër"</string>
+    <string name="stop" formatted="false">"Ndalo"</string>
+    <string name="abort" formatted="false">"Anulo"</string>
+    <string name="speak_language" formatted="false">"Fol"</string>
+    <string name="select_mic" formatted="false">"Zgjidhni një mikrofon"</string>
+    <string name="login_translate" formatted="false">"Identifikohu për të përkthyer"</string>
+    <string name="speaker_language" formatted="false">"Gjuha e folësit"</string>
+    <string name="enter_phrase" formatted="false">"Fut një frazë"</string>
+    <string name="translate" formatted="false">"Përkthejeni"</string>
+    <string name="recognizing_wait" formatted="false">"Duke njohur fjalimin…"</string>
+    <string name="record_interrupted" formatted="false">"Regjistrimi u ndërpre."</string>
+    <string name="preparing" formatted="false">"Po përgatitet…"</string>
+    <string name="no_recognizer" formatted="false">"Nuk ka shërbim për njohjen e të folurit. Shkruani tekstin në vend."</string>
+    <string name="recognition" formatted="false">"Njohja e të folurit"</string>
+    <string name="cloud_permission" formatted="false">"Njohja në pajisje nuk ofrohet. Android mund të dërgojë audio te ofruesi i shërbimit të të folurit. Të lejohet kjo për një frazë?"</string>
+    <string name="allow" formatted="false">"Lejo"</string>
+    <string name="speak_now" formatted="false">"Fol tani"</string>
+    <string name="listening" formatted="false">"Po regjistron…"</string>
+    <string name="try_again" formatted="false">"Nuk mund ta kuptoj frazën. Provo sërish."</string>
+    <string name="allow_mic" formatted="false">"Lejo qasjen e mikrofonit."</string>
+    <string name="no_result" formatted="false">"Fjalimi nuk njihet. Kontrolloni paketën e gjuhës ose shkruani tekstin."</string>
+    <string name="repeat_phrase" formatted="false">"Përsëriteni frazën."</string>
+    <string name="type_instead" formatted="false">"Njohja e të folurit nuk ofrohet. Shkruani tekstin në vend."</string>
+    <string name="translating" formatted="false">"Po përkthen…"</string>
+    <string name="tts_too_long" formatted="false">"Kjo frazë është shumë e gjatë për t'u lexuar me zë të lartë."</string>
+    <string name="check_voices" formatted="false">"Kontrolloni zërat e instaluar në Android."</string>
+    <string name="login_success" formatted="false">"Përgjigja e marrë. Kthehuni te aplikacioni për të përfunduar identifikimin."</string>
+    <string name="login_failed" formatted="false">"Identifikimi dështoi. Kthehuni te aplikacioni dhe provoni përsëri."</string>
+    <string name="login_timeout" formatted="false">"Koha e identifikimit përfundoi. Provo sërish."</string>
+    <string name="code_expired" formatted="false">"Kodi i hyrjes ka skaduar. Zgjidhni një llogari dhe regjistrohuni përsëri."</string>
+    <string name="chatgpt_account" formatted="false">"Llogaria ChatGPT"</string>
+    <string name="no_plan" formatted="false">"Identifikuar pa qasje në plan. Lejo aplikacionin të përdorë planin tuaj ChatGPT."</string>
+    <string name="refresh_models" formatted="false">"Rifresko listën e modeleve."</string>
+    <string name="connect_account" formatted="false">"Lidhni ChatGPT në cilësimet e aplikacionit."</string>
+    <string name="key_unavailable" formatted="false">"Çelësi Android i padisponueshëm. Zhbllokoni pajisjen tuaj dhe provoni përsëri."</string>
+    <string name="save_failed" formatted="false">"Nuk mund të ruhej identifikimi në këtë pajisje."</string>
+    <string name="invalid_response" formatted="false">"Përgjigja OpenAI nuk mund të verifikohej. Hyni përsëri."</string>
+    <string name="permission_denied" formatted="false">"Leja nuk u dha. Identifikohu përsëri ose përdor diktim jashtë linje."</string>
+    <string name="no_models" formatted="false">"OpenAI nuk ktheu asnjë model të disponueshëm. Kontrolloni lejen për të përdorur planin tuaj."</string>
+    <string name="answer_long" formatted="false">"Përgjigja shumë e gjatë."</string>
+    <string name="refusal" formatted="false">"ChatGPT e refuzoi kërkesën."</string>
+    <string name="answer_large" formatted="false">"Përgjigja është shumë e madhe."</string>
+    <string name="interrupted" formatted="false">"Përpunimi u ndërpre."</string>
+    <string name="invalid_text" formatted="false">"Përgjigja nuk mund të futet."</string>
+    <string name="not_finished" formatted="false">"ChatGPT nuk mbaroi përpunimin."</string>
+    <string name="incomplete" formatted="false">"Lidhja humbi. Përgjigja jo e plotë nuk u fut."</string>
+    <string name="reauthorize" formatted="false">"Identifikohu përsëri në ChatGPT në cilësimet e aplikacionit."</string>
+    <string name="access_denied" formatted="false">"OpenAI iu mohua aksesi. Kontrolloni disponueshmërinë e lejeve, rajonit dhe planit."</string>
+    <string name="usage_limit" formatted="false">"U arrit kufiri i ChatGPT. Hap \"Përdorimi dhe kufijtë\" te cilësimet."</string>
+    <string name="openai_error" formatted="false">"Gabim OpenAI"</string>
+    <string name="check_account" formatted="false">"Kontrolloni hyrjen tuaj dhe modelin e zgjedhur."</string>
+    <string name="network_timeout" formatted="false">"Përfundoi koha. Kontrolloni lidhjen tuaj të internetit."</string>
+    <string name="no_connection" formatted="false">"Nuk arrita dot OpenAI. Kontrolloni lidhjen tuaj të internetit."</string>
+    <string name="verify_failed" formatted="false">"Përgjigja nuk mund të verifikohej. Kontrolloni datën dhe orën dhe regjistrohuni përsëri."</string>
+    <string name="large_response" formatted="false">"Përgjigja OpenAI është shumë e madhe."</string>
+    <string name="app_language" formatted="false">"Gjuha e aplikacionit"</string>
+    <string name="original_style" formatted="false">"Siç thuhet"</string>
+    <string name="friendly" formatted="false">"Miqësore"</string>
+    <string name="business" formatted="false">"profesionale"</string>
+    <string name="technical" formatted="false">"teknike"</string>
+    <string name="brief" formatted="false">"Koncize"</string>
+    <string name="gen_z" formatted="false">"Gen Z zhargon"</string>
+    <string name="no_swearing" formatted="false">"Asnjë sharje"</string>
+    <string name="swearing" formatted="false">"Me sharje"</string>
+    <string name="why" formatted="false">"Ky shërbim tregon një mikrofon mbi tastierë dhe fut tekstin në fushën e zgjedhur. Prekni për të regjistruar. Kur modifikimi është i aktivizuar, teksti shkon në ChatGPT. Aplikacioni nuk dërgon mesazhe."</string>
+</resources>

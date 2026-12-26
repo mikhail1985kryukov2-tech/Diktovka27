@@ -1,5 +1,4 @@
 <resources>
-    <string name="app_name">Диктовка 27</string>
     <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
         <item name="android:fontFamily">sans</item>
         <item name="android:windowBackground">#DEECFF</item>
@@ -9,5 +8,4 @@
         <item name="android:statusBarColor">#DEECFF</item>
         <item name="android:navigationBarColor">#DEECFF</item>
     </style>
-    <string name="why">Служба показывает микрофон над клавиатурой и вставляет текст в выбранное поле. Запись начинается по нажатию. При включённой правке в ChatGPT передаётся текст. Приложение не отправляет сообщения.</string>
 </resources>

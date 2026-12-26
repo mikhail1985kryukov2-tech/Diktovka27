@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"अद्यतन"</string>
+    <string name="update_failed" formatted="false">"GitHub तक नहीं पहुंच सका. बाद में पुन: प्रयास।"</string>
+    <string name="up_to_date" formatted="false">"अप टू डेट। स्थापित संस्करण"</string>
+    <string name="new_version" formatted="false">"नया संस्करण उपलब्ध है"</string>
+    <string name="release_intro" formatted="false">"इससे GitHub पर रिलीज़ खुल जाती है। अपना डेटा रखने के लिए वर्तमान संस्करण पर एपीके इंस्टॉल करें।"</string>
+    <string name="open_github" formatted="false">"गिटहब खोलें"</string>
+    <string name="later" formatted="false">"बाद में"</string>
+    <string name="hide_version" formatted="false">"अगले संस्करण तक छुपें"</string>
+    <string name="update_now" formatted="false">"GitHub पर अपडेट करें"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android संग्रहण अनुपलब्ध है. अपना फ़ोन अनलॉक करें और पुनः प्रयास करें।"</string>
+    <string name="account_connected" formatted="false">"खाता जुड़ा"</string>
+    <string name="usage_note" formatted="false">"पाठ का संपादन और अनुवाद आपके चैटजीपीटी योजना भत्ते या उपलब्ध क्रेडिट का उपयोग करते हैं।"</string>
+    <string name="done" formatted="false">"हो गया"</string>
+    <string name="limits" formatted="false">"सीमाएँ"</string>
+    <string name="settings" formatted="false">"सेटिंग्स"</string>
+    <string name="complete_login" formatted="false">"पाँच मिनट के भीतर अपने ब्राउज़र के माध्यम से साइन इन करना समाप्त करें।"</string>
+    <string name="cancel_login" formatted="false">"साइन-इन रद्द करें"</string>
+    <string name="dictation" formatted="false">"श्रुतलेख"</string>
+    <string name="conversation" formatted="false">"बातचीत"</string>
+    <string name="full_required" formatted="false">"पूर्ण संस्करण आवश्यक है"</string>
+    <string name="missing_model" formatted="false">"इस छोटे से अपडेट के लिए मौजूदा स्पीच फ़ाइलों की आवश्यकता है। ऐप को अनइंस्टॉल किए बिना उसी या नए संस्करण का पूरा एपीके इंस्टॉल करें।"</string>
+    <string name="open_releases" formatted="false">"रिलीज़ देखें"</string>
+    <string name="preparing_model" formatted="false">"वाक् पहचान तैयार की जा रही है…"</string>
+    <string name="model_failed" formatted="false">"वाक् मॉडल स्थापित नहीं किया जा सका"</string>
+    <string name="model_space" formatted="false">"मॉडल को अनपैक करने के लिए आपको 250 एमबी खाली स्थान की आवश्यकता है।"</string>
+    <string name="retry" formatted="false">"पुनः प्रयास करें"</string>
+    <string name="mic_access" formatted="false">"माइक्रोफ़ोन पहुंच"</string>
+    <string name="mic_note" formatted="false">"जब आप माइक्रोफ़ोन टैप करते हैं तो रिकॉर्डिंग शुरू हो जाती है।"</string>
+    <string name="grant_access" formatted="false">"पहुंच की अनुमति दें"</string>
+    <string name="voice_input" formatted="false">"ध्वनि इनपुट"</string>
+    <string name="enable_note" formatted="false">"एंड्रॉइड एक्सेसिबिलिटी सेटिंग्स में Diktovka 27 सक्षम करें। माइक्रोफ़ोन कीबोर्ड के ऊपर दिखाई देगा."</string>
+    <string name="enable_service" formatted="false">"सेवा सक्षम करें"</string>
+    <string name="android_setup" formatted="false">"एंड्रॉइड सेटअप"</string>
+    <string name="editing" formatted="false">"पाठ संपादन"</string>
+    <string name="editing_note" formatted="false">"चैटजीपीटी संपादन के लिए पाठ प्राप्त करता है। ऑडियो आपके फ़ोन पर रहता है."</string>
+    <string name="sign_in" formatted="false">"चैटजीपीटी में साइन इन करें"</string>
+    <string name="dictate_offline" formatted="false">"ऑफ़लाइन डिक्टेट करें"</string>
+    <string name="ready" formatted="false">"तैयार"</string>
+    <string name="try_dictation" formatted="false">"श्रुतलेख का प्रयास करें"</string>
+    <string name="no_edit" formatted="false">"कोई संपादन नहीं"</string>
+    <string name="with_chatgpt" formatted="false">"चैटजीपीटी के साथ"</string>
+    <string name="edit_chatgpt" formatted="false">"ChatGPT के साथ संपादित करें"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT संपादन के लिए मान्यता प्राप्त पाठ प्राप्त करता है। ऑडियो आपके फ़ोन पर रहता है."</string>
+    <string name="login" formatted="false">"साइन इन करें"</string>
+    <string name="cancel" formatted="false">"रद्द करें"</string>
+    <string name="chatgpt_style" formatted="false">"चैटजीपीटी शैली"</string>
+    <string name="style" formatted="false">"अंदाज"</string>
+    <string name="message_style" formatted="false">"संदेश शैली"</string>
+    <string name="vocabulary" formatted="false">"शब्द चयन"</string>
+    <string name="stop_recording" formatted="false">"रिकॉर्डिंग बंद करो"</string>
+    <string name="pause_short" formatted="false">"1.5 सेकंड का ठहराव"</string>
+    <string name="pause_long" formatted="false">"3 एस विराम"</string>
+    <string name="manual" formatted="false">"मैन्युअल रूप से"</string>
+    <string name="close" formatted="false">"बंद करें"</string>
+    <string name="switch_sound" formatted="false">"ध्वनि बदलना"</string>
+    <string name="accounts" formatted="false">"लेखा"</string>
+    <string name="model" formatted="false">"मॉडल"</string>
+    <string name="choose" formatted="false">"चुनें"</string>
+    <string name="loading_models" formatted="false">"मॉडल लोड हो रहे हैं…"</string>
+    <string name="usage" formatted="false">"उपयोग और सीमाएँ"</string>
+    <string name="test_style" formatted="false">"परीक्षण शैली और कनेक्शन"</string>
+    <string name="how_to" formatted="false">"कैसे उपयोग करें"</string>
+    <string name="check_now" formatted="false">"जांचें"</string>
+    <string name="checking_updates" formatted="false">"अपडेट की जांच की जा रही है..."</string>
+    <string name="about" formatted="false">"के बारे में"</string>
+    <string name="style_words" formatted="false">"शैली एवं शब्द चयन"</string>
+    <string name="test_cost" formatted="false">"केवल यह नमूना चैटजीपीटी को भेजा जाएगा। यह आपकी योजना से एक अनुरोध का उपयोग करता है।"</string>
+    <string name="working_sample" formatted="false">"नमूना संपादित किया जा रहा है..."</string>
+    <string name="manual_settings" formatted="false">"सेटिंग्स को मैन्युअल रूप से खोलें."</string>
+    <string name="instructions" formatted="false">"श्रुतलेख\nकीबोर्ड के ऊपर माइक्रोफ़ोन टैप करें. रोकने के लिए फिर से टैप करें या रद्द करने के लिए दबाए रखें। एक रिकॉर्डिंग 30 सेकंड तक चल सकती है।\n\nरिकॉर्डिंग से पहले माइक्रोफ़ोन को दूसरी ओर ले जाने के लिए पकड़ें।\n\nसंपादन\nयदि कनेक्शन बंद हो जाता है, तो आपके पास मूल पाठ सम्मिलित करने के लिए 15 सेकंड हैं। भेजने से पहले नाम और नंबर जांच लें.\n\nबातचीत\nदो भाषाएँ चुनें. बोलने वाले व्यक्ति की तरफ माइक्रोफ़ोन को टैप करें। अनुवाद के लिए चैटजीपीटी की आवश्यकता होती है।"</string>
+    <string name="setup_text" formatted="false">"एंड्रॉइड एक्सेसिबिलिटी सेटिंग्स में Diktovka 27 सक्षम करें। अपना वर्तमान कीबोर्ड रखें.\n\nयदि एंड्रॉइड पहुंच प्रतिबंधित करता है, तो ऐप जानकारी स्क्रीन खोलें। अनुमति प्रतिबंधित सेटिंग्स ऊपरी दाएं मेनू में दिखाई दे सकती हैं। केवल उन्हीं ऐप्स तक पहुंच प्रदान करें जिन पर आप भरोसा करते हैं।\n\nयदि फ़ोन लॉक करने के बाद माइक्रोफ़ोन गायब हो जाता है, तो स्वचालित स्टार्टअप, पृष्ठभूमि गतिविधि और बैटरी सेटिंग्स की जाँच करें।"</string>
+    <string name="app_info" formatted="false">"ऐप की जानकारी"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"वॉयस इनपुट और भाषण अनुवाद।\n\nश्रुतलेख\nरूसी भाषण आपके डिवाइस पर पहचाना जाता है। ऐप रिक्ति के लिए कर्सर के दोनों ओर एक अक्षर की जाँच करता है। यह आपका वार्तालाप इतिहास नहीं भेजता है.\n\nबातचीत\nAndroid अन्य भाषाओं को पहचानता है. ऑनलाइन वाक् पहचान के लिए अलग से अनुमति की आवश्यकता होती है। भाषण प्लेबैक स्थापित आवाज़ों पर निर्भर करता है।\n\nडेटा\nकेवल वर्तमान पाठ और निर्देश ही संपादन या अनुवाद के लिए OpenAI में जाते हैं। ऐप ऑडियो या इतिहास को डिस्क पर सहेजता नहीं है। एंड्रॉइड कीस्टोर साइन-इन डेटा की सुरक्षा करता है।\n\nअद्यतन\nऐप खोले जाने पर नवीनतम रिलीज़ के लिए GitHub की जाँच करता है। इन जांचों में टेक्स्ट, ऑडियो या साइन-इन डेटा शामिल नहीं है।\n\nवाक् पहचान गोवोरुन 2 संस्करण 2.3.2, © 2025-2026 दिमित्री किसेलेव, एमआईटी पर आधारित है। GigaAM v4 और Silero VAD। लाइसेंस शामिल हैं."</string>
+    <string name="choose_model" formatted="false">"एक मॉडल चुनें"</string>
+    <string name="saving" formatted="false">"सहेजा जा रहा है..."</string>
+    <string name="unfinished_login" formatted="false">"साइन-इन अधूरा"</string>
+    <string name="new_account" formatted="false">"दूसरा खाता जोड़ें"</string>
+    <string name="chatgpt_accounts" formatted="false">"चैटजीपीटी खाते"</string>
+    <string name="select_account" formatted="false">"खाता चुनें"</string>
+    <string name="login_again" formatted="false">"पुनः साइन इन करें"</string>
+    <string name="sign_out" formatted="false">"साइन आउट करें"</string>
+    <string name="signing_out" formatted="false">"साइन आउट हो रहा है..."</string>
+    <string name="signed_out" formatted="false">"साइन आउट कर दिया गया."</string>
+    <string name="signed_out_local" formatted="false">"इस डिवाइस पर साइन आउट कर दिया गया है. चैटजीपीटी सेटिंग्स में पहुंच की जांच करें।"</string>
+    <string name="connecting" formatted="false">"कनेक्ट हो रहा है..."</string>
+    <string name="signing_in" formatted="false">"चैटजीपीटी में साइन इन किया जा रहा है..."</string>
+    <string name="checking_access" formatted="false">"पहुंच की जाँच की जा रही है..."</string>
+    <string name="login_cancelled" formatted="false">"साइन-इन रद्द कर दिया गया. साइन इन करने के लिए सिस्टम ब्राउज़र का उपयोग करें."</string>
+    <string name="back" formatted="false">"वापस"</string>
+    <string name="no_mic" formatted="false">"16 kHz को सपोर्ट करने वाला कोई माइक्रोफ़ोन नहीं मिला।"</string>
+    <string name="mic_busy" formatted="false">"माइक्रोफ़ोन व्यस्त या अक्षम है."</string>
+    <string name="recording" formatted="false">"रिकॉर्डिंग"</string>
+    <string name="recording_error" formatted="false">"रिकॉर्डिंग अप्रत्याशित रूप से बंद हो गई. माइक्रोफ़ोन की जाँच करें."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"कोई भाषण नहीं मिला. माइक्रोफ़ोन पहुंच की जाँच करें और पुनः प्रयास करें।"</string>
+    <string name="recognizing" formatted="false">"वाणी को पहचानना"</string>
+    <string name="unclear" formatted="false">"मुहावरा समझ नहीं आया. कृपया इसे दोहराएँ."</string>
+    <string name="record_failed" formatted="false">"रिकॉर्ड नहीं किया जा सका. माइक्रोफ़ोन पहुंच और पृष्ठभूमि प्रतिबंधों की जाँच करें।"</string>
+    <string name="recognize_failed" formatted="false">"वाक् पहचान विफल. खाली स्थान की जांच करें और ऐप को पुनरारंभ करें।"</string>
+    <string name="editing_status" formatted="false">"संपादन"</string>
+    <string name="timeout" formatted="false">"समय समााप्त।"</string>
+    <string name="editor_changed" formatted="false">"इनपुट फ़ील्ड या कर्सर बदल गया. डिक्टेशन रद्द कर दिया गया."</string>
+    <string name="dictation_cancelled" formatted="false">"डिक्टेशन रद्द कर दिया गया."</string>
+    <string name="overlay_failed" formatted="false">"माइक्रोफ़ोन नहीं दिखाया जा सका. पहुंच-योग्यता सेटिंग जांचें."</string>
+    <string name="start_dictation" formatted="false">"श्रुतलेख प्रारंभ करें. हिलने के लिए पकड़ें."</string>
+    <string name="hold_cancel" formatted="false">"रद्द करने के लिए दबाए रखें."</string>
+    <string name="start" formatted="false">"प्रारंभ करें"</string>
+    <string name="finishing" formatted="false">"समापन"</string>
+    <string name="deselect" formatted="false">"निर्देश देने से पहले चयन साफ़ करें."</string>
+    <string name="mic_permission" formatted="false">"Diktovka 27 के लिए माइक्रोफ़ोन एक्सेस की अनुमति दें।"</string>
+    <string name="select_again" formatted="false">"इनपुट फ़ील्ड फिर से चुनें."</string>
+    <string name="starting" formatted="false">"शुरू हो रहा है..."</string>
+    <string name="insert_original" formatted="false">"बिना संपादन के सम्मिलित करें"</string>
+    <string name="insert_failed" formatted="false">"ऐप ने टेक्स्ट स्वीकार नहीं किया."</string>
+    <string name="test_dictation" formatted="false">"श्रुतलेख परीक्षण"</string>
+    <string name="tap_mic" formatted="false">"कीबोर्ड के ऊपर माइक्रोफ़ोन टैप करें"</string>
+    <string name="timed_out" formatted="false">"समय समाप्त हो गया. पुनः प्रयास करें।"</string>
+    <string name="enter_text" formatted="false">"टेक्स्ट टाइप करें"</string>
+    <string name="listen" formatted="false">"सुनो"</string>
+    <string name="swap" formatted="false">"भाषाओं की अदला-बदली करें"</string>
+    <string name="clear_both" formatted="false">"दोनों वाक्यांश साफ़ करें"</string>
+    <string name="choose_language" formatted="false">"भाषा चुनें"</string>
+    <string name="your_phrase" formatted="false">"आपका वाक्यांश"</string>
+    <string name="their_phrase" formatted="false">"अन्य वक्ता का वाक्यांश"</string>
+    <string name="stop" formatted="false">"रुकें"</string>
+    <string name="abort" formatted="false">"रद्द करें"</string>
+    <string name="speak_language" formatted="false">"बोलो"</string>
+    <string name="select_mic" formatted="false">"एक माइक्रोफ़ोन चुनें"</string>
+    <string name="login_translate" formatted="false">"अनुवाद करने के लिए साइन इन करें"</string>
+    <string name="speaker_language" formatted="false">"वक्ता की भाषा"</string>
+    <string name="enter_phrase" formatted="false">"एक वाक्यांश दर्ज करें"</string>
+    <string name="translate" formatted="false">"अनुवाद करें"</string>
+    <string name="recognizing_wait" formatted="false">"वाणी को पहचानना..."</string>
+    <string name="record_interrupted" formatted="false">"रिकॉर्डिंग बाधित हुई."</string>
+    <string name="preparing" formatted="false">"तैयारी हो रही है..."</string>
+    <string name="no_recognizer" formatted="false">"कोई वाक् पहचान सेवा नहीं. इसके बजाय टेक्स्ट टाइप करें."</string>
+    <string name="recognition" formatted="false">"वाक् पहचान"</string>
+    <string name="cloud_permission" formatted="false">"ऑन-डिवाइस पहचान अनुपलब्ध है. एंड्रॉइड भाषण सेवा प्रदाता को ऑडियो भेज सकता है। इसे एक वाक्यांश के लिए अनुमति दें?"</string>
+    <string name="allow" formatted="false">"अनुमति दें"</string>
+    <string name="speak_now" formatted="false">"अभी बोलो"</string>
+    <string name="listening" formatted="false">"रिकॉर्डिंग..."</string>
+    <string name="try_again" formatted="false">"मुहावरा समझ नहीं आया. पुनः प्रयास करें।"</string>
+    <string name="allow_mic" formatted="false">"माइक्रोफ़ोन एक्सेस की अनुमति दें."</string>
+    <string name="no_result" formatted="false">"वाणी पहचानी नहीं गई. भाषा पैक जांचें या टेक्स्ट टाइप करें।"</string>
+    <string name="repeat_phrase" formatted="false">"वाक्यांश दोहराएँ."</string>
+    <string name="type_instead" formatted="false">"वाक् पहचान अनुपलब्ध. इसके बजाय टेक्स्ट टाइप करें."</string>
+    <string name="translating" formatted="false">"अनुवाद हो रहा है..."</string>
+    <string name="tts_too_long" formatted="false">"यह वाक्यांश ज़ोर से पढ़ने के लिए बहुत लंबा है।"</string>
+    <string name="check_voices" formatted="false">"एंड्रॉइड पर इंस्टॉल की गई आवाजों की जांच करें।"</string>
+    <string name="login_success" formatted="false">"प्रतिक्रिया प्राप्त हुई. साइन इन करना समाप्त करने के लिए ऐप पर वापस लौटें।"</string>
+    <string name="login_failed" formatted="false">"साइन-इन विफल. ऐप पर वापस लौटें और पुनः प्रयास करें।"</string>
+    <string name="login_timeout" formatted="false">"साइन-इन का समय समाप्त हो गया. पुनः प्रयास करें।"</string>
+    <string name="code_expired" formatted="false">"साइन-इन कोड समाप्त हो गया. एक खाता चुनें और फिर से साइन इन करें।"</string>
+    <string name="chatgpt_account" formatted="false">"चैटजीपीटी खाता"</string>
+    <string name="no_plan" formatted="false">"बिना योजना पहुंच के साइन इन किया गया. ऐप को अपने चैटजीपीटी प्लान का उपयोग करने की अनुमति दें।"</string>
+    <string name="refresh_models" formatted="false">"मॉडलों की सूची ताज़ा करें."</string>
+    <string name="connect_account" formatted="false">"ऐप सेटिंग में चैटजीपीटी कनेक्ट करें।"</string>
+    <string name="key_unavailable" formatted="false">"Android कुंजी अनुपलब्ध. अपने डिवाइस को अनलॉक करें और पुनः प्रयास करें।"</string>
+    <string name="save_failed" formatted="false">"इस डिवाइस पर आपका साइन-इन सहेजा नहीं जा सका."</string>
+    <string name="invalid_response" formatted="false">"OpenAI प्रतिक्रिया को सत्यापित नहीं किया जा सका. पुनः साइन इन करें."</string>
+    <string name="permission_denied" formatted="false">"अनुमति नहीं दी गई. पुनः साइन इन करें या ऑफ़लाइन श्रुतलेख का उपयोग करें।"</string>
+    <string name="no_models" formatted="false">"OpenAI ने कोई उपलब्ध मॉडल नहीं लौटाया। अपनी योजना का उपयोग करने की अनुमति की जाँच करें।"</string>
+    <string name="answer_long" formatted="false">"प्रतिक्रिया बहुत लंबी है."</string>
+    <string name="refusal" formatted="false">"ChatGPT ने अनुरोध अस्वीकार कर दिया."</string>
+    <string name="answer_large" formatted="false">"प्रतिक्रिया बहुत बड़ी है."</string>
+    <string name="interrupted" formatted="false">"प्रसंस्करण बाधित हुआ."</string>
+    <string name="invalid_text" formatted="false">"प्रतिक्रिया सम्मिलित नहीं की जा सकती."</string>
+    <string name="not_finished" formatted="false">"ChatGPT ने प्रोसेसिंग पूरी नहीं की."</string>
+    <string name="incomplete" formatted="false">"कनेक्शन टूट गया। अधूरा उत्तर नहीं डाला गया."</string>
+    <string name="reauthorize" formatted="false">"ऐप सेटिंग में ChatGPT में फिर से साइन इन करें।"</string>
+    <string name="access_denied" formatted="false">"OpenAI ने पहुंच से इनकार कर दिया. अनुमतियाँ, क्षेत्र और योजना उपलब्धता की जाँच करें।"</string>
+    <string name="usage_limit" formatted="false">"चैटजीपीटी की सीमा पूरी हो गई. सेटिंग्स में उपयोग और सीमाएँ खोलें।"</string>
+    <string name="openai_error" formatted="false">"ओपनएआई त्रुटि"</string>
+    <string name="check_account" formatted="false">"अपना साइन-इन और चयनित मॉडल जांचें।"</string>
+    <string name="network_timeout" formatted="false">"समय समााप्त। अपना इंटरनेट कनेक्शन जांचें."</string>
+    <string name="no_connection" formatted="false">"OpenAI तक नहीं पहुंच सका. अपना इंटरनेट कनेक्शन जांचें."</string>
+    <string name="verify_failed" formatted="false">"प्रतिक्रिया सत्यापित नहीं कर सका. दिनांक और समय जांचें और फिर से साइन इन करें।"</string>
+    <string name="large_response" formatted="false">"OpenAI प्रतिक्रिया बहुत बड़ी है."</string>
+    <string name="app_language" formatted="false">"ऐप भाषा"</string>
+    <string name="original_style" formatted="false">"जैसा बोला गया"</string>
+    <string name="friendly" formatted="false">"मिलनसार"</string>
+    <string name="business" formatted="false">"पेशेवर"</string>
+    <string name="technical" formatted="false">"तकनीकी"</string>
+    <string name="brief" formatted="false">"संक्षिप्त"</string>
+    <string name="gen_z" formatted="false">"जेन ज़ेड कठबोली"</string>
+    <string name="no_swearing" formatted="false">"कोई अपवित्रता नहीं"</string>
+    <string name="swearing" formatted="false">"अभद्रता के साथ"</string>
+    <string name="why" formatted="false">"यह सेवा कीबोर्ड के ऊपर एक माइक्रोफ़ोन दिखाती है और चयनित फ़ील्ड में टेक्स्ट डालती है। रिकॉर्ड करने के लिए टैप करें. जब संपादन सक्षम होता है, तो टेक्स्ट ChatGPT पर चला जाता है। ऐप संदेश नहीं भेजता."</string>
+</resources>

@@ -1,5 +1,7 @@
 package dev.diktovka27;
 
+import static dev.diktovka27.Ui.t;
+
 import android.app.AlertDialog;
 import android.content.*;
 import android.os.Bundle;
@@ -32,7 +34,7 @@ final class Conversation implements Engine.Listener {
     private TextToSpeech tts;
     private boolean voiceReady;
     private int pendingVoice=-1;
-    private final Runnable timeout=()->{if(side!=-1)end("Время ожидания истекло. Повторите попытку.");};
+    private final Runnable timeout=()->{if(side!=-1)end(t(R.string.timed_out));};
 
     Conversation(Home home,SharedPreferences prefs){
         h=home;this.prefs=prefs;
@@ -53,8 +55,8 @@ final class Conversation implements Engine.Listener {
             title.setCompoundDrawablePadding(h.dp(3));title.setFocusable(true);
             title.setSoundEffectsEnabled(false);
             title.setOnClickListener(v->choose(index));
-            h.icon(head,R.drawable.type,"Ввести текст",false,()->edit(index));
-            speaker[i]=h.icon(head,R.drawable.say,"Прослушать",false,()->speak(index));
+            h.icon(head,R.drawable.type,t(R.string.enter_text),false,()->edit(index));
+            speaker[i]=h.icon(head,R.drawable.say,t(R.string.listen),false,()->speak(index));
             h.line(panel);
             content[i]=h.label(panel,"",18,NAVY,false,10);
             content[i].setMinHeight(h.dp(32));content[i].setTextIsSelectable(true);
@@ -64,7 +66,7 @@ final class Conversation implements Engine.Listener {
             mic[i].setOnLongClickListener(v->{if(side==-1)return false;end("");return true;});
         }
         LinearLayout tools=h.row(h.body,7);
-        h.icon(tools,R.drawable.flip,"Поменять языки местами",true,()->{
+        h.icon(tools,R.drawable.flip,t(R.string.swap),true,()->{
             end("");int old=lang[0];lang[0]=lang[1];lang[1]=old;
             String temp=phrase[0];phrase[0]=phrase[1];phrase[1]=temp;
             save();
@@ -72,9 +74,9 @@ final class Conversation implements Engine.Listener {
         status=h.label(tools,"",15,GRAY,false,0);status.setLayoutParams(h.weight());
         status.setGravity(Gravity.CENTER);status.setPaddingRelative(h.dp(8),0,h.dp(8),0);
         status.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
-        h.icon(tools,R.drawable.clear,"Очистить обе реплики",true,()->{phrase[0]=phrase[1]="";end("");});
+        h.icon(tools,R.drawable.clear,t(R.string.clear_both),true,()->{phrase[0]=phrase[1]="";end("");});
         if(!signed){
-            Button auth=h.button(h.body,"Войти в ChatGPT",Glass.FROST,TEAL,login);
+            Button auth=h.button(h.body,t(R.string.sign_in),Glass.FROST,TEAL,login);
             auth.setLayoutParams(h.box(5));
         }
         render();
@@ -84,10 +86,10 @@ final class Conversation implements Engine.Listener {
         for(int i=0;i<2;i++){
             String[] l=LANG[lang[i]];
             TextView title=titles[i];
-            title.setText(l[1]);title.setContentDescription("Выбрать язык. "+l[1]);
+            title.setText(Ui.language(lang[i]));title.setContentDescription(t(R.string.choose_language)+". "+Ui.language(lang[i]));
             boolean empty=phrase[i].isEmpty();
             content[i].setTextColor(empty?GRAY:NAVY);
-            content[i].setText(empty?(i==0?"Ваша фраза":"Фраза собеседника"):phrase[i]);
+            content[i].setText(empty?(i==0?t(R.string.your_phrase):t(R.string.their_phrase)):phrase[i]);
             speaker[i].setEnabled(!empty && side==-1);
             speaker[i].setAlpha(speaker[i].isEnabled()?1f:.42f);
             boolean active=side==i;
@@ -96,12 +98,12 @@ final class Conversation implements Engine.Listener {
             mic[i].setCompoundDrawablesRelative(active?null:h.glyph(R.drawable.microphone,21,WHITE),null,null,null);
             mic[i].setPaddingRelative(h.dp(20),h.dp(9),h.dp(40),h.dp(9));
             mic[i].setCompoundDrawablePadding(h.dp(3));
-            mic[i].setText(active?(listening?"Остановить":"Отменить"):l[2]);
-            mic[i].setContentDescription(active?mic[i].getText():"Говорить. "+l[1]);
+            mic[i].setText(active?(listening?t(R.string.stop):t(R.string.abort)):l[2]);
+            mic[i].setContentDescription(active?mic[i].getText():t(R.string.speak_language)+". "+Ui.language(lang[i]));
             mic[i].setEnabled(active||side==-1);
             mic[i].setAlpha(mic[i].isEnabled()?1f:.48f);
         }
-        if(side==-1)status.setText(signed?"Выберите микрофон":"Войдите для перевода");
+        if(side==-1)status.setText(signed?t(R.string.select_mic):t(R.string.login_translate));
     }
     private void save(){
         prefs.edit().putInt("from",lang[0]).putInt("to",lang[1]).apply();
@@ -110,8 +112,8 @@ final class Conversation implements Engine.Listener {
     private void choose(int i){
         if(side!=-1)end("");
         String[] names=new String[LANG.length];
-        for(int n=0;n<names.length;n++)names[n]=LANG[n][1]+(n==0?"":"  ·  "+LANG[n][2]);
-        new AlertDialog.Builder(h).setTitle("Язык собеседника").setSingleChoiceItems(names,lang[i],(d,n)->{
+        for(int n=0;n<names.length;n++)names[n]=Ui.pair(Ui.language(n),LANG[n][2]);
+        new AlertDialog.Builder(h).setTitle(t(R.string.speaker_language)).setSingleChoiceItems(names,lang[i],(d,n)->{
             d.dismiss();
             if(lang[i]==n)return;
             silence();
@@ -119,21 +121,21 @@ final class Conversation implements Engine.Listener {
                 lang[1-i]=lang[i];String temp=phrase[0];phrase[0]=phrase[1];phrase[1]=temp;
             }else phrase[i]=phrase[1-i]="";
             lang[i]=n;save();
-        }).setNegativeButton("Отмена",null).show();
+        }).setNegativeButton(t(R.string.cancel),null).show();
     }
     private void edit(int i){
         if(side!=-1)end("");
         if(!signed){login.run();return;}
         silence();
         LinearLayout pane=h.column();pane.setPadding(h.dp(18),0,h.dp(18),0);
-        EditText text=h.input(pane,"Введите фразу",3,4000);
+        EditText text=h.input(pane,t(R.string.enter_phrase),3,4000);
         text.setText(phrase[i]);text.setSelection(text.length());
         text.setImeHintLocales(android.os.LocaleList.forLanguageTags(LANG[lang[i]][0]));
-        AlertDialog dlg=new AlertDialog.Builder(h).setTitle(LANG[lang[i]][1]+" → "+LANG[lang[1-i]][1])
-            .setView(pane).setNegativeButton("Отмена",null).setPositiveButton("Перевести",null).create();
+        AlertDialog dlg=new AlertDialog.Builder(h).setTitle(Ui.language(lang[i])+" → "+Ui.language(lang[1-i]))
+            .setView(pane).setNegativeButton(t(R.string.cancel),null).setPositiveButton(t(R.string.translate),null).create();
         dlg.setOnShowListener(dialog->dlg.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener(v->{
             String source=text.getText().toString().trim();
-            if(source.isEmpty()){text.setError("Введите фразу");return;}
+            if(source.isEmpty()){text.setError(t(R.string.enter_phrase));return;}
             dlg.dismiss();
             if(visible && side==-1){side=i;translate(source);}
         }));
@@ -143,9 +145,9 @@ final class Conversation implements Engine.Listener {
         if(side!=-1){
             if(side!=i)return;
             if(translating||stopping){end("");return;}
-            stopping=true;render();status.setText("Распознавание…");
+            stopping=true;render();status.setText(t(R.string.recognizing_wait));
             if(take!=null)take.stop.set(true);
-            else if(recognizer!=null)try{recognizer.stopListening();}catch(RuntimeException e){end("Запись прервана.");}
+            else if(recognizer!=null)try{recognizer.stopListening();}catch(RuntimeException e){end(t(R.string.record_interrupted));}
             return;
         }
         if(!signed){login.run();return;}
@@ -162,12 +164,12 @@ final class Conversation implements Engine.Listener {
         }
     }
     private void begin(int i){
-        side=i;generation++;render();status.setText("Подготовка…");
+        side=i;generation++;render();status.setText(t(R.string.preparing));
         Engine.ui.postDelayed(timeout,65000);
     }
-    @Override public void progress(Engine.Take t,String s){
+    @Override public void progress(Engine.Take t,boolean recording,String s){
         if(t!=take||!visible||stopping)return;
-        if(s.equals("Распознавание")){stopping=true;render();}
+        if(!recording){stopping=true;render();}
         status.setText(s);
     }
     @Override public void result(Engine.Take t,String raw,String corrected,String error){
@@ -179,13 +181,13 @@ final class Conversation implements Engine.Listener {
     private void confirm(int i){
         boolean available;
         try{available=SpeechRecognizer.isRecognitionAvailable(h);}catch(RuntimeException e){available=false;}
-        if(!available){end("Нет службы распознавания. Введите текст с клавиатуры.");return;}
+        if(!available){end(t(R.string.no_recognizer));return;}
         int request=generation;
-        new AlertDialog.Builder(h).setTitle("Распознавание речи")
-            .setMessage("Локальное распознавание недоступно. Системная служба Android может передать аудио поставщику услуги. Разрешить для этой фразы?")
-            .setPositiveButton("Разрешить",(d,w)->{if(visible && generation==request)system(i,false);})
-            .setNeutralButton("Ввести текст",(d,w)->{if(visible && generation==request)edit(i);})
-            .setNegativeButton("Отмена",null).show();
+        new AlertDialog.Builder(h).setTitle(t(R.string.recognition))
+            .setMessage(t(R.string.cloud_permission))
+            .setPositiveButton(t(R.string.allow),(d,w)->{if(visible && generation==request)system(i,false);})
+            .setNeutralButton(t(R.string.enter_text),(d,w)->{if(visible && generation==request)edit(i);})
+            .setNegativeButton(t(R.string.cancel),null).show();
     }
     private void system(int i,boolean local){
         begin(i);
@@ -194,27 +196,27 @@ final class Conversation implements Engine.Listener {
             recognizer=local?SpeechRecognizer.createOnDeviceSpeechRecognizer(h):SpeechRecognizer.createSpeechRecognizer(h);
             recognizer.setRecognitionListener(new RecognitionListener(){
                 boolean current(){return visible&&generation==request&&recognizer!=null;}
-                public void onReadyForSpeech(Bundle p){if(current())status.setText("Говорите");}
-                public void onBeginningOfSpeech(){if(current())status.setText("Идёт запись…");}
+                public void onReadyForSpeech(Bundle p){if(current())status.setText(t(R.string.speak_now));}
+                public void onBeginningOfSpeech(){if(current())status.setText(t(R.string.listening));}
                 public void onRmsChanged(float v){}
                 public void onBufferReceived(byte[] v){}
                 public void onPartialResults(Bundle v){}
                 public void onEvent(int type,Bundle p){}
                 public void onEndOfSpeech(){
-                    if(current()){stopping=true;render();status.setText("Распознавание…");}
+                    if(current()){stopping=true;render();status.setText(t(R.string.recognizing_wait));}
                 }
                 public void onError(int code){
                     if(!current())return;
                     if(code==SpeechRecognizer.ERROR_NO_MATCH||code==SpeechRecognizer.ERROR_SPEECH_TIMEOUT)
-                        end("Не удалось разобрать фразу. Повторите ещё раз.");
-                    else if(code==SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS)end("Разрешите доступ к микрофону.");
+                        end(t(R.string.try_again));
+                    else if(code==SpeechRecognizer.ERROR_INSUFFICIENT_PERMISSIONS)end(t(R.string.allow_mic));
                     else if(local){end("");confirm(i);}
-                    else end("Речь не распознана. Проверьте языковой пакет или введите текст.");
+                    else end(t(R.string.no_result));
                 }
                 public void onResults(Bundle b){
                     if(!current())return;
                     ArrayList<String> r=b==null?null:b.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION);
-                    if(r==null||r.isEmpty()||r.get(0)==null||r.get(0).trim().isEmpty()){end("Повторите фразу.");return;}
+                    if(r==null||r.isEmpty()||r.get(0)==null||r.get(0).trim().isEmpty()){end(t(R.string.repeat_phrase));return;}
                     translate(r.get(0).trim());
                 }
             });
@@ -226,7 +228,7 @@ final class Conversation implements Engine.Listener {
                 .putExtra(RecognizerIntent.EXTRA_MAX_RESULTS,1);
             recognizer.startListening(intent);
         }catch(RuntimeException e){
-            end(local?"":"Распознавание недоступно. Введите текст.");
+            end(local?"":t(R.string.type_instead));
             if(local)confirm(i);
         }
     }
@@ -243,7 +245,7 @@ final class Conversation implements Engine.Listener {
         String instructions=Options.translation(lang[side],lang[dest]);
         phrase[side]=source;phrase[dest]="";
         translating=true;
-        render();status.setText("Перевод…");
+        render();status.setText(t(R.string.translating));
         Engine.ui.removeCallbacks(timeout);Engine.ui.postDelayed(timeout,90000);
         AtomicBoolean signal=cancel=new AtomicBoolean();
         Context app=h.getApplicationContext();
@@ -286,15 +288,15 @@ final class Conversation implements Engine.Listener {
             }
             if(best==null || tts.setVoice(best)!=TextToSpeech.SUCCESS){voiceError();return;}
             if(phrase[index].length()>TextToSpeech.getMaxSpeechInputLength()){
-                status.setText("Фраза слишком длинная для озвучивания.");return;
+                status.setText(t(R.string.tts_too_long));return;
             }
-            status.setText("Выберите микрофон");
+            status.setText(t(R.string.select_mic));
             if(tts.speak(phrase[index],TextToSpeech.QUEUE_FLUSH,null,"phrase-"+generation)!=TextToSpeech.SUCCESS)voiceError();
         }catch(RuntimeException e){voiceError();}
     }
     private void voiceError(){
         pendingVoice=-1;
-        if(visible)status.setText("Проверьте установленные голоса Android.");
+        if(visible)status.setText(t(R.string.check_voices));
         if(!voiceReady&&tts!=null){try{tts.shutdown();}catch(RuntimeException ignored){}tts=null;}
     }
     private void silence(){

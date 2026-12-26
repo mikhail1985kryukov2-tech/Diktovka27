@@ -1,5 +1,7 @@
 package dev.diktovka27;
 
+import static dev.diktovka27.Ui.t;
+
 import android.content.*;
 import android.security.keystore.*;
 import javax.crypto.*;
@@ -17,7 +19,7 @@ final class Vault {
         KeyStore ks=KeyStore.getInstance("AndroidKeyStore");ks.load(null);
         Key k=ks.getKey(ALIAS,null);
         if(k!=null)return (SecretKey)k;
-        if(!create)throw new Problem("Ключ Android недоступен. Разблокируйте устройство и повторите попытку.");
+        if(!create)throw new Problem(t(R.string.key_unavailable));
         KeyGenerator g=KeyGenerator.getInstance(KeyProperties.KEY_ALGORITHM_AES,"AndroidKeyStore");
         g.init(new KeyGenParameterSpec.Builder(ALIAS,KeyProperties.PURPOSE_ENCRYPT | KeyProperties.PURPOSE_DECRYPT)
             .setBlockModes(KeyProperties.BLOCK_MODE_GCM).setEncryptionPaddings(KeyProperties.ENCRYPTION_PADDING_NONE)
@@ -44,7 +46,7 @@ final class Vault {
         Cipher cipher=Cipher.getInstance("AES/GCM/NoPadding");
         cipher.init(Cipher.ENCRYPT_MODE,key(true));
         String raw=b64(cipher.getIV())+"."+b64(cipher.doFinal(root.toString().getBytes(UTF_8)));
-        if(!prefs.edit().putString("credentials",raw).commit())throw new Problem("Не удалось сохранить вход на устройстве.");
+        if(!prefs.edit().putString("credentials",raw).commit())throw new Problem(t(R.string.save_failed));
     }
     String current(){return root.optString("active","");}
     JSONObject selected(){return users.optJSONObject(current());}

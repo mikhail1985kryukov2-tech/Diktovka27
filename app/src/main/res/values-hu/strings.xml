@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Frissítések"</string>
+    <string name="update_failed" formatted="false">"Nem sikerült elérni a GitHubot. Próbálja újra később."</string>
+    <string name="up_to_date" formatted="false">"Naprakész. Telepített verzió"</string>
+    <string name="new_version" formatted="false">"Új verzió elérhető"</string>
+    <string name="release_intro" formatted="false">"Ez megnyitja a kiadást a GitHubon. Az adatok megőrzéséhez telepítse az APK-t a jelenlegi verzió fölé."</string>
+    <string name="open_github" formatted="false">"Nyissa meg a GitHubot"</string>
+    <string name="later" formatted="false">"Később"</string>
+    <string name="hide_version" formatted="false">"Elrejteni a következő verzióig"</string>
+    <string name="update_now" formatted="false">"Frissítés a GitHubon"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Az Android tárhely nem érhető el. Oldja fel a telefon zárolását, és próbálja újra."</string>
+    <string name="account_connected" formatted="false">"Fiók csatlakoztatva"</string>
+    <string name="usage_note" formatted="false">"A szöveg szerkesztéséhez és fordításához használja a ChatGPT-csomag keretét vagy a rendelkezésre álló krediteket."</string>
+    <string name="done" formatted="false">"Kész"</string>
+    <string name="limits" formatted="false">"Korlátok"</string>
+    <string name="settings" formatted="false">"Beállítások elemre"</string>
+    <string name="complete_login" formatted="false">"Öt percen belül fejezze be a bejelentkezést a böngészőn keresztül."</string>
+    <string name="cancel_login" formatted="false">"A bejelentkezés megszakítása"</string>
+    <string name="dictation" formatted="false">"Diktálás"</string>
+    <string name="conversation" formatted="false">"Beszélgetés"</string>
+    <string name="full_required" formatted="false">"Teljes verzió szükséges"</string>
+    <string name="missing_model" formatted="false">"Ez a kis frissítés meglévő beszédfájlokat igényel. Telepítse ugyanazon vagy újabb verzió teljes APK-ját az alkalmazás eltávolítása nélkül."</string>
+    <string name="open_releases" formatted="false">"Kiadások megtekintése"</string>
+    <string name="preparing_model" formatted="false">"Beszédfelismerés előkészítése…"</string>
+    <string name="model_failed" formatted="false">"Nem sikerült telepíteni a beszédmodellt"</string>
+    <string name="model_space" formatted="false">"A modell kicsomagolásához 250 MB szabad területre van szüksége."</string>
+    <string name="retry" formatted="false">"Próbáld újra"</string>
+    <string name="mic_access" formatted="false">"Mikrofon hozzáférés"</string>
+    <string name="mic_note" formatted="false">"A felvétel akkor kezdődik, amikor megérinti a mikrofont."</string>
+    <string name="grant_access" formatted="false">"Hozzáférés engedélyezése"</string>
+    <string name="voice_input" formatted="false">"Hangbemenet"</string>
+    <string name="enable_note" formatted="false">"Engedélyezze a Diktovka 27-et az Android kisegítő lehetőségek beállításaiban. A mikrofon megjelenik a billentyűzet felett."</string>
+    <string name="enable_service" formatted="false">"Szolgáltatás engedélyezése"</string>
+    <string name="android_setup" formatted="false">"Android beállítás"</string>
+    <string name="editing" formatted="false">"Szövegszerkesztés"</string>
+    <string name="editing_note" formatted="false">"A ChatGPT megkapja a szöveget szerkesztésre. A hang a telefonon marad."</string>
+    <string name="sign_in" formatted="false">"Jelentkezzen be a ChatGPT-be"</string>
+    <string name="dictate_offline" formatted="false">"Diktáljon offline módban"</string>
+    <string name="ready" formatted="false">"Kész"</string>
+    <string name="try_dictation" formatted="false">"Próbáld ki a diktálást"</string>
+    <string name="no_edit" formatted="false">"Nincs szerkesztés"</string>
+    <string name="with_chatgpt" formatted="false">"A ChatGPT-vel"</string>
+    <string name="edit_chatgpt" formatted="false">"Szerkesztés a ChatGPT-vel"</string>
+    <string name="edit_permission" formatted="false">"A ChatGPT megkapja a felismert szöveget szerkesztés céljából. A hang a telefonon marad."</string>
+    <string name="login" formatted="false">"Jelentkezzen be"</string>
+    <string name="cancel" formatted="false">"Mégse"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT stílus"</string>
+    <string name="style" formatted="false">"Stílus"</string>
+    <string name="message_style" formatted="false">"Üzenet stílusa"</string>
+    <string name="vocabulary" formatted="false">"Szóválasztás"</string>
+    <string name="stop_recording" formatted="false">"Állítsa le a felvételt"</string>
+    <string name="pause_short" formatted="false">"1,5 mp szünet"</string>
+    <string name="pause_long" formatted="false">"3 s szünet"</string>
+    <string name="manual" formatted="false">"Manuálisan"</string>
+    <string name="close" formatted="false">"Bezárás"</string>
+    <string name="switch_sound" formatted="false">"Váltó hang"</string>
+    <string name="accounts" formatted="false">"Fiókok"</string>
+    <string name="model" formatted="false">"Modell"</string>
+    <string name="choose" formatted="false">"Válasszon"</string>
+    <string name="loading_models" formatted="false">"Modellek betöltése…"</string>
+    <string name="usage" formatted="false">"Használat és korlátok"</string>
+    <string name="test_style" formatted="false">"Tesztstílus és kapcsolat"</string>
+    <string name="how_to" formatted="false">"Hogyan kell használni"</string>
+    <string name="check_now" formatted="false">"Ellenőrizze"</string>
+    <string name="checking_updates" formatted="false">"Frissítések keresése…"</string>
+    <string name="about" formatted="false">"Körülbelül"</string>
+    <string name="style_words" formatted="false">"Stílus és szóválasztás"</string>
+    <string name="test_cost" formatted="false">"Csak ez a minta kerül elküldésre a ChatGPT-nek. Ez egy kérést használ a tervből."</string>
+    <string name="working_sample" formatted="false">"Minta szerkesztése…"</string>
+    <string name="manual_settings" formatted="false">"Nyissa meg manuálisan a beállításokat."</string>
+    <string name="instructions" formatted="false">"Diktálás\nÉrintse meg a mikrofont a billentyűzet felett. Érintse meg újra a leállításhoz, vagy tartsa lenyomva a megszakításhoz. Egy felvétel legfeljebb 30 másodpercig tarthat.\n\nFogja meg a mikrofont felvétel előtt, hogy áthelyezze a másik oldalra.\n\nSzerkesztés\nHa a kapcsolat megszakad, 15 másodperce van az eredeti szöveg beszúrására. Elküldés előtt ellenőrizze a neveket és a számokat.\n\nBeszélgetés\nVálasszon két nyelvet. Érintse meg a mikrofont a beszélő oldalán. A fordításhoz ChatGPT szükséges."</string>
+    <string name="setup_text" formatted="false">"Engedélyezze a Diktovka 27-et az Android kisegítő lehetőségek beállításaiban. Tartsa meg jelenlegi billentyűzetét.\n\nHa az Android korlátozza a hozzáférést, nyissa meg az alkalmazás információs képernyőjét. A korlátozott beállítások engedélyezése a jobb felső menüben jelenhet meg. Csak azoknak az alkalmazásoknak biztosítson hozzáférést, amelyekben megbízik.\n\nHa a mikrofon eltűnik a telefon lezárása után, ellenőrizze az automatikus indítást, a háttértevékenységet és az akkumulátor beállításait."</string>
+    <string name="app_info" formatted="false">"Alkalmazásinformációk"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Hangbevitel és beszédfordítás.\n\nDiktálás\nA készülék felismeri az orosz beszédet. Az alkalmazás a kurzor mindkét oldalán egy-egy karaktert ellenőrzi a szóközök szempontjából. Nem küldi el a beszélgetési előzményeket.\n\nBeszélgetés\nAz Android más nyelveket is felismer. Az online beszédfelismerés külön engedélyt igényel. A beszédlejátszás a telepített hangoktól függ.\n\nAdatok\nCsak az aktuális szöveg és utasítások kerülnek az OpenAI-ba szerkesztésre vagy fordításra. Az alkalmazás nem menti a hangot vagy az előzményeket lemezre. Az Android Keystore védi a bejelentkezési adatokat.\n\nFrissítések\nAz alkalmazás megnyitásakor ellenőrzi a GitHub legújabb kiadását. Ezek az ellenőrzések nem tartalmaznak szöveget, hangot vagy bejelentkezési adatokat.\n\nA beszédfelismerés a Govorun 2 2.3.2-es verzióján alapul, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 és Silero VAD. A licencek benne vannak."</string>
+    <string name="choose_model" formatted="false">"Válasszon modellt"</string>
+    <string name="saving" formatted="false">"Mentés…"</string>
+    <string name="unfinished_login" formatted="false">"A bejelentkezés nem fejeződött be"</string>
+    <string name="new_account" formatted="false">"Adjon hozzá egy másik fiókot"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT-fiókok"</string>
+    <string name="select_account" formatted="false">"Válasszon fiókot"</string>
+    <string name="login_again" formatted="false">"Jelentkezzen be újra"</string>
+    <string name="sign_out" formatted="false">"Jelentkezzen ki"</string>
+    <string name="signing_out" formatted="false">"Kijelentkezés…"</string>
+    <string name="signed_out" formatted="false">"Kijelentkezve."</string>
+    <string name="signed_out_local" formatted="false">"Kijelentkezve ezen az eszközön. Ellenőrizze a hozzáférést a ChatGPT beállításaiban."</string>
+    <string name="connecting" formatted="false">"Csatlakozás…"</string>
+    <string name="signing_in" formatted="false">"Bejelentkezés a ChatGPT-be…"</string>
+    <string name="checking_access" formatted="false">"Hozzáférés ellenőrzése…"</string>
+    <string name="login_cancelled" formatted="false">"Bejelentkezés megszakítva. Használjon rendszerböngészőt a bejelentkezéshez."</string>
+    <string name="back" formatted="false">"Vissza"</string>
+    <string name="no_mic" formatted="false">"Nem található 16 kHz-et támogató mikrofon."</string>
+    <string name="mic_busy" formatted="false">"A mikrofon foglalt vagy le van tiltva."</string>
+    <string name="recording" formatted="false">"Felvétel"</string>
+    <string name="recording_error" formatted="false">"A felvétel váratlanul leállt. Ellenőrizze a mikrofont."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Nem észlelt beszédet. Ellenőrizze a mikrofon hozzáférését, és próbálja újra."</string>
+    <string name="recognizing" formatted="false">"A beszéd felismerése"</string>
+    <string name="unclear" formatted="false">"Nem sikerült megérteni a kifejezést. Kérem ismételje meg."</string>
+    <string name="record_failed" formatted="false">"Nem sikerült rögzíteni. Ellenőrizze a mikrofonhoz való hozzáférést és a háttérkorlátozásokat."</string>
+    <string name="recognize_failed" formatted="false">"A beszédfelismerés nem sikerült. Ellenőrizze a szabad helyet, és indítsa újra az alkalmazást."</string>
+    <string name="editing_status" formatted="false">"Szerkesztés"</string>
+    <string name="timeout" formatted="false">"Időtúllépés."</string>
+    <string name="editor_changed" formatted="false">"A beviteli mező vagy a kurzor megváltozott. A diktálás törölve."</string>
+    <string name="dictation_cancelled" formatted="false">"A diktálás törölve."</string>
+    <string name="overlay_failed" formatted="false">"Nem sikerült megjeleníteni a mikrofont. Ellenőrizze a kisegítő lehetőségek beállításait."</string>
+    <string name="start_dictation" formatted="false">"Indítsa el a diktálást. Tartsa lenyomva a mozgáshoz."</string>
+    <string name="hold_cancel" formatted="false">"Tartsa lenyomva a törléshez."</string>
+    <string name="start" formatted="false">"Indítsa el"</string>
+    <string name="finishing" formatted="false">"Befejezés"</string>
+    <string name="deselect" formatted="false">"Diktálás előtt törölje a kijelölést."</string>
+    <string name="mic_permission" formatted="false">"Mikrofon-hozzáférés engedélyezése a Diktovka 27. szám alatt."</string>
+    <string name="select_again" formatted="false">"Válassza ki újra a beviteli mezőt."</string>
+    <string name="starting" formatted="false">"Indítás…"</string>
+    <string name="insert_original" formatted="false">"Beszúrás szerkesztés nélkül"</string>
+    <string name="insert_failed" formatted="false">"Az alkalmazás nem fogadta el a szöveget."</string>
+    <string name="test_dictation" formatted="false">"Diktálás teszt"</string>
+    <string name="tap_mic" formatted="false">"Érintse meg a mikrofont a billentyűzet felett"</string>
+    <string name="timed_out" formatted="false">"Időtúllépés. Próbáld újra."</string>
+    <string name="enter_text" formatted="false">"Írjon be szöveget"</string>
+    <string name="listen" formatted="false">"Figyelj"</string>
+    <string name="swap" formatted="false">"Cserélj nyelvet"</string>
+    <string name="clear_both" formatted="false">"Törölje mindkét kifejezést"</string>
+    <string name="choose_language" formatted="false">"Válasszon nyelvet"</string>
+    <string name="your_phrase" formatted="false">"A mondatod"</string>
+    <string name="their_phrase" formatted="false">"A másik előadó mondata"</string>
+    <string name="stop" formatted="false">"Állj"</string>
+    <string name="abort" formatted="false">"Mégse"</string>
+    <string name="speak_language" formatted="false">"Beszélj"</string>
+    <string name="select_mic" formatted="false">"Válassz egy mikrofont"</string>
+    <string name="login_translate" formatted="false">"Jelentkezzen be a fordításhoz"</string>
+    <string name="speaker_language" formatted="false">"A beszélő nyelve"</string>
+    <string name="enter_phrase" formatted="false">"Írjon be egy kifejezést"</string>
+    <string name="translate" formatted="false">"Fordítás"</string>
+    <string name="recognizing_wait" formatted="false">"A beszéd felismerése…"</string>
+    <string name="record_interrupted" formatted="false">"A felvétel megszakadt."</string>
+    <string name="preparing" formatted="false">"Felkészülés…"</string>
+    <string name="no_recognizer" formatted="false">"Nincs beszédfelismerő szolgáltatás. Írja be helyette a szöveget."</string>
+    <string name="recognition" formatted="false">"Beszédfelismerés"</string>
+    <string name="cloud_permission" formatted="false">"Az eszközön történő felismerés nem érhető el. Az Android hangot küldhet a beszédszolgáltatónak. Megengedi ezt egy kifejezésnek?"</string>
+    <string name="allow" formatted="false">"Engedélyezze"</string>
+    <string name="speak_now" formatted="false">"Most beszélj"</string>
+    <string name="listening" formatted="false">"Felvétel…"</string>
+    <string name="try_again" formatted="false">"Nem sikerült megérteni a kifejezést. Próbáld újra."</string>
+    <string name="allow_mic" formatted="false">"Mikrofon hozzáférés engedélyezése."</string>
+    <string name="no_result" formatted="false">"A beszédet nem ismeri fel. Ellenőrizze a nyelvi csomagot, vagy írja be a szöveget."</string>
+    <string name="repeat_phrase" formatted="false">"Ismételje meg a mondatot."</string>
+    <string name="type_instead" formatted="false">"A beszédfelismerés nem érhető el. Írja be helyette a szöveget."</string>
+    <string name="translating" formatted="false">"Fordítás…"</string>
+    <string name="tts_too_long" formatted="false">"Ez a kifejezés túl hosszú ahhoz, hogy felolvassák."</string>
+    <string name="check_voices" formatted="false">"Ellenőrizze az Androidra telepített hangokat."</string>
+    <string name="login_success" formatted="false">"Válasz érkezett. A bejelentkezés befejezéséhez térjen vissza az alkalmazáshoz."</string>
+    <string name="login_failed" formatted="false">"Sikertelen bejelentkezés. Térjen vissza az alkalmazáshoz, és próbálja újra."</string>
+    <string name="login_timeout" formatted="false">"A bejelentkezés időtúllépése lejárt. Próbáld újra."</string>
+    <string name="code_expired" formatted="false">"A bejelentkezési kód lejárt. Válasszon fiókot, és jelentkezzen be újra."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT-fiók"</string>
+    <string name="no_plan" formatted="false">"Előfizetés nélkül bejelentkezett. Engedélyezze az alkalmazás számára a ChatGPT-csomag használatát."</string>
+    <string name="refresh_models" formatted="false">"Frissítse a modellek listáját."</string>
+    <string name="connect_account" formatted="false">"Csatlakoztassa a ChatGPT-t az alkalmazás beállításaiban."</string>
+    <string name="key_unavailable" formatted="false">"Android-kulcs nem érhető el. Oldja fel az eszköz zárolását, és próbálja újra."</string>
+    <string name="save_failed" formatted="false">"Nem sikerült menteni a bejelentkezést ezen az eszközön."</string>
+    <string name="invalid_response" formatted="false">"Nem sikerült ellenőrizni az OpenAI választ. Jelentkezzen be újra."</string>
+    <string name="permission_denied" formatted="false">"Az engedélyt nem adták meg. Jelentkezzen be újra, vagy használja az offline diktálást."</string>
+    <string name="no_models" formatted="false">"Az OpenAI nem adott vissza elérhető modelleket. Ellenőrizze a terv használati engedélyét."</string>
+    <string name="answer_long" formatted="false">"A válasz túl hosszú."</string>
+    <string name="refusal" formatted="false">"A ChatGPT elutasította a kérést."</string>
+    <string name="answer_large" formatted="false">"A válasz túl nagy."</string>
+    <string name="interrupted" formatted="false">"A feldolgozás megszakadt."</string>
+    <string name="invalid_text" formatted="false">"A választ nem lehet beilleszteni."</string>
+    <string name="not_finished" formatted="false">"A ChatGPT nem fejezte be a feldolgozást."</string>
+    <string name="incomplete" formatted="false">"Megszakadt a kapcsolat. A hiányos válasz nem került beillesztésre."</string>
+    <string name="reauthorize" formatted="false">"Jelentkezzen be újra a ChatGPT-be az alkalmazás beállításaiban."</string>
+    <string name="access_denied" formatted="false">"Az OpenAI megtagadta a hozzáférést. Ellenőrizze az engedélyeket, a régiót és a terv elérhetőségét."</string>
+    <string name="usage_limit" formatted="false">"Elérte a ChatGPT-korlátot. Nyissa meg a Használat és korlátozások részt a beállításokban."</string>
+    <string name="openai_error" formatted="false">"OpenAI hiba"</string>
+    <string name="check_account" formatted="false">"Ellenőrizze a bejelentkezését és a kiválasztott modellt."</string>
+    <string name="network_timeout" formatted="false">"Időtúllépés. Ellenőrizze az internetkapcsolatot."</string>
+    <string name="no_connection" formatted="false">"Nem sikerült elérni az OpenAI-t. Ellenőrizze az internetkapcsolatot."</string>
+    <string name="verify_failed" formatted="false">"Nem sikerült ellenőrizni a választ. Ellenőrizze a dátumot és az időt, majd jelentkezzen be újra."</string>
+    <string name="large_response" formatted="false">"Az OpenAI válasz túl nagy."</string>
+    <string name="app_language" formatted="false">"Alkalmazás nyelve"</string>
+    <string name="original_style" formatted="false">"Ahogy elhangzott"</string>
+    <string name="friendly" formatted="false">"Barátságos"</string>
+    <string name="business" formatted="false">"Profi"</string>
+    <string name="technical" formatted="false">"Műszaki"</string>
+    <string name="brief" formatted="false">"Tömör"</string>
+    <string name="gen_z" formatted="false">"Z generációs szleng"</string>
+    <string name="no_swearing" formatted="false">"Semmi trágárság"</string>
+    <string name="swearing" formatted="false">"Trágárságokkal"</string>
+    <string name="why" formatted="false">"Ez a szolgáltatás mikrofont jelenít meg a billentyűzet felett, és szöveget szúr be a kiválasztott mezőbe. Érintse meg a rögzítéshez. Ha a szerkesztés engedélyezve van, a szöveg a ChatGPT-be kerül. Az alkalmazás nem küld üzenetet."</string>
+</resources>

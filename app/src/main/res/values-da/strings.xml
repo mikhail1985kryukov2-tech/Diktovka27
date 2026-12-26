@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Opdateringer"</string>
+    <string name="update_failed" formatted="false">"Kunne ikke nå GitHub. Prøv igen senere."</string>
+    <string name="up_to_date" formatted="false">"Op til dato. Installeret version"</string>
+    <string name="new_version" formatted="false">"Ny version tilgængelig"</string>
+    <string name="release_intro" formatted="false">"Dette åbner udgivelsen på GitHub. Installer APK'en over den aktuelle version for at beholde dine data."</string>
+    <string name="open_github" formatted="false">"Åbn GitHub"</string>
+    <string name="later" formatted="false">"Senere"</string>
+    <string name="hide_version" formatted="false">"Skjul indtil næste version"</string>
+    <string name="update_now" formatted="false">"Opdatering på GitHub"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android-lagerplads er ikke tilgængelig. Lås din telefon op, og prøv igen."</string>
+    <string name="account_connected" formatted="false">"Konto tilsluttet"</string>
+    <string name="usage_note" formatted="false">"Redigering og oversættelse af tekst brug din ChatGPT-plangodtgørelse eller tilgængelige kreditter."</string>
+    <string name="done" formatted="false">"Færdig"</string>
+    <string name="limits" formatted="false">"Grænser"</string>
+    <string name="settings" formatted="false">"Indstillinger"</string>
+    <string name="complete_login" formatted="false">"Afslut med at logge ind via din browser inden for fem minutter."</string>
+    <string name="cancel_login" formatted="false">"Annuller login"</string>
+    <string name="dictation" formatted="false">"Diktat"</string>
+    <string name="conversation" formatted="false">"Samtale"</string>
+    <string name="full_required" formatted="false">"Fuld version påkrævet"</string>
+    <string name="missing_model" formatted="false">"Denne lille opdatering kræver eksisterende talefiler. Installer den fulde APK af den samme eller en nyere version uden at afinstallere appen."</string>
+    <string name="open_releases" formatted="false">"Se udgivelser"</string>
+    <string name="preparing_model" formatted="false">"Forbereder talegenkendelse..."</string>
+    <string name="model_failed" formatted="false">"Kunne ikke installere talemodellen"</string>
+    <string name="model_space" formatted="false">"Du skal bruge 250 MB ledig plads for at pakke modellen ud."</string>
+    <string name="retry" formatted="false">"Prøv igen"</string>
+    <string name="mic_access" formatted="false">"Mikrofonadgang"</string>
+    <string name="mic_note" formatted="false">"Optagelsen starter, når du trykker på mikrofonen."</string>
+    <string name="grant_access" formatted="false">"Tillad adgang"</string>
+    <string name="voice_input" formatted="false">"Stemmeinput"</string>
+    <string name="enable_note" formatted="false">"Aktiver Diktovka 27 i Android tilgængelighedsindstillinger. Mikrofonen vises over tastaturet."</string>
+    <string name="enable_service" formatted="false">"Aktiver tjeneste"</string>
+    <string name="android_setup" formatted="false">"Android opsætning"</string>
+    <string name="editing" formatted="false">"Tekstredigering"</string>
+    <string name="editing_note" formatted="false">"ChatGPT modtager teksten til redigering. Lyden forbliver på din telefon."</string>
+    <string name="sign_in" formatted="false">"Log ind på ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Dikter offline"</string>
+    <string name="ready" formatted="false">"Klar"</string>
+    <string name="try_dictation" formatted="false">"Prøv diktat"</string>
+    <string name="no_edit" formatted="false">"Ingen redigering"</string>
+    <string name="with_chatgpt" formatted="false">"Med ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Rediger med ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT modtager den genkendte tekst til redigering. Lyden forbliver på din telefon."</string>
+    <string name="login" formatted="false">"Log ind"</string>
+    <string name="cancel" formatted="false">"Annuller"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT stil"</string>
+    <string name="style" formatted="false">"Stil"</string>
+    <string name="message_style" formatted="false">"Beskedstil"</string>
+    <string name="vocabulary" formatted="false">"Ordvalg"</string>
+    <string name="stop_recording" formatted="false">"Stop optagelsen"</string>
+    <string name="pause_short" formatted="false">"1,5 s pause"</string>
+    <string name="pause_long" formatted="false">"3 s pause"</string>
+    <string name="manual" formatted="false">"Manuelt"</string>
+    <string name="close" formatted="false">"Luk"</string>
+    <string name="switch_sound" formatted="false">"Skifter lyd"</string>
+    <string name="accounts" formatted="false">"Regnskaber"</string>
+    <string name="model" formatted="false">"Model"</string>
+    <string name="choose" formatted="false">"Vælg"</string>
+    <string name="loading_models" formatted="false">"Indlæser modeller..."</string>
+    <string name="usage" formatted="false">"Anvendelse og grænser"</string>
+    <string name="test_style" formatted="false">"Test stil og forbindelse"</string>
+    <string name="how_to" formatted="false">"Sådan bruges"</string>
+    <string name="check_now" formatted="false">"Tjek"</string>
+    <string name="checking_updates" formatted="false">"Søger efter opdateringer..."</string>
+    <string name="about" formatted="false">"Om"</string>
+    <string name="style_words" formatted="false">"Stil og ordvalg"</string>
+    <string name="test_cost" formatted="false">"Kun denne prøve vil blive sendt til ChatGPT. Dette bruger én anmodning fra din plan."</string>
+    <string name="working_sample" formatted="false">"Redigerer prøven..."</string>
+    <string name="manual_settings" formatted="false">"Åbn indstillinger manuelt."</string>
+    <string name="instructions" formatted="false">"Diktat\nTryk på mikrofonen over tastaturet. Tryk igen for at stoppe eller hold for at annullere. En optagelse kan vare op til 30 sekunder.\n\nHold mikrofonen før optagelse for at flytte den til den anden side.\n\nRedigering\nHvis forbindelsen falder, har du 15 sekunder til at indsætte den originale tekst. Tjek navne og numre før afsendelse.\n\nSamtale\nVælg to sprog. Tryk på mikrofonen på siden af ​​den person, der taler. Oversættelse kræver ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Aktiver Diktovka 27 i Android tilgængelighedsindstillinger. Behold dit nuværende tastatur.\n\nHvis Android begrænser adgangen, skal du åbne appinfoskærmen. Tillad begrænsede indstillinger vises muligvis i menuen øverst til højre. Giv kun adgang til apps, du har tillid til.\n\nHvis mikrofonen forsvinder efter at have låst telefonen, skal du kontrollere automatisk opstart, baggrundsaktivitet og batteriindstillinger."</string>
+    <string name="app_info" formatted="false">"App info"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Stemmeinput og taleoversættelse.\n\nDiktat\nRussisk tale genkendes på din enhed. Appen kontrollerer et tegn på hver side af markøren for mellemrum. Det sender ikke din samtalehistorik.\n\nSamtale\nAndroid genkender andre sprog. Online talegenkendelse kræver særskilt tilladelse. Taleafspilning afhænger af installerede stemmer.\n\nData\nKun den aktuelle tekst og instruktioner går til OpenAI for redigering eller oversættelse. Appen gemmer ikke lyd eller historie på disken. Android Keystore beskytter logindata.\n\nOpdateringer\nAppen tjekker GitHub for den seneste udgivelse, når den åbnes. Disse kontroller inkluderer ikke tekst, lyd eller login-data.\n\nTalegenkendelse er baseret på Govorun 2 version 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 og Silero VAD. Licenser er inkluderet."</string>
+    <string name="choose_model" formatted="false">"Vælg en model"</string>
+    <string name="saving" formatted="false">"Gemmer..."</string>
+    <string name="unfinished_login" formatted="false">"Login ufuldstændig"</string>
+    <string name="new_account" formatted="false">"Tilføj en anden konto"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT konti"</string>
+    <string name="select_account" formatted="false">"Vælg konto"</string>
+    <string name="login_again" formatted="false">"Log ind igen"</string>
+    <string name="sign_out" formatted="false">"Log ud"</string>
+    <string name="signing_out" formatted="false">"Logger ud..."</string>
+    <string name="signed_out" formatted="false">"Logget ud."</string>
+    <string name="signed_out_local" formatted="false">"Logget ud på denne enhed. Tjek adgang i ChatGPT-indstillinger."</string>
+    <string name="connecting" formatted="false">"Opretter forbindelse..."</string>
+    <string name="signing_in" formatted="false">"Logger ind på ChatGPT..."</string>
+    <string name="checking_access" formatted="false">"Tjekker adgang..."</string>
+    <string name="login_cancelled" formatted="false">"Login annulleret. Brug en systembrowser til at logge ind."</string>
+    <string name="back" formatted="false">"Tilbage"</string>
+    <string name="no_mic" formatted="false">"Der blev ikke fundet nogen mikrofon, der understøtter 16 kHz."</string>
+    <string name="mic_busy" formatted="false">"Mikrofonen er optaget eller deaktiveret."</string>
+    <string name="recording" formatted="false">"Optagelse"</string>
+    <string name="recording_error" formatted="false">"Optagelsen stoppede uventet. Tjek mikrofonen."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Ingen tale registreret. Tjek mikrofonadgang, og prøv igen."</string>
+    <string name="recognizing" formatted="false">"Genkendende tale"</string>
+    <string name="unclear" formatted="false">"Kunne ikke forstå sætningen. Gentag det venligst."</string>
+    <string name="record_failed" formatted="false">"Kunne ikke optage. Tjek mikrofonadgang og baggrundsbegrænsninger."</string>
+    <string name="recognize_failed" formatted="false">"Talegenkendelse mislykkedes. Tjek ledig plads, og genstart appen."</string>
+    <string name="editing_status" formatted="false">"Redigering"</string>
+    <string name="timeout" formatted="false">"Timeout."</string>
+    <string name="editor_changed" formatted="false">"Indtastningsfeltet eller markøren er ændret. Diktat annulleret."</string>
+    <string name="dictation_cancelled" formatted="false">"Diktat annulleret."</string>
+    <string name="overlay_failed" formatted="false">"Kunne ikke vise mikrofonen. Tjek tilgængelighedsindstillinger."</string>
+    <string name="start_dictation" formatted="false">"Start diktat. Hold for at flytte."</string>
+    <string name="hold_cancel" formatted="false">"Hold for at annullere."</string>
+    <string name="start" formatted="false">"Start"</string>
+    <string name="finishing" formatted="false">"Efterbehandling"</string>
+    <string name="deselect" formatted="false">"Ryd valget før diktering."</string>
+    <string name="mic_permission" formatted="false">"Tillad mikrofonadgang til Diktovka 27."</string>
+    <string name="select_again" formatted="false">"Vælg indtastningsfeltet igen."</string>
+    <string name="starting" formatted="false">"Starter..."</string>
+    <string name="insert_original" formatted="false">"Indsæt uden redigering"</string>
+    <string name="insert_failed" formatted="false">"Appen accepterede ikke teksten."</string>
+    <string name="test_dictation" formatted="false">"Diktationsprøve"</string>
+    <string name="tap_mic" formatted="false">"Tryk på mikrofonen over tastaturet"</string>
+    <string name="timed_out" formatted="false">"Timeout. Prøv igen."</string>
+    <string name="enter_text" formatted="false">"Indtast tekst"</string>
+    <string name="listen" formatted="false">"Hør her"</string>
+    <string name="swap" formatted="false">"Skift sprog"</string>
+    <string name="clear_both" formatted="false">"Ryd begge sætninger"</string>
+    <string name="choose_language" formatted="false">"Vælg sprog"</string>
+    <string name="your_phrase" formatted="false">"Din sætning"</string>
+    <string name="their_phrase" formatted="false">"Anden talers sætning"</string>
+    <string name="stop" formatted="false">"Stop"</string>
+    <string name="abort" formatted="false">"Annuller"</string>
+    <string name="speak_language" formatted="false">"Tal"</string>
+    <string name="select_mic" formatted="false">"Vælg en mikrofon"</string>
+    <string name="login_translate" formatted="false">"Log ind for at oversætte"</string>
+    <string name="speaker_language" formatted="false">"Talerens sprog"</string>
+    <string name="enter_phrase" formatted="false">"Indtast en sætning"</string>
+    <string name="translate" formatted="false">"Oversæt"</string>
+    <string name="recognizing_wait" formatted="false">"Genkender tale..."</string>
+    <string name="record_interrupted" formatted="false">"Optagelse afbrudt."</string>
+    <string name="preparing" formatted="false">"Forbereder..."</string>
+    <string name="no_recognizer" formatted="false">"Ingen talegenkendelsestjeneste. Skriv teksten i stedet for."</string>
+    <string name="recognition" formatted="false">"Talegenkendelse"</string>
+    <string name="cloud_permission" formatted="false">"Genkendelse på enheden er ikke tilgængelig. Android sender muligvis lyd til taletjenesteudbyderen. Tillad dette for én sætning?"</string>
+    <string name="allow" formatted="false">"Tillad"</string>
+    <string name="speak_now" formatted="false">"Tal nu"</string>
+    <string name="listening" formatted="false">"Optager..."</string>
+    <string name="try_again" formatted="false">"Kunne ikke forstå sætningen. Prøv igen."</string>
+    <string name="allow_mic" formatted="false">"Tillad mikrofonadgang."</string>
+    <string name="no_result" formatted="false">"Tale ikke genkendt. Tjek sprogpakken, eller skriv teksten."</string>
+    <string name="repeat_phrase" formatted="false">"Gentag sætningen."</string>
+    <string name="type_instead" formatted="false">"Talegenkendelse er ikke tilgængelig. Skriv teksten i stedet for."</string>
+    <string name="translating" formatted="false">"Oversætter..."</string>
+    <string name="tts_too_long" formatted="false">"Denne sætning er for lang til at læse højt."</string>
+    <string name="check_voices" formatted="false">"Tjek de stemmer, der er installeret på Android."</string>
+    <string name="login_success" formatted="false">"Svar modtaget. Vend tilbage til appen for at afslutte login."</string>
+    <string name="login_failed" formatted="false">"Login mislykkedes. Vend tilbage til appen og prøv igen."</string>
+    <string name="login_timeout" formatted="false">"Log-in timeout. Prøv igen."</string>
+    <string name="code_expired" formatted="false">"Loginkoden er udløbet. Vælg en konto, og log ind igen."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT-konto"</string>
+    <string name="no_plan" formatted="false">"Logget ind uden planadgang. Tillad appen at bruge din ChatGPT-plan."</string>
+    <string name="refresh_models" formatted="false">"Opdater listen over modeller."</string>
+    <string name="connect_account" formatted="false">"Tilslut ChatGPT i appindstillingerne."</string>
+    <string name="key_unavailable" formatted="false">"Android-nøgle er ikke tilgængelig. Lås din enhed op, og prøv igen."</string>
+    <string name="save_failed" formatted="false">"Kunne ikke gemme dit login på denne enhed."</string>
+    <string name="invalid_response" formatted="false">"Kunne ikke bekræfte OpenAI-svaret. Log ind igen."</string>
+    <string name="permission_denied" formatted="false">"Tilladelse blev ikke givet. Log ind igen, eller brug offline diktering."</string>
+    <string name="no_models" formatted="false">"OpenAI returnerede ingen tilgængelige modeller. Tjek tilladelsen til at bruge din plan."</string>
+    <string name="answer_long" formatted="false">"Svaret er for langt."</string>
+    <string name="refusal" formatted="false">"ChatGPT afviste anmodningen."</string>
+    <string name="answer_large" formatted="false">"Svaret er for stort."</string>
+    <string name="interrupted" formatted="false">"Behandling afbrudt."</string>
+    <string name="invalid_text" formatted="false">"Svaret kan ikke indsættes."</string>
+    <string name="not_finished" formatted="false">"ChatGPT afsluttede ikke behandlingen."</string>
+    <string name="incomplete" formatted="false">"Forbindelse mistet. Det ufuldstændige svar blev ikke indsat."</string>
+    <string name="reauthorize" formatted="false">"Log ind på ChatGPT igen i appindstillingerne."</string>
+    <string name="access_denied" formatted="false">"OpenAI nægtede adgang. Tjek tilladelser, region og plan tilgængelighed."</string>
+    <string name="usage_limit" formatted="false">"ChatGPT-grænsen er nået. Åbn Brug og begrænsninger i indstillinger."</string>
+    <string name="openai_error" formatted="false">"OpenAI fejl"</string>
+    <string name="check_account" formatted="false">"Tjek dit login og den valgte model."</string>
+    <string name="network_timeout" formatted="false">"Timeout. Tjek din internetforbindelse."</string>
+    <string name="no_connection" formatted="false">"Kunne ikke nå OpenAI. Tjek din internetforbindelse."</string>
+    <string name="verify_failed" formatted="false">"Svaret kunne ikke bekræftes. Tjek dato og klokkeslæt, og log ind igen."</string>
+    <string name="large_response" formatted="false">"OpenAI-svaret er for stort."</string>
+    <string name="app_language" formatted="false">"App sprog"</string>
+    <string name="original_style" formatted="false">"Som talt"</string>
+    <string name="friendly" formatted="false">"Venlig"</string>
+    <string name="business" formatted="false">"Professionel"</string>
+    <string name="technical" formatted="false">"Teknisk"</string>
+    <string name="brief" formatted="false">"Kortfattet"</string>
+    <string name="gen_z" formatted="false">"Gen Z slang"</string>
+    <string name="no_swearing" formatted="false">"Ingen bandeord"</string>
+    <string name="swearing" formatted="false">"Med bandeord"</string>
+    <string name="why" formatted="false">"Denne tjeneste viser en mikrofon over tastaturet og indsætter tekst i det valgte felt. Tryk for at optage. Når redigering er aktiveret, går teksten til ChatGPT. Appen sender ikke beskeder."</string>
+</resources>

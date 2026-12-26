@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Päivitykset"</string>
+    <string name="update_failed" formatted="false">"GitHubiin ei saada yhteyttä. Yritä myöhemmin uudelleen."</string>
+    <string name="up_to_date" formatted="false">"Ajan tasalla. Asennettu versio"</string>
+    <string name="new_version" formatted="false">"Uusi versio saatavilla"</string>
+    <string name="release_intro" formatted="false">"Tämä avaa julkaisun GitHubissa. Asenna APK nykyisen version päälle säilyttääksesi tietosi."</string>
+    <string name="open_github" formatted="false">"Avaa GitHub"</string>
+    <string name="later" formatted="false">"Myöhemmin"</string>
+    <string name="hide_version" formatted="false">"Piilota seuraavaan versioon"</string>
+    <string name="update_now" formatted="false">"Päivitys GitHubissa"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android-tallennustila ei ole käytettävissä. Avaa puhelimen lukitus ja yritä uudelleen."</string>
+    <string name="account_connected" formatted="false">"Tili yhdistetty"</string>
+    <string name="usage_note" formatted="false">"Tekstin muokkaamiseen ja kääntämiseen käytetään ChatGPT-suunnitelmaasi tai käytettävissä olevia krediittejä."</string>
+    <string name="done" formatted="false">"Valmis"</string>
+    <string name="limits" formatted="false">"Rajoitukset"</string>
+    <string name="settings" formatted="false">"Asetukset"</string>
+    <string name="complete_login" formatted="false">"Viimeistele sisäänkirjautuminen selaimellasi viiden minuutin kuluessa."</string>
+    <string name="cancel_login" formatted="false">"Peru sisäänkirjautuminen"</string>
+    <string name="dictation" formatted="false">"Sanelu"</string>
+    <string name="conversation" formatted="false">"Keskustelu"</string>
+    <string name="full_required" formatted="false">"Täysi versio vaaditaan"</string>
+    <string name="missing_model" formatted="false">"Tämä pieni päivitys vaatii olemassa olevia puhetiedostoja. Asenna saman tai uudemman version täysi APK poistamatta sovellusta."</string>
+    <string name="open_releases" formatted="false">"Katso julkaisut"</string>
+    <string name="preparing_model" formatted="false">"Valmistellaan puheentunnistusta…"</string>
+    <string name="model_failed" formatted="false">"Puhemallia ei voitu asentaa"</string>
+    <string name="model_space" formatted="false">"Tarvitset 250 Mt vapaata tilaa mallin purkamiseen."</string>
+    <string name="retry" formatted="false">"Yritä uudelleen"</string>
+    <string name="mic_access" formatted="false">"Mikrofonin käyttöoikeus"</string>
+    <string name="mic_note" formatted="false">"Nauhoitus alkaa, kun kosketat mikrofonia."</string>
+    <string name="grant_access" formatted="false">"Salli pääsy"</string>
+    <string name="voice_input" formatted="false">"Äänisyöttö"</string>
+    <string name="enable_note" formatted="false">"Ota Diktovka 27 käyttöön Androidin esteettömyysasetuksissa. Mikrofoni tulee näkyviin näppäimistön yläpuolelle."</string>
+    <string name="enable_service" formatted="false">"Ota palvelu käyttöön"</string>
+    <string name="android_setup" formatted="false">"Android-asetukset"</string>
+    <string name="editing" formatted="false">"Tekstin muokkaus"</string>
+    <string name="editing_note" formatted="false">"ChatGPT vastaanottaa tekstin muokkausta varten. Ääni pysyy puhelimessasi."</string>
+    <string name="sign_in" formatted="false">"Kirjaudu sisään ChatGPT:hen"</string>
+    <string name="dictate_offline" formatted="false">"Sanele offline-tilassa"</string>
+    <string name="ready" formatted="false">"Valmis"</string>
+    <string name="try_dictation" formatted="false">"Kokeile sanelua"</string>
+    <string name="no_edit" formatted="false">"Ei muokkausta"</string>
+    <string name="with_chatgpt" formatted="false">"ChatGPT:n kanssa"</string>
+    <string name="edit_chatgpt" formatted="false">"Muokkaa ChatGPT:llä"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT vastaanottaa tunnistetun tekstin muokkausta varten. Ääni pysyy puhelimessasi."</string>
+    <string name="login" formatted="false">"Kirjaudu sisään"</string>
+    <string name="cancel" formatted="false">"Peruuta"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT-tyyli"</string>
+    <string name="style" formatted="false">"Tyyli"</string>
+    <string name="message_style" formatted="false">"Viestin tyyli"</string>
+    <string name="vocabulary" formatted="false">"Sanan valinta"</string>
+    <string name="stop_recording" formatted="false">"Lopeta tallennus"</string>
+    <string name="pause_short" formatted="false">"1,5 s tauko"</string>
+    <string name="pause_long" formatted="false">"3 s tauko"</string>
+    <string name="manual" formatted="false">"Manuaalisesti"</string>
+    <string name="close" formatted="false">"Sulje"</string>
+    <string name="switch_sound" formatted="false">"Vaihtoääni"</string>
+    <string name="accounts" formatted="false">"Tilit"</string>
+    <string name="model" formatted="false">"Malli"</string>
+    <string name="choose" formatted="false">"Valitse"</string>
+    <string name="loading_models" formatted="false">"Ladataan malleja…"</string>
+    <string name="usage" formatted="false">"Käyttö ja rajat"</string>
+    <string name="test_style" formatted="false">"Testaa tyyliä ja yhteyttä"</string>
+    <string name="how_to" formatted="false">"Kuinka käyttää"</string>
+    <string name="check_now" formatted="false">"Tarkista"</string>
+    <string name="checking_updates" formatted="false">"Tarkistetaan päivityksiä…"</string>
+    <string name="about" formatted="false">"Tietoja"</string>
+    <string name="style_words" formatted="false">"Tyyli ja sanavalinta"</string>
+    <string name="test_cost" formatted="false">"Vain tämä näyte lähetetään ChatGPT:lle. Tämä käyttää yhtä pyyntöä suunnitelmastasi."</string>
+    <string name="working_sample" formatted="false">"Muokataan näytettä…"</string>
+    <string name="manual_settings" formatted="false">"Avaa asetukset manuaalisesti."</string>
+    <string name="instructions" formatted="false">"Sanelu\nNapauta näppäimistön yläpuolella olevaa mikrofonia. Napauta uudelleen pysäyttääksesi tai pidä painettuna peruuttaaksesi. Tallennus voi kestää jopa 30 sekuntia.\n\nPidä mikrofonista kiinni ennen äänitystä siirtääksesi sen toiselle puolelle.\n\nMuokkaus\nJos yhteys katkeaa, sinulla on 15 sekuntia aikaa lisätä alkuperäinen teksti. Tarkista nimet ja numerot ennen lähettämistä.\n\nKeskustelu\nValitse kaksi kieltä. Napauta puhuvan henkilön puolella olevaa mikrofonia. Käännös vaatii ChatGPT:n."</string>
+    <string name="setup_text" formatted="false">"Ota Diktovka 27 käyttöön Androidin esteettömyysasetuksissa. Säilytä nykyinen näppäimistösi.\n\nJos Android rajoittaa käyttöä, avaa sovelluksen tietonäyttö. Salli rajoitetut asetukset voivat näkyä oikeassa yläkulmassa. Myönnä käyttöoikeus vain sovelluksille, joihin luotat.\n\nJos mikrofoni katoaa puhelimen lukitsemisen jälkeen, tarkista automaattinen käynnistys, taustatoiminta ja akun asetukset."</string>
+    <string name="app_info" formatted="false">"Sovelluksen tiedot"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Äänisyöttö ja puheen käännös.\n\nSanelu\nLaitteessasi tunnistetaan venäjänkielinen puhe. Sovellus tarkistaa yhden merkin osoittimen molemmilta puolilta välilyöntien varalta. Se ei lähetä keskusteluhistoriaasi.\n\nKeskustelu\nAndroid tunnistaa muita kieliä. Online-puheentunnistus vaatii erillisen luvan. Puheen toisto riippuu asennetuista äänistä.\n\nData\nVain nykyinen teksti ja ohjeet menevät OpenAI:lle muokkausta tai käännöstä varten. Sovellus ei tallenna ääntä tai historiaa levylle. Android Keystore suojaa kirjautumistietoja.\n\nPäivitykset\nSovellus tarkistaa avattaessa GitHubista uusimman julkaisun. Nämä tarkistukset eivät sisällä tekstiä, ääntä tai kirjautumistietoja.\n\nPuheentunnistus perustuu Govorun 2 -versioon 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 ja Silero VAD. Lisenssit sisältyvät hintaan."</string>
+    <string name="choose_model" formatted="false">"Valitse malli"</string>
+    <string name="saving" formatted="false">"Tallennetaan…"</string>
+    <string name="unfinished_login" formatted="false">"Kirjautuminen kesken"</string>
+    <string name="new_account" formatted="false">"Lisää toinen tili"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT-tilit"</string>
+    <string name="select_account" formatted="false">"Valitse tili"</string>
+    <string name="login_again" formatted="false">"Kirjaudu uudelleen sisään"</string>
+    <string name="sign_out" formatted="false">"Kirjaudu ulos"</string>
+    <string name="signing_out" formatted="false">"Kirjaudutaan ulos…"</string>
+    <string name="signed_out" formatted="false">"Kirjautunut ulos."</string>
+    <string name="signed_out_local" formatted="false">"Kirjautunut ulos tältä laitteelta. Tarkista pääsy ChatGPT-asetuksista."</string>
+    <string name="connecting" formatted="false">"Yhdistetään…"</string>
+    <string name="signing_in" formatted="false">"Kirjaudutaan sisään ChatGPT:hen…"</string>
+    <string name="checking_access" formatted="false">"Tarkistetaan pääsyä…"</string>
+    <string name="login_cancelled" formatted="false">"Kirjautuminen peruttu. Käytä järjestelmäselainta kirjautumiseen."</string>
+    <string name="back" formatted="false">"Takaisin"</string>
+    <string name="no_mic" formatted="false">"16 kHz:n taajuutta tukevaa mikrofonia ei löytynyt."</string>
+    <string name="mic_busy" formatted="false">"Mikrofoni on varattu tai poissa käytöstä."</string>
+    <string name="recording" formatted="false">"Tallennus"</string>
+    <string name="recording_error" formatted="false">"Tallennus pysähtyi odottamatta. Tarkista mikrofoni."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Puhetta ei havaittu. Tarkista mikrofonin käyttöoikeus ja yritä uudelleen."</string>
+    <string name="recognizing" formatted="false">"Puheen tunnistaminen"</string>
+    <string name="unclear" formatted="false">"Ei voinut ymmärtää lausetta. Ole hyvä ja toista se."</string>
+    <string name="record_failed" formatted="false">"Ei voitu tallentaa. Tarkista mikrofonin käyttö ja taustarajoitukset."</string>
+    <string name="recognize_failed" formatted="false">"Puheentunnistus epäonnistui. Tarkista vapaa tila ja käynnistä sovellus uudelleen."</string>
+    <string name="editing_status" formatted="false">"Muokkaus"</string>
+    <string name="timeout" formatted="false">"Aikakatkaisu."</string>
+    <string name="editor_changed" formatted="false">"Syöttökenttä tai kohdistin muuttui. Sanelu peruttu."</string>
+    <string name="dictation_cancelled" formatted="false">"Sanelu peruttu."</string>
+    <string name="overlay_failed" formatted="false">"Mikrofonia ei voitu näyttää. Tarkista esteettömyysasetukset."</string>
+    <string name="start_dictation" formatted="false">"Aloita sanelu. Pidä kiinni liikkuaksesi."</string>
+    <string name="hold_cancel" formatted="false">"Pidä painettuna peruuttaaksesi."</string>
+    <string name="start" formatted="false">"Aloita"</string>
+    <string name="finishing" formatted="false">"Viimeistely"</string>
+    <string name="deselect" formatted="false">"Tyhjennä valinta ennen sanelua."</string>
+    <string name="mic_permission" formatted="false">"Salli mikrofonin käyttö Diktovka 27:lle."</string>
+    <string name="select_again" formatted="false">"Valitse syöttökenttä uudelleen."</string>
+    <string name="starting" formatted="false">"Alkaen…"</string>
+    <string name="insert_original" formatted="false">"Lisää muokkaamatta"</string>
+    <string name="insert_failed" formatted="false">"Sovellus ei hyväksynyt tekstiä."</string>
+    <string name="test_dictation" formatted="false">"Sanelukoe"</string>
+    <string name="tap_mic" formatted="false">"Napauta näppäimistön yläpuolella olevaa mikrofonia"</string>
+    <string name="timed_out" formatted="false">"Aikakatkaisu. Yritä uudelleen."</string>
+    <string name="enter_text" formatted="false">"Kirjoita tekstiä"</string>
+    <string name="listen" formatted="false">"Kuuntele"</string>
+    <string name="swap" formatted="false">"Vaihda kieliä"</string>
+    <string name="clear_both" formatted="false">"Tyhjennä molemmat lauseet"</string>
+    <string name="choose_language" formatted="false">"Valitse kieli"</string>
+    <string name="your_phrase" formatted="false">"Sinun lauseesi"</string>
+    <string name="their_phrase" formatted="false">"Toisen puhujan lause"</string>
+    <string name="stop" formatted="false">"Pysähdy"</string>
+    <string name="abort" formatted="false">"Peruuta"</string>
+    <string name="speak_language" formatted="false">"Puhu"</string>
+    <string name="select_mic" formatted="false">"Valitse mikrofoni"</string>
+    <string name="login_translate" formatted="false">"Kirjaudu sisään kääntääksesi"</string>
+    <string name="speaker_language" formatted="false">"Puhujan kieli"</string>
+    <string name="enter_phrase" formatted="false">"Kirjoita lause"</string>
+    <string name="translate" formatted="false">"Käännä"</string>
+    <string name="recognizing_wait" formatted="false">"Puheen tunnistaminen…"</string>
+    <string name="record_interrupted" formatted="false">"Tallennus keskeytetty."</string>
+    <string name="preparing" formatted="false">"Valmistellaan…"</string>
+    <string name="no_recognizer" formatted="false">"Ei puheentunnistuspalvelua. Kirjoita sen sijaan teksti."</string>
+    <string name="recognition" formatted="false">"Puheentunnistus"</string>
+    <string name="cloud_permission" formatted="false">"Laitteen tunnistus ei ole käytettävissä. Android voi lähettää ääntä puhepalveluntarjoajalle. Sallitaanko tämä yhdelle lauseelle?"</string>
+    <string name="allow" formatted="false">"Salli"</string>
+    <string name="speak_now" formatted="false">"Puhu nyt"</string>
+    <string name="listening" formatted="false">"Tallennetaan…"</string>
+    <string name="try_again" formatted="false">"Ei voinut ymmärtää lausetta. Yritä uudelleen."</string>
+    <string name="allow_mic" formatted="false">"Salli mikrofonin käyttö."</string>
+    <string name="no_result" formatted="false">"Puhetta ei tunnistettu. Tarkista kielipaketti tai kirjoita teksti."</string>
+    <string name="repeat_phrase" formatted="false">"Toista lause."</string>
+    <string name="type_instead" formatted="false">"Puheentunnistus ei ole käytettävissä. Kirjoita sen sijaan teksti."</string>
+    <string name="translating" formatted="false">"Käännetään…"</string>
+    <string name="tts_too_long" formatted="false">"Tämä lause on liian pitkä ääneen luettavaksi."</string>
+    <string name="check_voices" formatted="false">"Tarkista Androidiin asennetut äänet."</string>
+    <string name="login_success" formatted="false">"Vastaus vastaanotettu. Palaa sovellukseen ja viimeistele kirjautuminen."</string>
+    <string name="login_failed" formatted="false">"Kirjautuminen epäonnistui. Palaa sovellukseen ja yritä uudelleen."</string>
+    <string name="login_timeout" formatted="false">"Kirjautuminen aikakatkaistiin. Yritä uudelleen."</string>
+    <string name="code_expired" formatted="false">"Kirjautumiskoodi on vanhentunut. Valitse tili ja kirjaudu sisään uudelleen."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT-tili"</string>
+    <string name="no_plan" formatted="false">"Kirjautunut sisään ilman käyttöoikeutta. Salli sovelluksen käyttää ChatGPT-suunnitelmaasi."</string>
+    <string name="refresh_models" formatted="false">"Päivitä malliluettelo."</string>
+    <string name="connect_account" formatted="false">"Yhdistä ChatGPT sovelluksen asetuksissa."</string>
+    <string name="key_unavailable" formatted="false">"Android-avain ei ole saatavilla. Avaa laitteesi lukitus ja yritä uudelleen."</string>
+    <string name="save_failed" formatted="false">"Kirjautumistasi ei voitu tallentaa tälle laitteelle."</string>
+    <string name="invalid_response" formatted="false">"OpenAI-vastausta ei voitu vahvistaa. Kirjaudu uudelleen sisään."</string>
+    <string name="permission_denied" formatted="false">"Lupaa ei myönnetty. Kirjaudu uudelleen sisään tai käytä offline-sanelua."</string>
+    <string name="no_models" formatted="false">"OpenAI ei palauttanut saatavilla olevia malleja. Tarkista suunnitelmasi käyttöoikeus."</string>
+    <string name="answer_long" formatted="false">"Vastaus liian pitkä."</string>
+    <string name="refusal" formatted="false">"ChatGPT hylkäsi pyynnön."</string>
+    <string name="answer_large" formatted="false">"Vastaus on liian suuri."</string>
+    <string name="interrupted" formatted="false">"Käsittely keskeytetty."</string>
+    <string name="invalid_text" formatted="false">"Vastausta ei voi lisätä."</string>
+    <string name="not_finished" formatted="false">"ChatGPT ei lopettanut käsittelyä."</string>
+    <string name="incomplete" formatted="false">"Yhteys katkesi. Epätäydellistä vastausta ei lisätty."</string>
+    <string name="reauthorize" formatted="false">"Kirjaudu ChatGPT:hen uudelleen sovelluksen asetuksista."</string>
+    <string name="access_denied" formatted="false">"OpenAI esti pääsyn. Tarkista käyttöoikeudet, alue ja suunnitelman saatavuus."</string>
+    <string name="usage_limit" formatted="false">"ChatGPT-raja saavutettu. Avaa Käyttö ja rajoitukset asetuksista."</string>
+    <string name="openai_error" formatted="false">"OpenAI-virhe"</string>
+    <string name="check_account" formatted="false">"Tarkista kirjautumisesi ja valitsemasi malli."</string>
+    <string name="network_timeout" formatted="false">"Aikakatkaisu. Tarkista Internet-yhteytesi."</string>
+    <string name="no_connection" formatted="false">"OpenAI:ta ei saatu. Tarkista Internet-yhteytesi."</string>
+    <string name="verify_failed" formatted="false">"Vastausta ei voitu vahvistaa. Tarkista päivämäärä ja aika ja kirjaudu sisään uudelleen."</string>
+    <string name="large_response" formatted="false">"OpenAI-vastaus liian suuri."</string>
+    <string name="app_language" formatted="false">"Sovelluksen kieli"</string>
+    <string name="original_style" formatted="false">"Kuten puhuttiin"</string>
+    <string name="friendly" formatted="false">"Ystävällinen"</string>
+    <string name="business" formatted="false">"Ammattilainen"</string>
+    <string name="technical" formatted="false">"Tekninen"</string>
+    <string name="brief" formatted="false">"Lyhyt"</string>
+    <string name="gen_z" formatted="false">"Z-sukupolven slangi"</string>
+    <string name="no_swearing" formatted="false">"Ei kiroilua"</string>
+    <string name="swearing" formatted="false">"Kirosanoilla"</string>
+    <string name="why" formatted="false">"Tämä palvelu näyttää mikrofonin näppäimistön yläpuolella ja lisää tekstiä valittuun kenttään. Napauta tallentaaksesi. Kun muokkaus on käytössä, teksti siirtyy ChatGPT:hen. Sovellus ei lähetä viestejä."</string>
+</resources>

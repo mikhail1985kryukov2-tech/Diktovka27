@@ -1,0 +1,192 @@
+<resources>
+    <string name="updates" formatted="false">"Ažuriranja"</string>
+    <string name="update_failed" formatted="false">"Nije moguće pristupiti GitHub-u. Pokušajte ponovo kasnije."</string>
+    <string name="up_to_date" formatted="false">"Ažurno. Instalirana verzija"</string>
+    <string name="new_version" formatted="false">"Dostupna nova verzija"</string>
+    <string name="release_intro" formatted="false">"Ovo otvara izdanje na GitHub-u. Instalirajte APK preko trenutne verzije da zadržite svoje podatke."</string>
+    <string name="open_github" formatted="false">"Otvorite GitHub"</string>
+    <string name="later" formatted="false">"Kasnije"</string>
+    <string name="hide_version" formatted="false">"Sakrij do sljedeće verzije"</string>
+    <string name="update_now" formatted="false">"Ažuriranje na GitHub-u"</string>
+    <string name="app_name" formatted="false">"Diktovka 27"</string>
+    <string name="storage_locked" formatted="false">"Android memorija nije dostupna. Otključajte telefon i pokušajte ponovo."</string>
+    <string name="account_connected" formatted="false">"Račun povezan"</string>
+    <string name="usage_note" formatted="false">"Za uređivanje i prevođenje teksta koristite iznos vašeg ChatGPT plana ili dostupne kredite."</string>
+    <string name="done" formatted="false">"Gotovo"</string>
+    <string name="limits" formatted="false">"Ograničenja"</string>
+    <string name="settings" formatted="false">"Postavke"</string>
+    <string name="complete_login" formatted="false">"Završite prijavu putem pretraživača u roku od pet minuta."</string>
+    <string name="cancel_login" formatted="false">"Otkažite prijavu"</string>
+    <string name="dictation" formatted="false">"Diktat"</string>
+    <string name="conversation" formatted="false">"Razgovor"</string>
+    <string name="full_required" formatted="false">"Potrebna je puna verzija"</string>
+    <string name="missing_model" formatted="false">"Ovo malo ažuriranje zahtijeva postojeće govorne datoteke. Instalirajte puni APK iste ili novije verzije bez deinstaliranja aplikacije."</string>
+    <string name="open_releases" formatted="false">"Pogledajte izdanja"</string>
+    <string name="preparing_model" formatted="false">"Priprema prepoznavanja govora…"</string>
+    <string name="model_failed" formatted="false">"Nije moguće instalirati govorni model"</string>
+    <string name="model_space" formatted="false">"Za raspakivanje modela potrebno vam je 250 MB slobodnog prostora."</string>
+    <string name="retry" formatted="false">"Pokušajte ponovo"</string>
+    <string name="mic_access" formatted="false">"Pristup mikrofonu"</string>
+    <string name="mic_note" formatted="false">"Snimanje počinje kada dodirnete mikrofon."</string>
+    <string name="grant_access" formatted="false">"Dozvoli pristup"</string>
+    <string name="voice_input" formatted="false">"Glasovni unos"</string>
+    <string name="enable_note" formatted="false">"Omogućite Diktovku 27 u postavkama pristupačnosti za Android. Mikrofon će se pojaviti iznad tastature."</string>
+    <string name="enable_service" formatted="false">"Omogući uslugu"</string>
+    <string name="android_setup" formatted="false">"Android setup"</string>
+    <string name="editing" formatted="false">"Uređivanje teksta"</string>
+    <string name="editing_note" formatted="false">"ChatGPT prima tekst za uređivanje. Zvuk ostaje na vašem telefonu."</string>
+    <string name="sign_in" formatted="false">"Prijavite se na ChatGPT"</string>
+    <string name="dictate_offline" formatted="false">"Diktirajte van mreže"</string>
+    <string name="ready" formatted="false">"Spreman"</string>
+    <string name="try_dictation" formatted="false">"Probajte diktat"</string>
+    <string name="no_edit" formatted="false">"Nema uređivanja"</string>
+    <string name="with_chatgpt" formatted="false">"Sa ChatGPT"</string>
+    <string name="edit_chatgpt" formatted="false">"Uredite s ChatGPT"</string>
+    <string name="edit_permission" formatted="false">"ChatGPT prima prepoznati tekst za uređivanje. Zvuk ostaje na vašem telefonu."</string>
+    <string name="login" formatted="false">"Prijavite se"</string>
+    <string name="cancel" formatted="false">"Otkaži"</string>
+    <string name="chatgpt_style" formatted="false">"ChatGPT stil"</string>
+    <string name="style" formatted="false">"Stil"</string>
+    <string name="message_style" formatted="false">"Stil poruke"</string>
+    <string name="vocabulary" formatted="false">"Izbor riječi"</string>
+    <string name="stop_recording" formatted="false">"Zaustavi snimanje"</string>
+    <string name="pause_short" formatted="false">"1,5 s pauza"</string>
+    <string name="pause_long" formatted="false">"3 s pauza"</string>
+    <string name="manual" formatted="false">"Ručno"</string>
+    <string name="close" formatted="false">"Zatvori"</string>
+    <string name="switch_sound" formatted="false">"Prebacivanje zvuka"</string>
+    <string name="accounts" formatted="false">"Računi"</string>
+    <string name="model" formatted="false">"Model"</string>
+    <string name="choose" formatted="false">"Izaberi"</string>
+    <string name="loading_models" formatted="false">"Učitavanje modela…"</string>
+    <string name="usage" formatted="false">"Upotreba i ograničenja"</string>
+    <string name="test_style" formatted="false">"Test stil i povezanost"</string>
+    <string name="how_to" formatted="false">"Kako koristiti"</string>
+    <string name="check_now" formatted="false">"Provjeri"</string>
+    <string name="checking_updates" formatted="false">"Provjera ažuriranja…"</string>
+    <string name="about" formatted="false">"O"</string>
+    <string name="style_words" formatted="false">"Izbor stila i riječi"</string>
+    <string name="test_cost" formatted="false">"Samo ovaj uzorak će biti poslan u ChatGPT. Ovo koristi jedan zahtjev iz vašeg plana."</string>
+    <string name="working_sample" formatted="false">"Uređivanje uzorka…"</string>
+    <string name="manual_settings" formatted="false">"Otvorite postavke ručno."</string>
+    <string name="instructions" formatted="false">"Diktat\nDodirnite mikrofon iznad tastature. Dodirnite ponovo za zaustavljanje ili držite za otkazivanje. Snimak može trajati do 30 sekundi.\n\nPrije snimanja držite mikrofon kako biste ga premjestili na drugu stranu.\n\nUređivanje\nAko veza prekine, imate 15 sekundi da umetnete originalni tekst. Provjerite imena i brojeve prije slanja.\n\nRazgovor\nOdaberite dva jezika. Dodirnite mikrofon sa strane osobe koja govori. Za prijevod je potreban ChatGPT."</string>
+    <string name="setup_text" formatted="false">"Omogućite Diktovku 27 u postavkama pristupačnosti za Android. Zadržite trenutnu tastaturu.\n\nAko Android ograničava pristup, otvorite ekran sa informacijama o aplikaciji. Dozvoli ograničena podešavanja mogu se pojaviti u gornjem desnom meniju. Dopustite pristup samo aplikacijama u koje vjerujete.\n\nAko mikrofon nestane nakon zaključavanja telefona, provjerite postavke automatskog pokretanja, aktivnosti u pozadini i baterije."</string>
+    <string name="app_info" formatted="false">"Informacije o aplikaciji"</string>
+    <string name="name_version" formatted="false">"Diktovka 27"</string>
+    <string name="about_text" formatted="false">"Glasovni unos i prevođenje govora.\n\nDiktat\nVaš uređaj prepoznaje ruski govor. Aplikacija provjerava razmak po jednom znaku s obje strane kursora. Ne šalje vašu historiju razgovora.\n\nRazgovor\nAndroid prepoznaje druge jezike. Za prepoznavanje govora na mreži potrebna je posebna dozvola. Reprodukcija govora zavisi od instaliranih glasova.\n\nPodaci\nSamo trenutni tekst i uputstva idu u OpenAI za uređivanje ili prevod. Aplikacija ne sprema zvuk ili historiju na disk. Android Keystore štiti podatke za prijavu.\n\nAžuriranja\nAplikacija provjerava GitHub za najnovije izdanje kada se otvori. Ove provjere ne uključuju tekst, audio ili podatke za prijavu.\n\nPrepoznavanje govora je zasnovano na Govorun 2 verziji 2.3.2, © 2025–2026 Dmitrii Kiselev, MIT. GigaAM v4 i Silero VAD. Licence su uključene."</string>
+    <string name="choose_model" formatted="false">"Odaberite model"</string>
+    <string name="saving" formatted="false">"Spremanje…"</string>
+    <string name="unfinished_login" formatted="false">"Prijava je nepotpuna"</string>
+    <string name="new_account" formatted="false">"Dodajte još jedan račun"</string>
+    <string name="chatgpt_accounts" formatted="false">"ChatGPT nalozi"</string>
+    <string name="select_account" formatted="false">"Odaberite račun"</string>
+    <string name="login_again" formatted="false">"Prijavite se ponovo"</string>
+    <string name="sign_out" formatted="false">"Odjavi se"</string>
+    <string name="signing_out" formatted="false">"Odjava…"</string>
+    <string name="signed_out" formatted="false">"Odjavljen."</string>
+    <string name="signed_out_local" formatted="false">"Odjavljeni ste na ovom uređaju. Provjerite pristup u postavkama ChatGPT."</string>
+    <string name="connecting" formatted="false">"Povezivanje…"</string>
+    <string name="signing_in" formatted="false">"Prijavljivanje na ChatGPT…"</string>
+    <string name="checking_access" formatted="false">"Provjera pristupa…"</string>
+    <string name="login_cancelled" formatted="false">"Prijava je otkazana. Koristite sistemski pretraživač za prijavu."</string>
+    <string name="back" formatted="false">"Nazad"</string>
+    <string name="no_mic" formatted="false">"Nije pronađen nijedan mikrofon koji podržava 16 kHz."</string>
+    <string name="mic_busy" formatted="false">"Mikrofon je zauzet ili onemogućen."</string>
+    <string name="recording" formatted="false">"Snimanje"</string>
+    <string name="recording_error" formatted="false">"Snimanje je neočekivano zaustavljeno. Provjerite mikrofon."</string>
+    <string name="seconds" formatted="false">"s"</string>
+    <string name="no_speech" formatted="false">"Govor nije otkriven. Provjerite pristup mikrofonu i pokušajte ponovo."</string>
+    <string name="recognizing" formatted="false">"Prepoznavanje govora"</string>
+    <string name="unclear" formatted="false">"Ne mogu razumjeti frazu. Ponovite."</string>
+    <string name="record_failed" formatted="false">"Nije moguće snimiti. Provjerite pristup mikrofonu i pozadinska ograničenja."</string>
+    <string name="recognize_failed" formatted="false">"Prepoznavanje govora nije uspjelo. Provjerite slobodan prostor i ponovo pokrenite aplikaciju."</string>
+    <string name="editing_status" formatted="false">"Uređivanje"</string>
+    <string name="timeout" formatted="false">"Isteklo je vreme."</string>
+    <string name="editor_changed" formatted="false">"Promijenjeno je polje za unos ili kursor. Diktat je otkazan."</string>
+    <string name="dictation_cancelled" formatted="false">"Diktat je otkazan."</string>
+    <string name="overlay_failed" formatted="false">"Nije moguće prikazati mikrofon. Provjerite postavke pristupačnosti."</string>
+    <string name="start_dictation" formatted="false">"Započni diktiranje. Držite za kretanje."</string>
+    <string name="hold_cancel" formatted="false">"Držite za otkazivanje."</string>
+    <string name="start" formatted="false">"Počni"</string>
+    <string name="finishing" formatted="false">"Finishing"</string>
+    <string name="deselect" formatted="false">"Obrišite izbor prije diktiranja."</string>
+    <string name="mic_permission" formatted="false">"Dozvolite pristup mikrofonu za Diktovku 27."</string>
+    <string name="select_again" formatted="false">"Ponovo izaberite polje za unos."</string>
+    <string name="starting" formatted="false">"Početak…"</string>
+    <string name="insert_original" formatted="false">"Ubaci bez uređivanja"</string>
+    <string name="insert_failed" formatted="false">"Aplikacija nije prihvatila tekst."</string>
+    <string name="test_dictation" formatted="false">"Test diktata"</string>
+    <string name="tap_mic" formatted="false">"Dodirnite mikrofon iznad tastature"</string>
+    <string name="timed_out" formatted="false">"Isteklo je vreme. Pokušajte ponovo."</string>
+    <string name="enter_text" formatted="false">"Unesite tekst"</string>
+    <string name="listen" formatted="false">"Slušaj"</string>
+    <string name="swap" formatted="false">"Zamijenite jezike"</string>
+    <string name="clear_both" formatted="false">"Obrišite obje fraze"</string>
+    <string name="choose_language" formatted="false">"Odaberite jezik"</string>
+    <string name="your_phrase" formatted="false">"Tvoja fraza"</string>
+    <string name="their_phrase" formatted="false">"Fraza drugog govornika"</string>
+    <string name="stop" formatted="false">"Stani"</string>
+    <string name="abort" formatted="false">"Otkaži"</string>
+    <string name="speak_language" formatted="false">"Govori"</string>
+    <string name="select_mic" formatted="false">"Odaberite mikrofon"</string>
+    <string name="login_translate" formatted="false">"Prijavite se za prevođenje"</string>
+    <string name="speaker_language" formatted="false">"Jezik govornika"</string>
+    <string name="enter_phrase" formatted="false">"Unesite frazu"</string>
+    <string name="translate" formatted="false">"Prevedi"</string>
+    <string name="recognizing_wait" formatted="false">"Prepoznavanje govora…"</string>
+    <string name="record_interrupted" formatted="false">"Snimanje je prekinuto."</string>
+    <string name="preparing" formatted="false">"Priprema…"</string>
+    <string name="no_recognizer" formatted="false">"Nema usluge prepoznavanja govora. Umjesto toga unesite tekst."</string>
+    <string name="recognition" formatted="false">"Prepoznavanje govora"</string>
+    <string name="cloud_permission" formatted="false">"Prepoznavanje na uređaju nije dostupno. Android može slati zvuk provajderu govornih usluga. Dozvoliti ovo za jednu frazu?"</string>
+    <string name="allow" formatted="false">"Dozvoli"</string>
+    <string name="speak_now" formatted="false">"Govori sada"</string>
+    <string name="listening" formatted="false">"Snimanje…"</string>
+    <string name="try_again" formatted="false">"Ne mogu razumjeti frazu. Pokušajte ponovo."</string>
+    <string name="allow_mic" formatted="false">"Dozvolite pristup mikrofonu."</string>
+    <string name="no_result" formatted="false">"Govor nije prepoznat. Provjerite jezički paket ili unesite tekst."</string>
+    <string name="repeat_phrase" formatted="false">"Ponovite frazu."</string>
+    <string name="type_instead" formatted="false">"Prepoznavanje govora nije dostupno. Umjesto toga unesite tekst."</string>
+    <string name="translating" formatted="false">"Prevođenje…"</string>
+    <string name="tts_too_long" formatted="false">"Ova fraza je predugačka za čitanje naglas."</string>
+    <string name="check_voices" formatted="false">"Provjerite glasove instalirane na Androidu."</string>
+    <string name="login_success" formatted="false">"Primljen odgovor. Vratite se u aplikaciju da završite prijavu."</string>
+    <string name="login_failed" formatted="false">"Prijava nije uspjela. Vratite se u aplikaciju i pokušajte ponovo."</string>
+    <string name="login_timeout" formatted="false">"Isteklo je vrijeme za prijavu. Pokušajte ponovo."</string>
+    <string name="code_expired" formatted="false">"Kôd za prijavu je istekao. Odaberite račun i ponovo se prijavite."</string>
+    <string name="chatgpt_account" formatted="false">"ChatGPT nalog"</string>
+    <string name="no_plan" formatted="false">"Prijavljeni bez pristupa planu. Dozvolite aplikaciji da koristi vaš ChatGPT plan."</string>
+    <string name="refresh_models" formatted="false">"Osvježite listu modela."</string>
+    <string name="connect_account" formatted="false">"Povežite ChatGPT u postavkama aplikacije."</string>
+    <string name="key_unavailable" formatted="false">"Android ključ nije dostupan. Otključajte svoj uređaj i pokušajte ponovo."</string>
+    <string name="save_failed" formatted="false">"Nije moguće sačuvati vašu prijavu na ovom uređaju."</string>
+    <string name="invalid_response" formatted="false">"Nije moguće provjeriti OpenAI odgovor. Prijavite se ponovo."</string>
+    <string name="permission_denied" formatted="false">"Dozvola nije data. Prijavite se ponovo ili koristite diktat van mreže."</string>
+    <string name="no_models" formatted="false">"OpenAI nije vratio nijedan dostupan model. Provjerite dozvolu za korištenje vašeg plana."</string>
+    <string name="answer_long" formatted="false">"Predugačak odgovor."</string>
+    <string name="refusal" formatted="false">"ChatGPT je odbio zahtjev."</string>
+    <string name="answer_large" formatted="false">"Odziv je prevelik."</string>
+    <string name="interrupted" formatted="false">"Obrada je prekinuta."</string>
+    <string name="invalid_text" formatted="false">"Odgovor se ne može umetnuti."</string>
+    <string name="not_finished" formatted="false">"ChatGPT nije završio obradu."</string>
+    <string name="incomplete" formatted="false">"Veza je izgubljena. Nepotpuni odgovor nije umetnut."</string>
+    <string name="reauthorize" formatted="false">"Ponovo se prijavite na ChatGPT u postavkama aplikacije."</string>
+    <string name="access_denied" formatted="false">"OpenAI je odbio pristup. Provjerite dozvole, regiju i dostupnost plana."</string>
+    <string name="usage_limit" formatted="false">"Dostignuto je ograničenje ChatGPT. Otvorite Upotreba i ograničenja u postavkama."</string>
+    <string name="openai_error" formatted="false">"OpenAI greška"</string>
+    <string name="check_account" formatted="false">"Provjerite svoju prijavu i odabrani model."</string>
+    <string name="network_timeout" formatted="false">"Isteklo je vreme. Provjerite internetsku vezu."</string>
+    <string name="no_connection" formatted="false">"Nije moguće pristupiti OpenAI. Provjerite internetsku vezu."</string>
+    <string name="verify_failed" formatted="false">"Nije moguće provjeriti odgovor. Provjerite datum i vrijeme i ponovo se prijavite."</string>
+    <string name="large_response" formatted="false">"OpenAI odgovor je prevelik."</string>
+    <string name="app_language" formatted="false">"Jezik aplikacije"</string>
+    <string name="original_style" formatted="false">"Kako se govori"</string>
+    <string name="friendly" formatted="false">"Prijateljski"</string>
+    <string name="business" formatted="false">"Profesionalno"</string>
+    <string name="technical" formatted="false">"Technical"</string>
+    <string name="brief" formatted="false">"Sažeto"</string>
+    <string name="gen_z" formatted="false">"Gen Z žargon"</string>
+    <string name="no_swearing" formatted="false">"Bez vulgarnosti"</string>
+    <string name="swearing" formatted="false">"Sa vulgarnim jezikom"</string>
+    <string name="why" formatted="false">"Ova usluga prikazuje mikrofon iznad tastature i ubacuje tekst u odabrano polje. Dodirnite za snimanje. Kada je uređivanje omogućeno, tekst ide u ChatGPT. Aplikacija ne šalje poruke."</string>
+</resources>
