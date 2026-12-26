@@ -1,0 +1,5 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityFeedbackType="feedbackGeneric" android:accessibilityFlags="flagDefault|flagInputMethodEditor"
+    android:canRetrieveWindowContent="false" android:canPerformGestures="false"
+    android:canRequestFilterKeyEvents="false" android:settingsActivity="dev.diktovka27.Home"
+    android:description="@string/why" android:notificationTimeout="80" />
