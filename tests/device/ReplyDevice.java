@@ -17,12 +17,17 @@ public final class ReplyDevice extends Instrumentation {
     private final AtomicInteger calls=new AtomicInteger();
     private volatile String request;
     private static final String MOCK="{\"business\":\"On site?\",\"friendly\":\"Hi there!\",\"brief\":\"When?\",\"humor\":\"Ready?\",\"personal\":\"Call first.\"}";
-    @Override public void onCreate(Bundle b){super.onCreate(b);start();}
+    private boolean overlay;
+    @Override public void onCreate(Bundle b){
+        super.onCreate(b);
+        overlay=b!=null && "overlay".equals(b.getString("mode"));
+        start();
+    }
     @Override public void onStart(){
         Bundle out=new Bundle();
         try{
-            verify();
-            out.putString("result","REPLIES_OK "+checks+" checks");
+            if(overlay)verifyOverlay();else verify();
+            out.putString("result",(overlay?"OVERLAY_OK ":"REPLIES_OK ")+checks+" checks");
             finish(Activity.RESULT_OK,out);
         }catch(Throwable failure){
             out.putString("failure",android.util.Log.getStackTraceString(failure));
@@ -78,6 +83,82 @@ public final class ReplyDevice extends Instrumentation {
         page=(SmartReply)startActivitySync(i);
         waitForIdleSync();
         expect(text(R.string.smart_reply));
+    }
+    private void await(String stage,java.util.function.BooleanSupplier ready){
+        long end=SystemClock.elapsedRealtime()+20000;
+        while(SystemClock.elapsedRealtime()<end){
+            if(ready.getAsBoolean()){
+                Bundle status=new Bundle();
+                status.putString("step",stage);
+                sendStatus(1,status);
+                checks++;
+                return;
+            }
+            SystemClock.sleep(150);
+        }
+        throw new AssertionError("Timed out: "+stage+" at check "+checks);
+    }
+    private boolean chatHas(UiAutomation ui,String draft){
+        android.view.accessibility.AccessibilityNodeInfo root=ui.getRootInActiveWindow();
+        if(root==null || !"dev.diktovka27.preview.tests".contentEquals(String.valueOf(root.getPackageName())))return false;
+        // The fixture changes its heading on any editor action, including SEND.
+        return !root.findAccessibilityNodeInfosByText("Test chat").isEmpty() &&
+            root.findAccessibilityNodeInfosByText(draft).stream().anyMatch(n->n.isEditable() && draft.equals(String.valueOf(n.getText())));
+    }
+    private int[] overlayPosition(String label){
+        AtomicReference<int[]> center=new AtomicReference<>();
+        main(()->{
+            for(View root:WindowInspector.getGlobalWindowViews()){
+                if(!(root.getLayoutParams() instanceof WindowManager.LayoutParams))continue;
+                WindowManager.LayoutParams lp=(WindowManager.LayoutParams)root.getLayoutParams();
+                if(lp.type!=WindowManager.LayoutParams.TYPE_ACCESSIBILITY_OVERLAY || lp.alpha<=0)continue;
+                View button=find(root,label);
+                if(button==null || !button.isShown() || button.getWidth()<2)continue;
+                int[] pos=new int[2];button.getLocationOnScreen(pos);
+                pos[0]+=button.getWidth()/2;pos[1]+=button.getHeight()/2;
+                center.set(pos);
+            }
+        });
+        return center.get();
+    }
+    private void tapOverlay(UiAutomation ui,String label)throws Exception{
+        await("Visible overlay "+label,()->overlayPosition(label)!=null);
+        ui.waitForIdle(300,3000);
+        int[] center=overlayPosition(label);
+        ok(center!=null);
+        long now=SystemClock.uptimeMillis();
+        for(int action:new int[]{MotionEvent.ACTION_DOWN, MotionEvent.ACTION_UP}){
+            MotionEvent event=MotionEvent.obtain(now,SystemClock.uptimeMillis(),action,center[0],center[1],0);
+            event.setSource(InputDevice.SOURCE_TOUCHSCREEN);
+            try{ok(ui.injectInputEvent(event,true));}finally{event.recycle();}
+        }
+    }
+    private void verifyOverlay()throws Exception{
+        UiAutomation ui=getUiAutomation(UiAutomation.FLAG_DONT_SUPPRESS_ACCESSIBILITY_SERVICES);
+        android.util.Log.i("ReplyQA","Awaiting preview service");
+        await("Preview service attached",()->Dictation.connected);
+        await("Editable test chat has focus",()->chatHas(ui,"Test draft"));
+        ActivityMonitor opening=addMonitor(SmartReply.class.getName(),null,false);
+        tapOverlay(ui,text(R.string.smart_reply));
+        page=(SmartReply)waitForMonitorWithTimeout(opening,12000);
+        ok(page!=null);
+        await("Smart reply opened over the test chat",()->{
+            AtomicBoolean focused=new AtomicBoolean();
+            main(()->focused.set(page.hasWindowFocus()));return focused.get();
+        });
+        main(()->{
+            page.generator=(ctx,dataJson,ins,cancel)->{request=dataJson;return MOCK;};
+            page.getSystemService(ClipboardManager.class).setPrimaryClip(ClipData.newPlainText("fixture","What time?"));
+        });
+        click(text(R.string.reply_paste));expect("What time?");
+        click(text(R.string.reply_generate));expect("On site?");
+        ok("What time?".equals(new JSONObject(request).getString("messages")));
+        click(text(R.string.reply_insert));
+        String insert=text(R.string.reply_insert)+". "+text(R.string.hold_cancel);
+        await("Draft waiting for confirmation",()->chatHas(ui,"Test draft") && overlayPosition(insert)!=null);
+        tapOverlay(ui,insert);
+        await("One insertion, no send",()->chatHas(ui,"Test draft On site?") && overlayPosition(text(R.string.smart_reply))!=null);
+        ok(overlayPosition(insert)==null);
     }
     private void verify()throws Exception{
         Intent shared=intent(Intent.ACTION_SEND).putExtra(Intent.EXTRA_TEXT,"one");
