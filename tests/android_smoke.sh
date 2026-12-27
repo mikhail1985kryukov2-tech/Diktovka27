@@ -5,7 +5,13 @@ cd "$(dirname "$0")/.."
 : "${ANDROID_HOME:?}"
 adb="$ANDROID_HOME/platform-tools/adb"
 emu="$ANDROID_HOME/emulator/emulator"
+check_upgrade=${CHECK_RELEASE_UPGRADE:-0}
+if [[ "${GITHUB_HEAD_REF:-}" == test/upgrade-* ]]; then check_upgrade=1; fi
 export ANDROID_AVD_HOME="$PWD/build/avd"
+if [[ "$check_upgrade" == 1 ]]; then
+  # The upgrade test must start with an empty, disposable device.
+  ANDROID_AVD_HOME=$(mktemp -d "$PWD/build/upgrade-avd.XXXXXX")
+fi
 mkdir -p "$ANDROID_AVD_HOME/DiktovkaSmoke.avd"
 cat > "$ANDROID_AVD_HOME/DiktovkaSmoke.ini" <<INI
 avd.ini.encoding=UTF-8
@@ -35,7 +41,12 @@ INI
 "$adb" start-server
 "$emu" -avd DiktovkaSmoke -no-window -no-audio -no-snapshot -no-boot-anim -no-metrics -gpu swiftshader_indirect -port 5560 >build/emulator.log 2>&1 &
 pid=$!
-trap 'kill "$pid" 2>/dev/null || true' EXIT
+cleanup(){
+  kill "$pid" 2>/dev/null || true
+  wait "$pid" 2>/dev/null || true
+  if [[ "$ANDROID_AVD_HOME" == "$PWD/build/upgrade-avd."?????? ]]; then rm -rf -- "$ANDROID_AVD_HOME"; fi
+}
+trap cleanup EXIT
 a(){ "$adb" -s emulator-5560 "$@"; }
 boot=""
 for _ in $(seq 1 60); do
@@ -52,7 +63,11 @@ a shell input keyevent 82
 a install -r -g build/Diktovka27-1.4-x86_64-preview.apk
 home=dev.diktovka27.preview/dev.diktovka27.Home
 a shell am start -W -n "$home"
-dump(){ a shell uiautomator dump /sdcard/smoke.xml >/dev/null && a pull /sdcard/smoke.xml build/ui.xml >/dev/null; }
+dump(){
+  a shell rm -f /sdcard/smoke.xml &&
+    a shell uiautomator dump /sdcard/smoke.xml >/dev/null &&
+    a pull /sdcard/smoke.xml build/ui.xml >/dev/null
+}
 ready=0
 for attempt in $(seq 1 18); do
   if dump && grep -q 'Готово к работе' build/ui.xml; then ready=1;break;fi
@@ -107,3 +122,9 @@ a shell am instrument -w dev.diktovka27.preview.tests/dev.diktovka27.ReplyDevice
 grep -q 'REPLIES_OK' build/replies-instrumentation.log
 a logcat -d -s AndroidRuntime >build/android-runtime.log
 if grep -q 'FATAL EXCEPTION' build/android-runtime.log; then cat build/android-runtime.log;exit 1;fi
+
+
+# Opt in to the larger download only for a release upgrade test.
+if [[ "$check_upgrade" == 1 ]]; then
+  source tests/device/upgrade.sh
+fi
