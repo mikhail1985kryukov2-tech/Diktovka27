@@ -40,6 +40,7 @@ tree=ET.parse(sys.argv[1])
 root=tree.getroot()
 app=root.find("application")
 app.set("{"+ns+"}label","Diktovka 27 Preview")
+for service in app.findall("service"): service.set("{"+ns+"}label","Diktovka 27 Preview")
 # Fully qualify implementation names before package rename.
 for node in [app]+list(app.findall("activity"))+list(app.findall("service")):
     name=node.get("{"+ns+"}name","")

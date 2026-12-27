@@ -35,4 +35,29 @@ jobs:
       - name: Protocol and speech tests
         run: bash test.sh
       - name: Compile isolated APK
-        run: PREVIEW=1 ABI=x86_64 MODEL=update bash build-local.sh
+        run: PREVIEW=1 ABI=x86_64 MODEL=full bash build-local.sh
+      - name: Install pinned emulator and AOSP test image
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$ANDROID_HOME"
+          curl -fsSL --retry 2 --proto '=https' --proto-redir '=https' https://dl.google.com/android/repository/emulator-linux_x64-17302827.zip -o emulator.zip
+          curl -fsSL --retry 2 --proto '=https' --proto-redir '=https' https://dl.google.com/android/repository/sys-img/android/x86_64-36_r02.zip -o image.zip
+          curl -fsSL --retry 2 --proto '=https' --proto-redir '=https' https://dl.google.com/android/repository/platform-tools_r37.0.4-linux.zip -o platform-tools.zip
+          printf '%s\n' '8dc2bcac4b39dc9b20b6245e0e427975fc33b6053580d7752c1353fa90c73d23  emulator.zip' 'e1b9d9fb665001ef27b16e57d8762a2d54aec6bff617e17506edb8676667b9da  image.zip' 'dc3b78d8707b2163a510bc6a4715315e7735df71282d5112544fceeb96ad9ec8  platform-tools.zip' | sha256sum -c
+          unzip -q emulator.zip
+          unzip -q platform-tools.zip
+          mkdir -p system-images/android-36/default
+          unzip -q image.zip -d system-images/android-36/default
+      - name: UI smoke on Android 16
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -e /dev/kvm ]]; then
+            echo "::warning::Hardware acceleration unavailable; Android smoke not run"
+            exit 0
+          fi
+          if [[ ! -r /dev/kvm || ! -w /dev/kvm ]]; then
+            sudo setfacl -m "u:$(id -un):rw" /dev/kvm
+          fi
+          bash tests/android_smoke.sh
