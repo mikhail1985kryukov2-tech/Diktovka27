@@ -23,7 +23,7 @@ public final class Dictation extends AccessibilityService implements Engine.List
     private WindowManager wm;
     private WindowManager.LayoutParams params;
     private TextView button;
-    private boolean attached,eligible,visible,left,selected;
+    private boolean attached,receiverRegistered,eligible,visible,left,selected;
     private long revision,captured;
     private InputMethod.AccessibilityInputConnection target;
     private Engine.Take current;
@@ -47,7 +47,7 @@ public final class Dictation extends AccessibilityService implements Engine.List
         return new InputMethod(this){
             @Override public void onStartInput(EditorInfo e,boolean restart){
                 super.onStartInput(e,restart);
-                eligible=Target.usable(e);selected=e.initialSelStart!=e.initialSelEnd;
+                eligible=Target.usable(e);selected=e!=null && e.initialSelStart!=e.initialSelEnd;
                 changed();schedule();
             }
             @Override public void onFinishInput(){
@@ -68,7 +68,8 @@ public final class Dictation extends AccessibilityService implements Engine.List
     @Override public void onInterrupt(){reset();}
     @Override protected void onServiceConnected(){
         super.onServiceConnected();
-        if(attached)return;
+        if(attached && connected)return;
+        releaseOverlay();
         try{
             wm=getSystemService(WindowManager.class);
             left=prefs().getBoolean("left",false);
@@ -89,9 +90,11 @@ public final class Dictation extends AccessibilityService implements Engine.List
             button.setOnApplyWindowInsetsListener((v,insets)->{schedule();return insets;});
             wm.addView(button,params);attached=true;
             IntentFilter f=new IntentFilter(Intent.ACTION_SCREEN_OFF);f.addAction(Intent.ACTION_USER_PRESENT);
-            registerReceiver(screen,f,RECEIVER_NOT_EXPORTED);
+            registerReceiver(screen,f,RECEIVER_NOT_EXPORTED);receiverRegistered=true;
             connected=true;paint("");schedule();Home.serviceChanged();
-        }catch(RuntimeException ex){toast(t(R.string.overlay_failed));}
+        }catch(RuntimeException ex){
+            releaseOverlay();Home.serviceChanged();toast(t(R.string.overlay_failed));
+        }
     }
     private void schedule(){if(attached){button.removeCallbacks(redraw);button.post(redraw);}}
     private void paint(String msg) {
@@ -193,13 +196,21 @@ public final class Dictation extends AccessibilityService implements Engine.List
         }catch(RuntimeException ex){toast(t(R.string.insert_failed));}
         finally{reset();}
     }
-    @Override public void onDestroy(){
-        connected=false;Home.serviceChanged();
-        if(attached){
-            attached=false;reset();button.removeCallbacks(redraw);
-            try{unregisterReceiver(screen);}catch(Exception ignored){}
-            try{wm.removeViewImmediate(button);}catch(Exception ignored){}
+    private void releaseOverlay(){
+        connected=false;visible=false;
+        attached=false;reset();
+        if(button!=null){button.removeCallbacks(redraw);}
+        if(receiverRegistered){
+            receiverRegistered=false;
+            try{unregisterReceiver(screen);}catch(RuntimeException ignored){}
         }
+        if(wm!=null && button!=null){
+            try{wm.removeViewImmediate(button);}catch(RuntimeException ignored){}
+        }
+        button=null;params=null;wm=null;
+    }
+    @Override public void onDestroy(){
+        releaseOverlay();Home.serviceChanged();
         super.onDestroy();
     }
 }

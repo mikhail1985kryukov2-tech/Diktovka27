@@ -11,7 +11,7 @@ import android.view.*;
 import android.widget.*;
 import java.util.*;
 import java.util.concurrent.atomic.AtomicBoolean;
-import static dev.diktovka27.Page.*;
+import static dev.diktovka27.Page.WHITE;
 import static dev.diktovka27.Options.LANG;
 
 /** Holds only the two current phrases, in memory, for the lifetime of this activity. */
@@ -24,7 +24,8 @@ final class Conversation implements Engine.Listener {
     private final Button[] mic=new Button[2];
     private final ImageButton[] speaker=new ImageButton[2];
     private TextView status;
-    private boolean visible,signed,translating,stopping;
+    private boolean visible,signed,translating,stopping,face;
+    private LinearLayout firstPanel;
     private Runnable login;
     private int side=-1;
     private Engine.Take take;
@@ -44,21 +45,31 @@ final class Conversation implements Engine.Listener {
     }
     void show(boolean signed,Runnable login){
         visible=true;this.signed=signed;this.login=login;
+        face=prefs.getBoolean("face",false);
+        LinearLayout panels=h.column();
+        boolean wide=h.getResources().getConfiguration().screenWidthDp>=640;
+        if(wide)panels.setOrientation(LinearLayout.HORIZONTAL);
+        h.body.addView(panels,h.box(0));
         for(int i=0;i<2;i++){
             int index=i;
-            LinearLayout panel=h.card(Glass.ICE);
+            LinearLayout panel=h.card(panels,Glass.ICE);
+            if(wide){
+                LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(0,-2,1);
+                lp.topMargin=h.dp(14);if(i==1)lp.setMarginStart(h.dp(12));panel.setLayoutParams(lp);
+            }
+            if(i==0){firstPanel=panel;panel.setRotation(face?180f:0f);}
             LinearLayout head=h.row(panel,0);
-            TextView title=h.label(head,"",18,NAVY,true,0);
+            TextView title=h.label(head,"",18,h.NAVY,true,0);
             title.setLayoutParams(h.weight());title.setMinHeight(h.dp(48));
             title.setGravity(Gravity.CENTER_VERTICAL);
-            title.setCompoundDrawablesRelative(null,null,h.glyph(R.drawable.down,19,GRAY),null);
+            title.setCompoundDrawablesRelative(null,null,h.glyph(R.drawable.down,19,h.GRAY),null);
             title.setCompoundDrawablePadding(h.dp(3));title.setFocusable(true);
             title.setSoundEffectsEnabled(false);
             title.setOnClickListener(v->choose(index));
             h.icon(head,R.drawable.type,t(R.string.enter_text),false,()->edit(index));
             speaker[i]=h.icon(head,R.drawable.say,t(R.string.listen),false,()->speak(index));
             h.line(panel);
-            content[i]=h.label(panel,"",18,NAVY,false,10);
+            content[i]=h.label(panel,"",18,h.NAVY,false,10);
             content[i].setMinHeight(h.dp(32));content[i].setTextIsSelectable(true);
             content[i].setTextDirection(View.TEXT_DIRECTION_FIRST_STRONG);
             titles[i]=title;
@@ -71,12 +82,18 @@ final class Conversation implements Engine.Listener {
             String temp=phrase[0];phrase[0]=phrase[1];phrase[1]=temp;
             save();
         });
-        status=h.label(tools,"",15,GRAY,false,0);status.setLayoutParams(h.weight());
+        status=h.label(tools,"",15,h.GRAY,false,0);status.setLayoutParams(h.weight());
         status.setGravity(Gravity.CENTER);status.setPaddingRelative(h.dp(8),0,h.dp(8),0);
         status.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         h.icon(tools,R.drawable.clear,t(R.string.clear_both),true,()->{phrase[0]=phrase[1]="";end("");});
+        Switch facing=new Switch(h);
+        facing.setText(t(R.string.face_to_face));facing.setTextColor(h.NAVY);
+        facing.setTextSize(16);facing.setMinHeight(h.dp(48));facing.setChecked(face);
+        facing.setOnCheckedChangeListener((v,on)->{face=on;prefs.edit().putBoolean("face",on).apply();firstPanel.setRotation(on?180f:0f);});
+        h.body.addView(facing,h.box(7));
+        h.desc(h.body,t(R.string.editing_note));
         if(!signed){
-            Button auth=h.button(h.body,t(R.string.sign_in),Glass.FROST,TEAL,login);
+            Button auth=h.button(h.body,t(R.string.sign_in),Glass.FROST,h.TEAL,login);
             auth.setLayoutParams(h.box(5));
         }
         render();
@@ -88,7 +105,7 @@ final class Conversation implements Engine.Listener {
             TextView title=titles[i];
             title.setText(Ui.language(lang[i]));title.setContentDescription(t(R.string.choose_language)+". "+Ui.language(lang[i]));
             boolean empty=phrase[i].isEmpty();
-            content[i].setTextColor(empty?GRAY:NAVY);
+            content[i].setTextColor(empty?h.GRAY:h.NAVY);
             content[i].setText(empty?(i==0?t(R.string.your_phrase):t(R.string.their_phrase)):phrase[i]);
             speaker[i].setEnabled(!empty && side==-1);
             speaker[i].setAlpha(speaker[i].isEnabled()?1f:.42f);

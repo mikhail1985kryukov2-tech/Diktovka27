@@ -27,7 +27,7 @@ final class Engine {
         }
         Take(Context c,boolean recognitionOnly){
             android.content.SharedPreferences prefs=c.getSharedPreferences("prefs",0);
-            local=recognitionOnly || prefs.getBoolean("offline",false);
+            local=recognitionOnly || prefs.getBoolean("offline",true);
             pause=prefs.getInt("pause",1500);
             int style=Options.style(prefs.getInt("style",0));
             styleName=Ui.styles()[style];
@@ -71,7 +71,7 @@ final class Engine {
             if(t.cancel.get())return;
             mic.startRecording();
             if(mic.getRecordingState()!=AudioRecord.RECORDSTATE_RECORDING)throw new Problem(t(R.string.mic_busy));
-            progress(l,t,true,"■  "+t(R.string.recording));
+            progress(l,t,true,"■  "+t(R.string.recording_status));
             byte[] data=new byte[Speech.BYTES];
             long until=SystemClock.elapsedRealtime()+31500;int frame=0;
             while(!t.cancel.get() && !t.stop.get() && SystemClock.elapsedRealtime()<until){
@@ -115,7 +115,12 @@ final class Engine {
             if(t.local){end(l,t,words,words,null);return;}
             progress(l,t,false,t(R.string.editing_status)+" · "+t.styleName);
             remote.execute(()->{
-                try{if(!t.cancel.get())end(l,t,words,Account.process(c,words,t.instructions,t.cancel),null);}
+                try{
+                    if(t.cancel.get())return;
+                    String edited=Account.process(c,words,t.instructions,t.cancel);
+                    if(FactGuard.changed(words,edited))end(l,t,words,"",t(R.string.fact_warning));
+                    else end(l,t,words,edited,null);
+                }
                 catch(Exception ex){end(l,t,words,"",Network.message(ex));}
             });
         });

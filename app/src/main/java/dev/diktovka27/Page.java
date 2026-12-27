@@ -18,8 +18,10 @@ import java.util.function.IntConsumer;
 import static android.view.ViewGroup.LayoutParams.*;
 
 abstract class Page extends Activity {
-    static final int PAPER=0x65ffffff, WHITE=0xffffffff, NAVY=0xff11264c, TEAL=0xff064ab7,
-            MINT=0xffdbfff4, PALE=0x90f4fbff, GRAY=0xff344d73;
+    static final int WHITE=0xffffffff;
+    int NAVY, TEAL, GRAY;
+    boolean dark;
+    LinearLayout root, footer;
     LinearLayout body;
     ScrollView scroll;
     Feedback feedback;
@@ -28,28 +30,37 @@ abstract class Page extends Activity {
     }
     @Override protected void onCreate(Bundle b) {
         super.onCreate(b);
+        dark=(getResources().getConfiguration().uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK)==android.content.res.Configuration.UI_MODE_NIGHT_YES;
+        NAVY=dark?0xffedf5f5:0xff14212b;
+        GRAY=dark?0xffaebfc6:0xff4a606b;
+        TEAL=dark?0xff7ee8cf:0xff086e65;
         feedback=new Feedback(this);
         getWindow().setDecorFitsSystemWindows(false);
         scroll=new ScrollView(this);
-        scroll.setBackground(glass(Glass.SKY,0));
+        root=column();
+        root.setBackground(glass(Glass.SKY,0));
         scroll.setFillViewport(true);
         scroll.setClipToPadding(false);
         scroll.setOverScrollMode(View.OVER_SCROLL_NEVER);
-        scroll.setOnApplyWindowInsetsListener((v,insets)->{
+        root.setOnApplyWindowInsetsListener((v,insets)->{
             Insets a=insets.getInsets(WindowInsets.Type.systemBars()|WindowInsets.Type.displayCutout()|WindowInsets.Type.ime());
-            int extra=Math.max(0,(getResources().getDisplayMetrics().widthPixels-dp(568))/2);
+            int extra=Math.max(0,(getResources().getDisplayMetrics().widthPixels-dp(860))/2);
             v.setPadding(a.left+extra,a.top,a.right+extra,a.bottom);
             return insets;
         });
         body=column();
-        body.setPadding(dp(16),dp(10),dp(16),dp(28));
+        body.setPadding(dp(20),dp(12),dp(20),dp(22));
         scroll.addView(body,new ScrollView.LayoutParams(MATCH_PARENT,WRAP_CONTENT));
-        setContentView(scroll);
+        root.addView(scroll,new LinearLayout.LayoutParams(MATCH_PARENT,0,1));
+        footer=column();footer.setPadding(dp(20),0,dp(20),dp(10));
+        footer.setVisibility(View.GONE);
+        root.addView(footer,new LinearLayout.LayoutParams(MATCH_PARENT,WRAP_CONTENT));
+        setContentView(root);
     }
     @Override protected void onDestroy(){feedback.close();super.onDestroy();}
     int dp(int n){return Math.round(n*getResources().getDisplayMetrics().density);}
-    Glass glass(int kind,int corner){return new Glass(kind,getResources().getDisplayMetrics().density,corner);}
-    Drawable ripple(Drawable d){return new RippleDrawable(ColorStateList.valueOf(0x301b76ff),d,null);}
+    Glass glass(int kind,int corner){return new Glass(kind,getResources().getDisplayMetrics().density,corner,dark);}
+    Drawable ripple(Drawable d){return new RippleDrawable(ColorStateList.valueOf(0x3034b9a2),d,null);}
     Drawable glyph(int id,int size,int color){
         Drawable icon=getDrawable(id).mutate();
         icon.setBounds(0,0,dp(size),dp(size));
@@ -70,10 +81,13 @@ abstract class Page extends Activity {
         lp.topMargin=dp(top);return lp;
     }
     LinearLayout card(int kind){
+        return card(body,kind);
+    }
+    LinearLayout card(LinearLayout parent,int kind){
         LinearLayout card=column();card.setBackground(glass(kind,26));
-        card.setElevation(dp(3));card.setOutlineSpotShadowColor(0x512968b6);
+        card.setElevation(dp(1));card.setOutlineSpotShadowColor(0x25223443);
         card.setPadding(dp(16),dp(16),dp(16),dp(16));
-        body.addView(card,box(14));return card;
+        parent.addView(card,box(14));return card;
     }
     TextView label(LinearLayout parent,CharSequence value,int size,int fg,boolean bold,int top){
         TextView t=new TextView(this);
@@ -101,10 +115,10 @@ abstract class Page extends Activity {
         }else t.setPaddingRelative(dp(12),0,0,0);
         if(settings!=null)icon(top,R.drawable.controls,t(R.string.settings),true,settings);
     }
-    void h(LinearLayout p,String text){label(p,text,18,NAVY,true,0).setAccessibilityHeading(true);}
-    void desc(LinearLayout p,String text){label(p,text,16,GRAY,false,8);}
+    void h(LinearLayout p,String text){label(p,text,19,NAVY,true,0).setAccessibilityHeading(true);}
+    TextView desc(LinearLayout p,String text){return label(p,text,16,GRAY,false,8);}
     void line(LinearLayout p){
-        View v=new View(this);v.setBackgroundColor(0x2255779d);p.addView(v,new LinearLayout.LayoutParams(-1,Math.max(1,dp(1))));
+        View v=new View(this);v.setBackgroundColor(dark?0x447f9a99:0x22526971);p.addView(v,new LinearLayout.LayoutParams(-1,Math.max(1,dp(1))));
     }
     Button button(LinearLayout p,String text,int kind,int color,Runnable act){
         Button b=new Button(this);
@@ -131,7 +145,7 @@ abstract class Page extends Activity {
         val.setCompoundDrawablePadding(dp(5));
     }
     void choices(LinearLayout parent,String[] values,int chosen,boolean tabs,IntConsumer change){
-        LinearLayout host=row(parent,tabs?17:10);
+        LinearLayout host=row(parent,tabs?4:10);
         host.setBackground(glass(Glass.ICE,tabs?30:24));host.setPadding(dp(4),dp(4),dp(4),dp(4));
         for(int i=0;i<values.length;i++){
             int index=i;
