@@ -214,4 +214,8 @@
     <string name="style_comparison_note" formatted="false">"Одна тестовая фраза, два выбранных стиля. Два запроса расходуют лимит плана."</string>
     <string name="setup_progress" formatted="false">"Настройка"</string>
     <string name="recording_status" formatted="false">"Слушаю"</string>
+    <string name="service_active" formatted="false">"Служба подключена"</string>
+    <string name="service_disabled" formatted="false">"Доступ к службе выключен в Android"</string>
+    <string name="service_waiting" formatted="false">"Доступ разрешён, но служба не подключилась. Проверьте настройки Android и работу приложения в фоне."</string>
+    <string name="service_unknown" formatted="false">"Не удалось определить состояние доступа. Проверьте специальные возможности Android."</string>
 </resources>

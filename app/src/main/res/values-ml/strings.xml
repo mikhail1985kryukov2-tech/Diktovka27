@@ -214,4 +214,8 @@
     <string name="style_comparison_note" formatted="false">"One sample phrase, two selected styles. Two requests count toward your plan limits."</string>
     <string name="setup_progress" formatted="false">"Setup"</string>
     <string name="recording_status" formatted="false">"Listening"</string>
+    <string name="service_active" formatted="false">"Service connected"</string>
+    <string name="service_disabled" formatted="false">"Service access is off in Android"</string>
+    <string name="service_waiting" formatted="false">"Access is granted, but the service is not connected. Check Android settings and app background activity."</string>
+    <string name="service_unknown" formatted="false">"Could not determine access status. Check Android accessibility settings."</string>
 </resources>

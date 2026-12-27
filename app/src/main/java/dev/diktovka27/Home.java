@@ -82,7 +82,7 @@ public final class Home extends Page {
     };
     static void serviceChanged(){
         Home h=active.get();
-        if(h!=null&&h.foreground&&!h.settings&&h.tab==0&&busy.isEmpty())h.load();
+        if(h!=null&&h.foreground&&(h.settings||h.tab==0)&&busy.isEmpty())h.load();
     }
     private static void update(){
         Home h=active.get();
@@ -144,6 +144,24 @@ public final class Home extends Page {
         new AlertDialog.Builder(this).setTitle(t(R.string.account_connected))
             .setMessage(t(R.string.usage_note))
             .setPositiveButton(t(R.string.done),null).setNeutralButton(t(R.string.limits),(d,w)->usage()).show();
+    }
+    private ServiceStatus.State serviceState(){
+        ComponentName own=new ComponentName(this,Dictation.class);
+        String enabled=null;
+        try{
+            enabled=Settings.Secure.getString(getContentResolver(),Settings.Secure.ENABLED_ACCESSIBILITY_SERVICES);
+            // Null is the normal value before any service has been configured.
+            if(enabled==null)enabled="";
+        }catch(RuntimeException ignored){}
+        return ServiceStatus.state(enabled,own.flattenToString(),own.flattenToShortString(),Dictation.connected);
+    }
+    private String serviceStatusText(ServiceStatus.State state){
+        switch(state){
+            case READY: return t(R.string.service_active);
+            case DISABLED: return t(R.string.service_disabled);
+            case WAITING: return t(R.string.service_waiting);
+            default: return t(R.string.service_unknown);
+        }
     }
     boolean mic(){return checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)==PackageManager.PERMISSION_GRANTED;}
     private void draw(){
@@ -238,9 +256,13 @@ public final class Home extends Page {
             desc(form,t(R.string.voice_mode_note));
             action(form,t(R.string.style),Ui.styles()[Options.style(prefs.getInt("style",0))],
                 ()->choose(t(R.string.message_style),"style",Ui.styles()));
-            if(!Dictation.connected){
-                LinearLayout a=card(Glass.FROST);h(a,t(R.string.voice_input));desc(a,t(R.string.consent_service));
-                button(a,t(R.string.enable_service),Glass.BLUE,WHITE,this::accessibility);
+            ServiceStatus.State service=serviceState();
+            LinearLayout a=card(Glass.FROST);h(a,t(R.string.service));
+            desc(a,serviceStatusText(service));
+            if(service!=ServiceStatus.State.READY){
+                if(service==ServiceStatus.State.DISABLED)desc(a,t(R.string.consent_service));
+                button(a,service==ServiceStatus.State.DISABLED?t(R.string.enable_service):t(R.string.settings),
+                    Glass.BLUE,WHITE,this::accessibility);
                 button(a,t(R.string.android_setup),Glass.FROST,TEAL,this::help);
             }
             updateBanner();
@@ -359,6 +381,7 @@ public final class Home extends Page {
         desc(privateData,t(R.string.voice_mode_note));
         action(privateData,t(R.string.about),"",this::about);
         LinearLayout details=card(Glass.ICE);h(details,t(R.string.service));
+        action(details,t(R.string.voice_input),serviceStatusText(serviceState()),this::accessibility);line(details);
         action(details,t(R.string.model),GigaAmModel.INSTANCE.isInstalled(this)?t(R.string.model_ready):t(R.string.preparing_model),()->{
             if(!GigaAmModel.INSTANCE.isInstalled(this)){prepare();draw();}
             else message(t(R.string.model),t(R.string.model_ready)+" · GigaAM v4");
