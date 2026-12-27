@@ -5,7 +5,8 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.text.InputType;
 import android.view.inputmethod.EditorInfo;
-import android.view.inputmethod.InputMethodManager;
+import android.view.WindowInsets;
+import android.view.WindowManager;
 import android.widget.*;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -39,13 +40,18 @@ public final class Chat extends Activity {
         });
         layout.addView(editor);
         setContentView(layout);
+        if("editor".equals(mode)){
+            getWindow().setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE |
+                WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE);
+            editor.requestFocus();
+        }
     }
     @Override public void onWindowFocusChanged(boolean focused){
         super.onWindowFocusChanged(focused);
         if(!focused)return;
         if("editor".equals(mode)){
             editor.requestFocus();
-            editor.post(()->getSystemService(InputMethodManager.class).showSoftInput(editor,0));
+            editor.post(()->getWindow().getInsetsController().show(WindowInsets.Type.ime()));
             return;
         }
         if(started)return;
