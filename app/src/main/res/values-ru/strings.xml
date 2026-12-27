@@ -188,7 +188,7 @@
     <string name="gen_z" formatted="false">"Зумерский"</string>
     <string name="no_swearing" formatted="false">"Без мата"</string>
     <string name="swearing" formatted="false">"С матом"</string>
-    <string name="why" formatted="false">"Служба показывает микрофон над клавиатурой и вставляет текст в выбранное поле. Запись начинается по нажатию. При включённой правке в ChatGPT передаётся текст. Приложение не отправляет сообщения."</string>
+    <string name="why" formatted="false">"Служба показывает кнопки диктовки и ответа. Она вставляет текст в активное поле без отправки. Внутри приложения можно работать без службы. Запись начинается по нажатию. Для правки и ответов в ChatGPT передаётся текст."</string>
     <string name="local_mode" formatted="false">"На устройстве"</string>
     <string name="cloud_mode" formatted="false">"Правка с ChatGPT"</string>
     <string name="start_voice" formatted="false">"Начать запись"</string>
@@ -209,7 +209,7 @@
     <string name="cloud_recording" formatted="false">"Запись и правка"</string>
     <string name="model_integrity" formatted="false">"Не удалось проверить модель. Установите полный APK для восстановления."</string>
     <string name="cloud_confirm" formatted="false">"Разрешить правку текущих фраз в ChatGPT? Аудио остаётся на устройстве."</string>
-    <string name="consent_service" formatted="false">"Служба нужна только для вставки по нажатию микрофона в активное обычное поле. Диктовка внутри приложения работает без неё."</string>
+    <string name="consent_service" formatted="false">"Служба показывает кнопки диктовки и ответа. Она вставляет текст в активное поле без отправки. Внутри приложения можно работать без службы."</string>
     <string name="verify_style" formatted="false">"Сравнить стили"</string>
     <string name="style_comparison_note" formatted="false">"Одна тестовая фраза, два выбранных стиля. Два запроса расходуют лимит плана."</string>
     <string name="setup_progress" formatted="false">"Настройка"</string>
