@@ -45,17 +45,32 @@ for _ in $(seq 1 60); do
   sleep 5
 done
 [[ "$boot" == 1 ]] || { tail -50 build/emulator.log; exit 1; }
+a shell settings put system screen_off_timeout 1800000
+a shell input keyevent KEYCODE_WAKEUP
+a shell wm dismiss-keyguard
 a shell input keyevent 82
 a install -r -g build/Diktovka27-1.4-x86_64-preview.apk
-a shell am start -W -n dev.diktovka27.preview/dev.diktovka27.Home
+home=dev.diktovka27.preview/dev.diktovka27.Home
+a shell am start -W -n "$home"
 dump(){ a shell uiautomator dump /sdcard/smoke.xml >/dev/null && a pull /sdcard/smoke.xml build/ui.xml >/dev/null; }
 ready=0
-for _ in $(seq 1 40); do
+for attempt in $(seq 1 18); do
   if dump && grep -q 'Готово к работе' build/ui.xml; then ready=1;break;fi
+  if [[ "$attempt" == 3 || "$attempt" == 12 ]]; then
+    a shell dumpsys window | grep -E 'mCurrentFocus=|mFocusedApp=' || true
+    if [[ -s build/ui.xml ]]; then
+      python3 -c 'import xml.etree.ElementTree as E; print([(n.get("package"),n.get("text")) for n in E.parse("build/ui.xml").iter("node") if n.get("text")][:12])'
+    fi
+    if a logcat -d -s AndroidRuntime | grep -F 'FATAL EXCEPTION'; then break; fi
+    a shell input keyevent KEYCODE_WAKEUP
+    a shell wm dismiss-keyguard
+    a shell am start -W -n "$home"
+  fi
   sleep 3
 done
 [[ "$ready" == 1 ]] || { a logcat -d -s AndroidRuntime; exit 1; }
 grep -q 'На устройстве' build/ui.xml
+grep -q 'Умный ответ' build/ui.xml
 grep -q 'Разговор' build/ui.xml
 a exec-out screencap -p >build/home-light.png
 xy=$(python3 - <<'PY'
