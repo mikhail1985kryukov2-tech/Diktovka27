@@ -1,5 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android" package="dev.diktovka27.preview.tests">
     <uses-sdk android:minSdkVersion="33" android:targetSdkVersion="36"/>
-    <application android:allowBackup="false" android:label="Diktovka preview tests"/>
+    <application android:allowBackup="false" android:label="Diktovka preview tests">
+        <activity android:name=".Chat" android:exported="true" android:windowSoftInputMode="adjustResize|stateAlwaysHidden"/>
+    </application>
     <instrumentation android:name="dev.diktovka27.ReplyDevice" android:targetPackage="dev.diktovka27.preview"/>
 </manifest>

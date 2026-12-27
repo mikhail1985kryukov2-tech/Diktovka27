@@ -9,7 +9,7 @@ mkdir -p "$dir"/{classes,dex}
 "$bt/aapt2" link -I "$jar" --manifest tests/device/AndroidManifest.xml -o "$dir/res.apk"
 java -m jdk.compiler/com.sun.tools.javac.Main -encoding UTF-8 -source 8 -target 8 \
   -bootclasspath "$jar:$bt/core-lambda-stubs.jar" -cp build/preview-classes.jar \
-  -d "$dir/classes" tests/device/ReplyDevice.java
+  -d "$dir/classes" tests/device/*.java
 java -m jdk.jartool/sun.tools.jar.Main cf "$dir/checks.jar" -C "$dir/classes" .
 "$bt/d8" --min-api 33 --lib "$jar" --classpath build/preview-classes.jar --output "$dir/dex" "$dir/checks.jar"
 (cd "$dir/dex" && zip -q ../res.apk classes.dex)
