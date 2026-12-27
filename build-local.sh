@@ -72,9 +72,15 @@ if [[ "${MODEL:-full}" != update ]]; then
   (cd deps && zip -q -6 "$out/full.apk" assets/models/gigaam-v4/{encoder.int8.onnx,decoder.onnx,tokens.txt})
 fi
 umask 077
-if [[ ! -f .local/key.p12 && ! -f .local/pass ]]; then
-    python3 -c 'import secrets;print(secrets.token_hex(32))' > .local/pass
-    keytool -genkeypair -alias local -keystore .local/key.p12 -storetype PKCS12 -storepass:file .local/pass -keyalg RSA -keysize 3072 -validity 10000 -dname "CN=Diktovka 27 local build"
+sign_dir=.local
+if [[ "${PREVIEW:-0}" == 1 ]]; then
+    cp "$out/classes.jar" "$dir/preview-classes.jar"
+    sign_dir=build/preview-signing
+    mkdir -p "$sign_dir"
+fi
+if [[ ! -f "$sign_dir/key.p12" && ! -f "$sign_dir/pass" ]]; then
+    python3 -c 'import secrets;print(secrets.token_hex(32))' > "$sign_dir/pass"
+    keytool -genkeypair -alias local -keystore "$sign_dir/key.p12" -storetype PKCS12 -storepass:file "$sign_dir/pass" -keyalg RSA -keysize 3072 -validity 10000 -dname "CN=Diktovka 27 local build"
 fi
 artifacts=()
 for abi in "${targets[@]}"; do
@@ -91,7 +97,7 @@ for abi in "${targets[@]}"; do
     "$bt/zipalign" -P 16 -f 4 "$out/app.apk" "$out/aligned.apk"
     name="Diktovka27-$version-$abi$suffix$preview_suffix.apk"
     apk="$dir/$name"
-    "$bt/apksigner" sign --ks .local/key.p12 --ks-pass file:.local/pass --out "$apk" "$out/aligned.apk"
+    "$bt/apksigner" sign --ks "$sign_dir/key.p12" --ks-pass file:"$sign_dir/pass" --out "$apk" "$out/aligned.apk"
     "$bt/apksigner" verify --verbose --print-certs "$apk"
     "$bt/zipalign" -c -P 16 4 "$apk"
     artifacts+=("$name")

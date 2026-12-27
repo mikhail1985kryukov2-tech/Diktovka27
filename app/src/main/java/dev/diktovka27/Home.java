@@ -224,6 +224,11 @@ public final class Home extends Page {
             caption.setGravity(Gravity.CENTER);
             caption.setMinHeight(dp(48));caption.setOnClickListener(v->micButton.performClick());
             caption.setEnabled(init);
+            line(statusCard);
+            Button smart=button(statusCard,t(R.string.smart_reply),Glass.NIGHT,WHITE,
+                ()->startActivity(new Intent(this,SmartReply.class)));
+            smart.setCompoundDrawablesRelative(glyph(R.drawable.smart_reply,24,WHITE),null,null,null);
+            smart.setCompoundDrawablePadding(dp(6));
             if(!init){
                 LinearLayout a=card(Glass.FROST);
                 if(preparing){
@@ -260,7 +265,7 @@ public final class Home extends Page {
             LinearLayout a=card(Glass.FROST);h(a,t(R.string.service));
             desc(a,serviceStatusText(service));
             if(service!=ServiceStatus.State.READY){
-                if(service==ServiceStatus.State.DISABLED)desc(a,t(R.string.consent_service));
+                if(service==ServiceStatus.State.DISABLED)desc(a,t(R.string.reply_service));
                 button(a,service==ServiceStatus.State.DISABLED?t(R.string.enable_service):t(R.string.settings),
                     Glass.BLUE,WHITE,this::accessibility);
                 button(a,t(R.string.android_setup),Glass.FROST,TEAL,this::help);
@@ -355,6 +360,15 @@ public final class Home extends Page {
         choices(voice,new String[]{t(R.string.pause_short),t(R.string.pause_long),t(R.string.manual)},pause==0?2:pause==3000?1:0,false,i->{
             prefs.edit().putInt("pause",new int[]{1500,3000,0}[i]).apply();draw();
         });
+        LinearLayout replies=card(Glass.ICE);h(replies,t(R.string.smart_reply));
+        desc(replies,t(R.string.reply_intro));
+        Switch reply=new Switch(this);
+        reply.setText(t(R.string.reply_button));reply.setTextColor(NAVY);reply.setTextSize(16);
+        reply.setMinHeight(dp(52));reply.setSwitchPadding(dp(12));
+        reply.setChecked(prefs.getBoolean("replyButton",true));
+        reply.setOnCheckedChangeListener((v,on)->prefs.edit().putBoolean("replyButton",on).apply());
+        replies.addView(reply,box(6));
+        if(!signed)desc(replies,t(R.string.reply_notice));
         LinearLayout app=card(Glass.ICE);h(app,t(R.string.appearance));
         action(app,t(R.string.app_language),Ui.nativeName(Ui.locale()),this::chooseLanguage);
         line(app);
@@ -378,7 +392,7 @@ public final class Home extends Page {
             if(vault!=null&&vault.users.length()>0){line(account);action(account,t(R.string.accounts),"",this::accounts);}
         }
         LinearLayout privateData=card(Glass.ICE);h(privateData,t(R.string.privacy));
-        desc(privateData,t(R.string.voice_mode_note));
+        desc(privateData,t(R.string.voice_mode_note));desc(privateData,t(R.string.reply_privacy));
         action(privateData,t(R.string.about),"",this::about);
         LinearLayout details=card(Glass.ICE);h(details,t(R.string.service));
         action(details,t(R.string.voice_input),serviceStatusText(serviceState()),this::accessibility);line(details);
@@ -454,7 +468,7 @@ public final class Home extends Page {
     private void usage(){open(new Intent(Intent.ACTION_VIEW,Uri.parse("https://chatgpt.com/settings/usage")));}
     private void accessibility(){open(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS));}
     private void instructions(){
-        message(t(R.string.how_to),t(R.string.instructions));
+        message(t(R.string.how_to),t(R.string.instructions)+"\n\n"+t(R.string.smart_reply)+"\n"+t(R.string.reply_intro));
     }
     private void help(){
         new AlertDialog.Builder(this).setTitle(t(R.string.android_setup))
@@ -462,7 +476,7 @@ public final class Home extends Page {
             .setPositiveButton(t(R.string.close),null).setNeutralButton(t(R.string.app_info),(d,w)->info()).show();
     }
     private void about(){
-        message(t(R.string.name_version)+" · "+installed,t(R.string.about_text));
+        message(t(R.string.name_version)+" · "+installed,t(R.string.about_text)+"\n\n"+t(R.string.smart_reply)+"\n"+t(R.string.reply_privacy));
     }
     private void task(String msg,Callable<String> action,boolean picker){
         if(!busy.isEmpty())return;

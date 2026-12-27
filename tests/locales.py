@@ -25,3 +25,15 @@ for tag in tags:
         ids = group.split()
         assert len({labels[k] for k in ids}) == len(ids), (tag, group)
 print(f'{len(tags)} locales × {len(default)} strings, complete and distinct choices')
+
+def reply_strings(folder):
+    nodes=ET.parse(res / folder / 'replies.xml').findall('string')
+    messages={n.attrib['name']:(n.text or '').strip('" ').strip() for n in nodes}
+    assert len(messages)==len(nodes) and all(messages.values())
+    assert not messages.keys() & default.keys()
+    return messages
+
+ru=reply_strings('values-ru')
+en=reply_strings('values')
+assert ru.keys()==en.keys() and ru['smart_reply']=='Умный ответ' and en['smart_reply']=='Smart reply'
+print(f'{len(ru)} smart reply strings in Russian and English fallback')

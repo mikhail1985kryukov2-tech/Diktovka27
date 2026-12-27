@@ -1,0 +1,49 @@
+<resources>
+    <string name="smart_reply" formatted="false">"Умный ответ"</string>
+    <string name="reply_source" formatted="false">"Сообщения"</string>
+    <string name="reply_source_hint" formatted="false">"Добавьте одну или несколько реплик по порядку"</string>
+    <string name="reply_clear" formatted="false">"Очистить сообщения"</string>
+    <string name="reply_paste" formatted="false">"Добавить из буфера"</string>
+    <string name="reply_empty_clip" formatted="false">"Сначала скопируйте сообщение."</string>
+    <string name="reply_limit" formatted="false">"Проверьте текст. Можно добавить до 12 000 знаков и до 64 реплик за раз."</string>
+    <string name="reply_hint" formatted="false">"Что ответить?"</string>
+    <string name="reply_hint_example" formatted="false">"Например, предложи завтра после обеда"</string>
+    <string name="reply_hint_long" formatted="false">"Подсказка длиннее 1 500 знаков. Сократите её и повторите."</string>
+    <string name="reply_voice" formatted="false">"Надиктовать по-русски"</string>
+    <string name="reply_language" formatted="false">"Язык ответа"</string>
+    <string name="reply_auto" formatted="false">"Как у собеседника"</string>
+    <string name="reply_personalize" formatted="false">"Мой стиль и тон"</string>
+    <string name="reply_show" formatted="false">"Настроить"</string>
+    <string name="reply_hide" formatted="false">"Свернуть"</string>
+    <string name="reply_off" formatted="false">"Нет"</string>
+    <string name="reply_light" formatted="false">"Лёгкий"</string>
+    <string name="reply_sharp" formatted="false">"Острый"</string>
+    <string name="reply_mild" formatted="false">"Мягкие ругательства"</string>
+    <string name="reply_sarcasm" formatted="false">"Сарказм"</string>
+    <string name="reply_personal" formatted="false">"Мой стиль"</string>
+    <string name="reply_example_info" formatted="false">"Пример нужен только для этого диалога. Без него используется стиль диктовки —"</string>
+    <string name="reply_example" formatted="false">"Пара фраз, как вы обычно пишете"</string>
+    <string name="reply_example_on" formatted="false">"Добавлен пример вашего стиля"</string>
+    <string name="reply_privacy" formatted="false">"В ChatGPT уйдут только добавленные сообщения, подсказка и пример стиля. Аудио останется на телефоне."</string>
+    <string name="reply_generate" formatted="false">"Предложить 5 ответов в ChatGPT"</string>
+    <string name="reply_required" formatted="false">"Добавьте текст собеседника."</string>
+    <string name="reply_wait" formatted="false">"Готовлю варианты…"</string>
+    <string name="reply_bad_response" formatted="false">"Не удалось разобрать пять вариантов. Повторите запрос."</string>
+    <string name="reply_variants" formatted="false">"Варианты ответа"</string>
+    <string name="reply_check" formatted="false">"Проверьте даты, цены и обещания. Карандашом можно поправить ответ. Отправляете вы сами."</string>
+    <string name="reply_humor" formatted="false">"С юмором"</string>
+    <string name="reply_edit" formatted="false">"Изменить"</string>
+    <string name="reply_copy" formatted="false">"Скопировать"</string>
+    <string name="reply_copy_close" formatted="false">"Скопировать и вернуться"</string>
+    <string name="reply_copied" formatted="false">"Ответ скопирован."</string>
+    <string name="reply_insert" formatted="false">"Вставить"</string>
+    <string name="reply_more" formatted="false">"Другие варианты"</string>
+    <string name="reply_more_note" formatted="false">"Повторный запрос передаст в ChatGPT и эти пять вариантов с вашими правками."</string>
+    <string name="reply_tap" formatted="false">"В течение 90 секунд нажмите «Вставить» над клавиатурой в нужном чате."</string>
+    <string name="reply_discarded" formatted="false">"Черновик удалён."</string>
+    <string name="reply_open_app" formatted="false">"Откройте «Умный ответ» в приложении."</string>
+    <string name="reply_button" formatted="false">"Показывать кнопку ответа над клавиатурой"</string>
+    <string name="reply_intro" formatted="false">"Выделите текст или поделитесь им с «Диктовкой 27». Можно также скопировать сообщения и добавить их кнопкой над клавиатурой."</string>
+    <string name="reply_service" formatted="false">"Служба показывает кнопки диктовки и ответа. Она вставляет текст в активное поле без отправки. Внутри приложения можно работать без службы."</string>
+    <string name="reply_notice" formatted="false">"Подключите ChatGPT в настройках для подготовки ответов. Сообщения отправляются в ChatGPT только по нажатию."</string>
+</resources>

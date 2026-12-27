@@ -14,9 +14,10 @@ java -cp 'deps/kotlinc/lib/*' org.jetbrains.kotlin.cli.jvm.K2JVMCompiler -no-jdk
     -cp "$jar:$std:deps/classes.jar" app/src/main/kotlin -d build/speech.jar
 cp1="build/test:build/speech.jar:$std:deps/onnx-jvm.jar:deps/json.jar:$jar"
 java -m jdk.compiler/com.sun.tools.javac.Main -encoding UTF-8 -cp "$cp1" -d build/test \
-    app/src/main/java/dev/diktovka27/{Speech,Login,Protocol,Target,Options,FactGuard,ServiceStatus,Releases,Ui,Network}.java build/test-gen/dev/diktovka27/R.java tests/*.java
+    app/src/main/java/dev/diktovka27/{Speech,Login,Protocol,Target,Options,Replies,FactGuard,ServiceStatus,Releases,Ui,Network}.java build/test-gen/dev/diktovka27/R.java tests/*.java
 java -cp "$cp1" dev.diktovka27.Checks
 java -cp "$cp1" dev.diktovka27.Robustness
 java -cp "$cp1" dev.diktovka27.FactGuardTest
 java -cp "$cp1" dev.diktovka27.ServiceStatusTest
+java -cp "$cp1" dev.diktovka27.RepliesTest
 java -cp "$cp1" dev.diktovka27.SpeechTest "$@"

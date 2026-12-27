@@ -46,7 +46,7 @@ for _ in $(seq 1 60); do
 done
 [[ "$boot" == 1 ]] || { tail -50 build/emulator.log; exit 1; }
 a shell input keyevent 82
-a install -r -g build/Diktovka27-1.3-x86_64-preview.apk
+a install -r -g build/Diktovka27-1.4-x86_64-preview.apk
 a shell am start -W -n dev.diktovka27.preview/dev.diktovka27.Home
 dump(){ a shell uiautomator dump /sdcard/smoke.xml >/dev/null && a pull /sdcard/smoke.xml build/ui.xml >/dev/null; }
 ready=0
@@ -84,3 +84,11 @@ a exec-out screencap -p >build/home-dark.png
 a logcat -d -s AndroidRuntime >build/android-runtime.log
 if grep -q 'FATAL EXCEPTION' build/android-runtime.log; then cat build/android-runtime.log;exit 1;fi
 echo "UI smoke passed: model verification, home, direct draft, dark mode. No account or audio used."
+
+# Full interaction with the actual preview UI, using a local deterministic reply provider.
+bash tests/device/build.sh
+a install -r build/device-tests/tests.apk
+a shell am instrument -w dev.diktovka27.preview.tests/dev.diktovka27.ReplyDevice | tee build/replies-instrumentation.log
+grep -q 'REPLIES_OK' build/replies-instrumentation.log
+a logcat -d -s AndroidRuntime >build/android-runtime.log
+if grep -q 'FATAL EXCEPTION' build/android-runtime.log; then cat build/android-runtime.log;exit 1;fi

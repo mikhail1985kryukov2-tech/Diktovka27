@@ -1,0 +1,49 @@
+<resources>
+    <string name="smart_reply" formatted="false">"Smart reply"</string>
+    <string name="reply_source" formatted="false">"Messages"</string>
+    <string name="reply_source_hint" formatted="false">"Add one or more messages in order"</string>
+    <string name="reply_clear" formatted="false">"Clear messages"</string>
+    <string name="reply_paste" formatted="false">"Add from clipboard"</string>
+    <string name="reply_empty_clip" formatted="false">"Copy a message first."</string>
+    <string name="reply_limit" formatted="false">"Check your text. Add up to 12,000 characters and 64 items at a time."</string>
+    <string name="reply_hint" formatted="false">"What should I say?"</string>
+    <string name="reply_hint_example" formatted="false">"For example, suggest tomorrow afternoon"</string>
+    <string name="reply_hint_long" formatted="false">"Please shorten your hint to 1,500 characters."</string>
+    <string name="reply_voice" formatted="false">"Dictate a hint in Russian"</string>
+    <string name="reply_language" formatted="false">"Reply language"</string>
+    <string name="reply_auto" formatted="false">"Match sender"</string>
+    <string name="reply_personalize" formatted="false">"My style and tone"</string>
+    <string name="reply_show" formatted="false">"Customize"</string>
+    <string name="reply_hide" formatted="false">"Collapse"</string>
+    <string name="reply_off" formatted="false">"Off"</string>
+    <string name="reply_light" formatted="false">"Light"</string>
+    <string name="reply_sharp" formatted="false">"Sharp"</string>
+    <string name="reply_mild" formatted="false">"Mild swearing"</string>
+    <string name="reply_sarcasm" formatted="false">"Sarcasm"</string>
+    <string name="reply_personal" formatted="false">"My style"</string>
+    <string name="reply_example_info" formatted="false">"This sample is for this conversation only. Otherwise we use your dictation style —"</string>
+    <string name="reply_example" formatted="false">"A few lines in your own words"</string>
+    <string name="reply_example_on" formatted="false">"Writing sample included"</string>
+    <string name="reply_privacy" formatted="false">"Only the messages, hint and sample you add go to ChatGPT. Audio stays on this device."</string>
+    <string name="reply_generate" formatted="false">"Get 5 replies from ChatGPT"</string>
+    <string name="reply_required" formatted="false">"Add an incoming message first."</string>
+    <string name="reply_wait" formatted="false">"Drafting replies…"</string>
+    <string name="reply_bad_response" formatted="false">"Could not read all five replies. Try again."</string>
+    <string name="reply_variants" formatted="false">"Reply options"</string>
+    <string name="reply_check" formatted="false">"Check dates, prices and commitments. Tap the pencil to edit. Only you can send."</string>
+    <string name="reply_humor" formatted="false">"With humor"</string>
+    <string name="reply_edit" formatted="false">"Edit"</string>
+    <string name="reply_copy" formatted="false">"Copy"</string>
+    <string name="reply_copy_close" formatted="false">"Copy and return"</string>
+    <string name="reply_copied" formatted="false">"Reply copied."</string>
+    <string name="reply_insert" formatted="false">"Insert"</string>
+    <string name="reply_more" formatted="false">"More options"</string>
+    <string name="reply_more_note" formatted="false">"Another request also includes these five replies and your edits."</string>
+    <string name="reply_tap" formatted="false">"Tap Insert above the keyboard in your chat within 90 seconds."</string>
+    <string name="reply_discarded" formatted="false">"Draft cleared."</string>
+    <string name="reply_open_app" formatted="false">"Open Smart reply in the app."</string>
+    <string name="reply_button" formatted="false">"Show reply button above the keyboard"</string>
+    <string name="reply_intro" formatted="false">"Select text or share it with Diktovka 27. You can also copy messages, then use the reply button above your keyboard."</string>
+    <string name="reply_service" formatted="false">"The service shows the dictation and reply controls. It inserts text into the active field without sending. You can use the app without the service."</string>
+    <string name="reply_notice" formatted="false">"Connect ChatGPT in settings to draft replies. Messages go to ChatGPT only when you request replies."</string>
+</resources>
