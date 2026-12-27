@@ -189,4 +189,29 @@
     <string name="no_swearing" formatted="false">"Ei kiroilua"</string>
     <string name="swearing" formatted="false">"Kirosanoilla"</string>
     <string name="why" formatted="false">"Tämä palvelu näyttää mikrofonin näppäimistön yläpuolella ja lisää tekstiä valittuun kenttään. Napauta tallentaaksesi. Kun muokkaus on käytössä, teksti siirtyy ChatGPT:hen. Sovellus ei lähetä viestejä."</string>
+    <string name="local_mode" formatted="false">"On device"</string>
+    <string name="cloud_mode" formatted="false">"Edit with ChatGPT"</string>
+    <string name="start_voice" formatted="false">"Start recording"</string>
+    <string name="voice_demo_note" formatted="false">"Dictate a phrase here without changing your keyboard."</string>
+    <string name="voice_original_ready" formatted="false">"Original ready. Insert it if needed."</string>
+    <string name="fact_warning" formatted="false">"The edit may have changed numbers, units, labels or negatives. Check the original."</string>
+    <string name="voice_mode_note" formatted="false">"Speech is recognised locally. Only ChatGPT mode sends text for editing."</string>
+    <string name="appearance" formatted="false">"Appearance"</string>
+    <string name="privacy" formatted="false">"Privacy"</string>
+    <string name="service" formatted="false">"Maintenance"</string>
+    <string name="face_to_face" formatted="false">"Face to face"</string>
+    <string name="model_ready" formatted="false">"Model verified"</string>
+    <string name="model_verify" formatted="false">"Verifying model…"</string>
+    <string name="search_language" formatted="false">"Find a language"</string>
+    <string name="no_languages" formatted="false">"No matches"</string>
+    <string name="draft_changed" formatted="false">"Text or cursor changed. Recording cancelled."</string>
+    <string name="local_recording" formatted="false">"Local recording"</string>
+    <string name="cloud_recording" formatted="false">"Recording and editing"</string>
+    <string name="model_integrity" formatted="false">"Model verification failed. Install the full APK to recover."</string>
+    <string name="cloud_confirm" formatted="false">"Allow ChatGPT to edit dictated phrases? Audio stays on the device."</string>
+    <string name="consent_service" formatted="false">"The service inserts text only when you tap the microphone in an eligible field. In-app dictation works without it."</string>
+    <string name="verify_style" formatted="false">"Compare styles"</string>
+    <string name="style_comparison_note" formatted="false">"One sample phrase, two selected styles. Two requests count toward your plan limits."</string>
+    <string name="setup_progress" formatted="false">"Setup"</string>
+    <string name="recording_status" formatted="false">"Listening"</string>
 </resources>

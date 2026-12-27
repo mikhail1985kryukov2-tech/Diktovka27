@@ -62,20 +62,14 @@ public final class Home extends Page {
         new AlertDialog.Builder(this).setTitle(t(R.string.new_version)+" "+Releases.version(tag))
             .setMessage(t(R.string.release_intro))
             .setPositiveButton(t(R.string.open_github),(d,w)->open(new Intent(Intent.ACTION_VIEW,Uri.parse(Releases.page(tag)))))
-            .setNegativeButton(t(R.string.later),null).show();
+            .setNegativeButton(t(R.string.later),null)
+            .setNeutralButton(t(R.string.hide_version),(d,w)->{prefs.edit().putString("laterTag",tag).apply();draw();}).show();
     }
     private void updateBanner(){
         String tag=updateTag();
         if(tag.isEmpty()||tag.equals(prefs.getString("laterTag","")))return;
         LinearLayout banner=card(Glass.FROST);
-        LinearLayout top=row(banner,0);
-        TextView title=label(top,t(R.string.new_version)+" "+Releases.version(tag),18,NAVY,true,0);
-        title.setLayoutParams(weight());title.setAccessibilityHeading(true);
-        icon(top,R.drawable.clear,t(R.string.hide_version),false,()->{
-            prefs.edit().putString("laterTag",tag).apply();draw();
-        });
-        button(banner,t(R.string.update_now),Glass.BLUE,WHITE,
-            ()->open(new Intent(Intent.ACTION_VIEW,Uri.parse(Releases.page(tag)))));
+        action(banner,t(R.string.new_version),Releases.version(tag),()->releaseDialog(tag));
     }
     private static volatile int refresh;
     private SharedPreferences prefs;
@@ -105,7 +99,7 @@ public final class Home extends Page {
         prepare();
     }
     private void prepare(){
-        if(!preparing&&!GigaAmModel.INSTANCE.isInstalled(this)&&GigaAmModel.INSTANCE.isBundled(this)){
+        if(!preparing&&!GigaAmModel.INSTANCE.isInstalled(this)&&(GigaAmModel.INSTANCE.isBundled(this)||GigaAmModel.INSTANCE.hasCandidate(this))){
             preparing=true;
             Engine.prepare(getApplicationContext(),()->{preparing=false;update();});
         }
@@ -114,7 +108,7 @@ public final class Home extends Page {
         super.onSaveInstanceState(b);b.putInt("tab",tab);b.putBoolean("settings",settings);
     }
     @Override protected void onResume(){
-        super.onResume();foreground=true;active=new WeakReference<>(this);load();checkUpdates(false);
+        super.onResume();foreground=true;active=new WeakReference<>(this);draw();load();checkUpdates(false);
     }
     @Override protected void onPause(){
         foreground=false;conversation.pause();super.onPause();
@@ -153,8 +147,8 @@ public final class Home extends Page {
     }
     boolean mic(){return checkSelfPermission(android.Manifest.permission.RECORD_AUDIO)==PackageManager.PERMISSION_GRANTED;}
     private void draw(){
-        int y=scroll.getScrollY();body.removeAllViews();
-        boolean offline=prefs.getBoolean("offline",false);
+        int y=scroll.getScrollY();body.removeAllViews();footer.removeAllViews();footer.setVisibility(View.GONE);
+        boolean offline=prefs.getBoolean("offline",true);
         JSONObject user=vault==null?null:vault.selected();
         boolean signed=Vault.signed(user);
         boolean init=GigaAmModel.INSTANCE.isInstalled(this);
@@ -174,8 +168,10 @@ public final class Home extends Page {
             }
             return;
         }
-        if(!settings)choices(body,new String[]{t(R.string.dictation),t(R.string.conversation)},tab,true,i->navigate(false,i));
-        if(!settings&&tab==0)updateBanner();
+        if(!settings){
+            footer.setVisibility(View.VISIBLE);
+            choices(footer,new String[]{t(R.string.dictation),t(R.string.conversation)},tab,true,i->navigate(false,i));
+        }
         if(!notice.isEmpty()){
             LinearLayout n=card(Glass.FROST);
             label(n,notice,16,NAVY,false,0).setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
@@ -184,63 +180,70 @@ public final class Home extends Page {
         else if(tab==1){
             conversation.show(signed,()->signIn(saved()));
         }else{
+            LinearLayout statusCard=card(Glass.ICE);
+            LinearLayout ready=row(statusCard,0);
+            TextView status=label(ready,init?t(R.string.ready):t(R.string.setup_progress),17,NAVY,true,0);
+            status.setLayoutParams(weight());
+            status.setCompoundDrawablesRelative(glyph(R.drawable.wave,22,TEAL),null,null,null);
+            status.setCompoundDrawablePadding(dp(7));
+            label(ready,offline?t(R.string.local_mode):"ChatGPT",13,TEAL,true,0)
+                .setLayoutParams(new LinearLayout.LayoutParams(-2,-2));
+            TextView hero=label(statusCard,t(R.string.voice_input),26,NAVY,true,15);
+            hero.setAccessibilityHeading(true);
+            hero.setGravity(Gravity.CENTER);
+            desc(statusCard,t(R.string.voice_demo_note)).setGravity(Gravity.CENTER);
+            ImageButton micButton=new ImageButton(this);
+            micButton.setImageDrawable(glyph(R.drawable.microphone,42,WHITE));
+            micButton.setContentDescription(t(R.string.start_voice));
+            micButton.setBackground(ripple(glass(Glass.JADE,60)));
+            micButton.setSoundEffectsEnabled(false);
+            LinearLayout.LayoutParams micLayout=new LinearLayout.LayoutParams(dp(108),dp(108));
+            micLayout.gravity=Gravity.CENTER;micLayout.topMargin=dp(18);micLayout.bottomMargin=dp(4);
+            statusCard.addView(micButton,micLayout);
+            micButton.setOnClickListener(v->{if(!mic()){requestMic();return;} if(init)demo();});
+            micButton.setEnabled(init);micButton.setAlpha(init?1f:.46f);
+            TextView caption=label(statusCard,t(R.string.try_dictation),15,TEAL,true,8);
+            caption.setGravity(Gravity.CENTER);
+            caption.setMinHeight(dp(48));caption.setOnClickListener(v->micButton.performClick());
+            caption.setEnabled(init);
             if(!init){
-                LinearLayout a=card(Glass.ICE);
-                if(!GigaAmModel.INSTANCE.isBundled(this)){
+                LinearLayout a=card(Glass.FROST);
+                if(preparing){
+                    h(a,t(R.string.model_verify));
+                    ProgressBar bar=new ProgressBar(this,null,android.R.attr.progressBarStyleHorizontal);
+                    bar.setIndeterminate(true);a.addView(bar,box(12));
+                }else if(!GigaAmModel.INSTANCE.isBundled(this)){
                     h(a,t(R.string.full_required));
-                    desc(a,t(R.string.missing_model));
+                    desc(a,GigaAmModel.INSTANCE.hasCandidate(this)?t(R.string.model_integrity):t(R.string.missing_model));
                     button(a,t(R.string.open_releases),Glass.BLUE,WHITE,
                         ()->open(new Intent(Intent.ACTION_VIEW,Uri.parse(Releases.LATEST))));
-                }else if(preparing){
-                    h(a,t(R.string.preparing_model));
                 }else{
-                    h(a,t(R.string.model_failed));
-                    desc(a,t(R.string.model_space));
+                    h(a,t(R.string.model_failed));desc(a,t(R.string.model_space));
                     button(a,t(R.string.retry),Glass.BLUE,WHITE,()->{prepare();draw();});
                 }
             }else if(!mic()){
-                LinearLayout a=card(Glass.ICE);h(a,t(R.string.mic_access));
-                desc(a,t(R.string.mic_note));
+                LinearLayout a=card(Glass.FROST);h(a,t(R.string.mic_access));desc(a,t(R.string.mic_note));
                 button(a,t(R.string.grant_access),Glass.BLUE,WHITE,this::requestMic);
-            }else if(!Dictation.connected){
-                LinearLayout a=card(Glass.ICE);h(a,t(R.string.voice_input));
-                desc(a,t(R.string.enable_note));
+            }
+            LinearLayout form=card(Glass.ICE);
+            h(form,t(R.string.editing));
+            choices(form,new String[]{t(R.string.no_edit),t(R.string.with_chatgpt)},offline?0:1,false,i->{
+                if(i==0){mode(true);return;}
+                new AlertDialog.Builder(this).setTitle(t(R.string.edit_chatgpt))
+                    .setMessage(t(R.string.cloud_confirm))
+                    .setPositiveButton(signed?t(R.string.allow):t(R.string.login),(d,w)->{
+                        if(signed)mode(false);else signIn(saved(),true);
+                    }).setNegativeButton(t(R.string.cancel),null).show();
+            });
+            desc(form,t(R.string.voice_mode_note));
+            action(form,t(R.string.style),Ui.styles()[Options.style(prefs.getInt("style",0))],
+                ()->choose(t(R.string.message_style),"style",Ui.styles()));
+            if(!Dictation.connected){
+                LinearLayout a=card(Glass.FROST);h(a,t(R.string.voice_input));desc(a,t(R.string.consent_service));
                 button(a,t(R.string.enable_service),Glass.BLUE,WHITE,this::accessibility);
                 button(a,t(R.string.android_setup),Glass.FROST,TEAL,this::help);
-            }else if(!signed&&!offline){
-                LinearLayout a=card(Glass.ICE);
-                h(a,t(R.string.editing));
-                desc(a,t(R.string.editing_note));
-                button(a,t(R.string.sign_in),Glass.BLUE,WHITE,()->signIn(saved()));
-                button(a,t(R.string.dictate_offline),Glass.FROST,TEAL,()->mode(true));
-            }else{
-                LinearLayout main=card(Glass.ICE);
-                LinearLayout ready=row(main,0);
-                TextView status=label(ready,t(R.string.ready),19,NAVY,true,0);
-                status.setCompoundDrawablesRelative(glyph(R.drawable.wave,24,0xff00755e),null,null,null);
-                status.setCompoundDrawablePadding(dp(9));
-                button(main,t(R.string.try_dictation),Glass.BLUE,WHITE,this::demo);
-                LinearLayout form=card(Glass.ICE);
-                h(form,t(R.string.editing));
-                choices(form,new String[]{t(R.string.no_edit),t(R.string.with_chatgpt)},offline?0:1,false,i->{
-                    if(i==1&&!signed){
-                        new AlertDialog.Builder(this).setTitle(t(R.string.edit_chatgpt))
-                            .setMessage(t(R.string.edit_permission))
-                            .setPositiveButton(t(R.string.login),(d,w)->signIn(saved(),true)).setNegativeButton(t(R.string.cancel),null).show();
-                    }else mode(i==0);
-                });
-                action(form,offline?t(R.string.chatgpt_style):t(R.string.style),Ui.styles()[Options.style(prefs.getInt("style",0))],
-                    ()->choose(t(R.string.message_style),"style",Ui.styles()));
-                line(form);
-                action(form,t(R.string.vocabulary),Ui.words()[Options.words(prefs.getInt("words",0))],
-                    ()->choose(t(R.string.vocabulary),"words",Ui.words()));
-                line(form);
-                int pause=prefs.getInt("pause",1500);
-                label(form,t(R.string.stop_recording),17,NAVY,true,14);
-                choices(form,new String[]{t(R.string.pause_short),t(R.string.pause_long),t(R.string.manual)},pause==0?2:pause==3000?1:0,false,i->{
-                    prefs.edit().putInt("pause",new int[]{1500,3000,0}[i]).apply();draw();
-                });
             }
+            updateBanner();
         }
         scroll.post(()->{if(foreground)scroll.scrollTo(0,notice.isEmpty()?y:0);});
     }
@@ -285,21 +288,52 @@ public final class Home extends Page {
             labels[i]=Ui.pair(Ui.nativeName(l),l.getDisplayLanguage(current));
             if(current.getLanguage().equals(l.getLanguage()))activeLanguage=i;
         }
-        new AlertDialog.Builder(this).setTitle(t(R.string.app_language))
-            .setSingleChoiceItems(labels,activeLanguage,(dialog,which)->{
-                dialog.dismiss();
-                Locale selected=supported.get(which);
-                if(!current.getLanguage().equals(selected.getLanguage())){
-                    notice="";
-                    manager.setApplicationLocales(new LocaleList(selected));
-                    Ui.app=Ui.localized(getApplicationContext());
-                    // Also refresh when the new language matches the phone locale.
-                    recreate();
-                }
-            }).setNegativeButton(t(R.string.cancel),null).show();
+        LinearLayout pane=column();pane.setPadding(dp(16),dp(8),dp(16),0);
+        EditText query=input(pane,t(R.string.search_language),1,100);
+        query.setSingleLine(true);query.setInputType(android.text.InputType.TYPE_CLASS_TEXT);
+        ListView list=new ListView(this);
+        pane.addView(list,new LinearLayout.LayoutParams(-1,dp(300)));
+        ArrayList<Integer> indices=new ArrayList<>();
+        ArrayList<String> items=new ArrayList<>();
+        ArrayAdapter<String> adapter=new ArrayAdapter<>(this,android.R.layout.simple_list_item_1,items);
+        list.setAdapter(adapter);
+        Runnable filter=()->{
+            String q=query.getText().toString().trim().toLowerCase(Locale.ROOT);
+            indices.clear();items.clear();
+            for(int i=0;i<labels.length;i++)if(labels[i].toLowerCase(Locale.ROOT).contains(q)){
+                indices.add(i);items.add(labels[i]);
+            }
+            if(items.isEmpty())items.add(t(R.string.no_languages));
+            adapter.notifyDataSetChanged();
+        };
+        query.addTextChangedListener(new android.text.TextWatcher(){
+            public void beforeTextChanged(CharSequence a,int st,int c,int af){}
+            public void onTextChanged(CharSequence a,int st,int before,int count){filter.run();}
+            public void afterTextChanged(android.text.Editable a){}
+        });
+        AlertDialog dialog=new AlertDialog.Builder(this).setTitle(t(R.string.app_language)).setView(pane)
+            .setNegativeButton(t(R.string.cancel),null).create();
+        list.setOnItemClickListener((parent,v,which,id)->{
+            if(which>=indices.size())return;
+            Locale selected=supported.get(indices.get(which));dialog.dismiss();
+            if(!current.getLanguage().equals(selected.getLanguage())){
+                notice="";manager.setApplicationLocales(new LocaleList(selected));
+                Ui.app=Ui.localized(getApplicationContext());recreate();
+            }
+        });
+        filter.run();dialog.show();
     }
     private void preferences(JSONObject user,boolean signed){
-        LinearLayout app=card(Glass.ICE);
+        LinearLayout voice=card(Glass.ICE);h(voice,t(R.string.dictation));
+        action(voice,t(R.string.vocabulary),Ui.words()[Options.words(prefs.getInt("words",0))],
+            ()->choose(t(R.string.vocabulary),"words",Ui.words()));
+        line(voice);
+        int pause=prefs.getInt("pause",1500);
+        label(voice,t(R.string.stop_recording),16,NAVY,true,12);
+        choices(voice,new String[]{t(R.string.pause_short),t(R.string.pause_long),t(R.string.manual)},pause==0?2:pause==3000?1:0,false,i->{
+            prefs.edit().putInt("pause",new int[]{1500,3000,0}[i]).apply();draw();
+        });
+        LinearLayout app=card(Glass.ICE);h(app,t(R.string.appearance));
         action(app,t(R.string.app_language),Ui.nativeName(Ui.locale()),this::chooseLanguage);
         line(app);
         boolean audio=prefs.getBoolean("sound",true);
@@ -315,12 +349,20 @@ public final class Home extends Page {
             action(account,t(R.string.model),model.isEmpty()?t(R.string.choose):model,
                 ()->task(t(R.string.loading_models),()->{Account.catalog(getApplicationContext());return "";},true));
             line(account);action(account,t(R.string.usage),"",this::usage);line(account);
-            action(account,t(R.string.test_style),"",this::testConnection);
+            action(account,t(R.string.test_style),"",this::testConnection);line(account);
+            action(account,t(R.string.verify_style),"",this::compareStyles);
         }else{
             action(account,t(R.string.sign_in),"",()->signIn(saved()));
             if(vault!=null&&vault.users.length()>0){line(account);action(account,t(R.string.accounts),"",this::accounts);}
         }
-        LinearLayout details=card(Glass.ICE);
+        LinearLayout privateData=card(Glass.ICE);h(privateData,t(R.string.privacy));
+        desc(privateData,t(R.string.voice_mode_note));
+        action(privateData,t(R.string.about),"",this::about);
+        LinearLayout details=card(Glass.ICE);h(details,t(R.string.service));
+        action(details,t(R.string.model),GigaAmModel.INSTANCE.isInstalled(this)?t(R.string.model_ready):t(R.string.preparing_model),()->{
+            if(!GigaAmModel.INSTANCE.isInstalled(this)){prepare();draw();}
+            else message(t(R.string.model),t(R.string.model_ready)+" · GigaAM v4");
+        });line(details);
         action(details,t(R.string.how_to),"",this::instructions);line(details);
         action(details,t(R.string.android_setup),"",this::help);line(details);
         String tag=updateTag();
@@ -338,8 +380,28 @@ public final class Home extends Page {
             .setPositiveButton(t(R.string.check_now),(d,w)->task(t(R.string.working_sample),()->{
                 String result=Account.process(getApplicationContext(),Options.SAMPLE,Options.editing(style,words),
                     new java.util.concurrent.atomic.AtomicBoolean());
-                return title+"\n\n"+result;
+                return title+"\n\n"+result+(FactGuard.changed(Options.SAMPLE,result)?"\n\n"+t(R.string.fact_warning):"");
             },false)).setNegativeButton(t(R.string.cancel),null).show();
+    }
+    private void compareStyles(){
+        String[] names=Ui.styles();
+        int a=Options.style(prefs.getInt("style",0));
+        new AlertDialog.Builder(this).setTitle(t(R.string.verify_style)+" · "+names[a])
+            .setItems(names,(d,b)->{
+                if(a==b)return;
+                new AlertDialog.Builder(this).setTitle(names[a]+" / "+names[b])
+                    .setMessage("«"+Options.SAMPLE+"»\n\n"+t(R.string.style_comparison_note))
+                    .setPositiveButton(t(R.string.check_now),(dialog,w)->task(t(R.string.working_sample),()->{
+                        int words=Options.words(prefs.getInt("words",0));
+                        String one=Account.process(getApplicationContext(),Options.SAMPLE,Options.editing(a,words),
+                            new java.util.concurrent.atomic.AtomicBoolean());
+                        String two=Account.process(getApplicationContext(),Options.SAMPLE,Options.editing(b,words),
+                            new java.util.concurrent.atomic.AtomicBoolean());
+                        String warning=FactGuard.changed(Options.SAMPLE,one)||FactGuard.changed(Options.SAMPLE,two)?
+                            "\n\n"+t(R.string.fact_warning):"";
+                        return names[a]+"\n"+one+"\n\n"+names[b]+"\n"+two+warning;
+                    },false)).setNegativeButton(t(R.string.cancel),null).show();
+            }).setNegativeButton(t(R.string.cancel),null).show();
     }
     private String saved(){
         if(vault==null)return null;
@@ -356,7 +418,7 @@ public final class Home extends Page {
     }
     private void demo(){startActivity(new Intent(this,TryIt.class));}
     void requestMic(){
-        if(prefs.getBoolean("asked",false) && !shouldShowRequestPermissionRationale(android.Manifest.permission.RECORD_AUDIO)){
+        if(!mic() && prefs.getBoolean("asked",false) && !shouldShowRequestPermissionRationale(android.Manifest.permission.RECORD_AUDIO)){
             info();return;
         }
         prefs.edit().putBoolean("asked",true).apply();
