@@ -56,7 +56,9 @@ public final class Chat extends Activity {
         }
         if(started)return;
         started=true;
-        Intent request=new Intent().setType("text/plain").setPackage("dev.diktovka27");
+        String target=getIntent().getStringExtra("target");
+        Intent request=new Intent().setType("text/plain")
+            .setPackage(target==null?"dev.diktovka27.preview":target);
         if("multi".equals(mode)){
             request.setAction(Intent.ACTION_SEND_MULTIPLE).putCharSequenceArrayListExtra(Intent.EXTRA_TEXT,
                 new ArrayList<CharSequence>(Arrays.asList("Заявка на объект №27","Когда можно приехать?")));

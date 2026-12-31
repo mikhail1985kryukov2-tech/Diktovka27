@@ -5,6 +5,7 @@ cd "$(dirname "$0")/../.."
 bt="${ANDROID_BUILD_TOOLS:-$ANDROID_HOME/build-tools/36.0.0}"
 jar="${ANDROID_JAR:-$ANDROID_HOME/platforms/android-36/android.jar}"
 dir=build/device-tests
+rm -rf "$dir/classes" "$dir/dex"
 mkdir -p "$dir"/{classes,dex}
 "$bt/aapt2" link -I "$jar" --manifest tests/device/AndroidManifest.xml -o "$dir/res.apk"
 java -m jdk.compiler/com.sun.tools.javac.Main -encoding UTF-8 -source 8 -target 8 \
