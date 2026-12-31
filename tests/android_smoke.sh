@@ -7,11 +7,10 @@ adb="$ANDROID_HOME/platform-tools/adb"
 emu="$ANDROID_HOME/emulator/emulator"
 check_upgrade=${CHECK_RELEASE_UPGRADE:-0}
 if [[ "${GITHUB_HEAD_REF:-}" == test/upgrade-* ]]; then check_upgrade=1; fi
-export ANDROID_AVD_HOME="$PWD/build/avd"
-if [[ "$check_upgrade" == 1 ]]; then
-  # The upgrade test must start with an empty, disposable device.
-  ANDROID_AVD_HOME=$(mktemp -d "$PWD/build/upgrade-avd.XXXXXX")
-fi
+# Every run uses a fresh device; service/permission tests never touch an existing AVD.
+mkdir -p build
+export ANDROID_AVD_HOME
+ANDROID_AVD_HOME=$(mktemp -d "$PWD/build/smoke-avd.XXXXXX")
 mkdir -p "$ANDROID_AVD_HOME/DiktovkaSmoke.avd"
 cat > "$ANDROID_AVD_HOME/DiktovkaSmoke.ini" <<INI
 avd.ini.encoding=UTF-8
@@ -41,14 +40,10 @@ INI
 "$adb" start-server
 "$emu" -avd DiktovkaSmoke -no-window -no-audio -no-snapshot -no-boot-anim -no-metrics -gpu swiftshader_indirect -port 5560 >build/emulator.log 2>&1 &
 pid=$!
-listener=""
 cleanup(){
-  if [[ -n "${listener:-}" ]]; then
-    a shell cmd notification disallow_listener "$listener" >/dev/null 2>&1 || true
-  fi
   kill "$pid" 2>/dev/null || true
   wait "$pid" 2>/dev/null || true
-  if [[ "$ANDROID_AVD_HOME" == "$PWD/build/upgrade-avd."?????? ]]; then rm -rf -- "$ANDROID_AVD_HOME"; fi
+  if [[ "$ANDROID_AVD_HOME" == "$PWD/build/smoke-avd."?????? ]]; then rm -rf -- "$ANDROID_AVD_HOME"; fi
 }
 trap cleanup EXIT
 a(){ "$adb" -s emulator-5560 "$@"; }
@@ -66,6 +61,7 @@ a shell input keyevent KEYCODE_WAKEUP
 a shell wm dismiss-keyguard
 a shell input keyevent 82
 version=$(python3 -c 'import xml.etree.ElementTree as ET; print(ET.parse("app/src/main/AndroidManifest.xml").getroot().get("{http://schemas.android.com/apk/res/android}versionName"))')
+python3 tests/manual_flow.py "build/Diktovka27-$version-x86_64-preview.apk"
 a install --no-incremental -r -g "build/Diktovka27-$version-x86_64-preview.apk"
 home=dev.diktovka27.preview/dev.diktovka27.Home
 a shell am start -W -n "$home"
@@ -124,6 +120,7 @@ done
 [[ "$ready" == 1 ]] || { a logcat -d -s AndroidRuntime; exit 1; }
 grep -q 'На устройстве' build/ui.xml
 grep -q 'Умный ответ' build/ui.xml
+if grep -q 'ИИ-секретарь MAX' build/ui.xml; then echo 'Obsolete secretary on home screen'; exit 1; fi
 grep -q 'Разговор' build/ui.xml
 a exec-out screencap -p >build/home-light.png
 xy=$(python3 - <<'PY'
@@ -158,20 +155,14 @@ bash tests/device/build.sh
 a install -r build/device-tests/tests.apk
 a shell am instrument -w dev.diktovka27.preview.tests/dev.diktovka27.ReplyDevice | tee build/replies-instrumentation.log
 
-# Exercise the real Android binding only on this disposable AVD and preview package.
-listener=dev.diktovka27.preview/dev.diktovka27.MaxListener
-a shell cmd notification allow_listener "$listener"
-a shell am instrument -w -e mode listener dev.diktovka27.preview.tests/dev.diktovka27.ReplyDevice | tee build/listener-instrumentation.log
-a shell cmd notification disallow_listener "$listener"
-unset listener
 grep -q 'REPLIES_OK' build/replies-instrumentation.log
-grep -q 'MAX_DEVICE_OK' build/replies-instrumentation.log
-grep -q 'MAX_LISTENER_OK' build/listener-instrumentation.log
+grep -q 'LEGACY_CLEANUP_OK' build/replies-instrumentation.log
+source tests/device/manual.sh
 a logcat -d -s AndroidRuntime >build/android-runtime.log
 if grep -q 'FATAL EXCEPTION' build/android-runtime.log; then cat build/android-runtime.log;exit 1;fi
 
 
-# Opt in to the larger download only for a release upgrade test.
+# Opt in only for the historical published 1.4 -> 1.5 upgrade (not the current migration).
 if [[ "$check_upgrade" == 1 ]]; then
   source tests/device/upgrade.sh
 fi
