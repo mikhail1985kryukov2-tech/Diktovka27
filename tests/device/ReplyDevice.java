@@ -75,6 +75,19 @@ public final class ReplyDevice extends Instrumentation {
         main(()->{View v=lookup(name);ok(v!=null && v.isEnabled() && v.performClick());});
         waitForIdleSync();
     }
+    private void chooseRadio(int stringId){
+        String name=text(stringId);
+        expect(name);
+        main(()->{
+            View option=lookup(name);
+            ok(option instanceof RadioButton && option.isEnabled() && option.isClickable());
+            // A radio can change selection without a separate OnClickListener.
+            option.performClick();
+            RadioGroup group=(RadioGroup)option.getParent();
+            ok(((RadioButton)option).isChecked() && group.getCheckedRadioButtonId()==option.getId());
+        });
+        waitForIdleSync();
+    }
     private String text(int id){return Ui.t(id);}
     private Intent intent(String action){
         return new Intent(action).setClassName(getTargetContext().getPackageName(),SmartReply.class.getName())
@@ -212,7 +225,9 @@ public final class ReplyDevice extends Instrumentation {
                 View action=lookup(text(R.string.mx_configure));ok(action!=null);
                 ok(((View)action.getParent()).performClick());
             });
-            click(text(R.string.mx_confirm));click(text(R.string.friendly));click(text(R.string.mx_save));
+            chooseRadio(R.string.mx_confirm);
+            chooseRadio(R.string.friendly);
+            click(text(R.string.mx_save));
             waitForIdleSync();
             main(()->{fixture.refreshTicket();panel.drawLists(fixture.inbox);});
             click(text(R.string.mx_once));

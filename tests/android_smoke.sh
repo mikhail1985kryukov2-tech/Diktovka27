@@ -156,8 +156,6 @@ echo "UI smoke passed: model verification, home, direct draft, dark mode. No acc
 bash tests/device/build.sh
 a install -r build/device-tests/tests.apk
 a shell am instrument -w dev.diktovka27.preview.tests/dev.diktovka27.ReplyDevice | tee build/replies-instrumentation.log
-grep -q 'REPLIES_OK' build/replies-instrumentation.log
-grep -q 'MAX_DEVICE_OK' build/replies-instrumentation.log
 
 # Exercise the real Android binding only on this disposable AVD and preview package.
 listener=dev.diktovka27.preview/dev.diktovka27.MaxListener
@@ -165,6 +163,8 @@ a shell cmd notification allow_listener "$listener"
 a shell am instrument -w -e mode listener dev.diktovka27.preview.tests/dev.diktovka27.ReplyDevice | tee build/listener-instrumentation.log
 a shell cmd notification disallow_listener "$listener"
 unset listener
+grep -q 'REPLIES_OK' build/replies-instrumentation.log
+grep -q 'MAX_DEVICE_OK' build/replies-instrumentation.log
 grep -q 'MAX_LISTENER_OK' build/listener-instrumentation.log
 a logcat -d -s AndroidRuntime >build/android-runtime.log
 if grep -q 'FATAL EXCEPTION' build/android-runtime.log; then cat build/android-runtime.log;exit 1;fi
