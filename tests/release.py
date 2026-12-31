@@ -1,4 +1,4 @@
-"""Verify the complete v1.4 release matrix with the same SDK as the build."""
+"""Verify the complete v1.5 release matrix with the same SDK as the build."""
 from hashlib import sha256
 from pathlib import Path
 import os
@@ -30,7 +30,7 @@ def main():
     common = None
     for abi in (*ABI, 'universal'):
         for suffix in ('-update', ''):
-            name = f'Diktovka27-1.4-{abi}{suffix}.apk'
+            name = f'Diktovka27-1.5-{abi}{suffix}.apk'
             path = BUILD / name
             with path.open('rb') as f:
                 assert digest(f) == checks[name], name
@@ -38,10 +38,12 @@ def main():
             assert 'Number of signers: 1' in report and f'certificate SHA-256 digest: {CERT}' in report
             sdk('zipalign', '-c', '-P', '16', '4', path)
             badging = sdk('aapt2', 'dump', 'badging', path)
-            assert "package: name='dev.diktovka27' versionCode='5' versionName='1.4'" in badging
+            assert "package: name='dev.diktovka27' versionCode='6' versionName='1.5'" in badging
             assert "minSdkVersion:'33'" in badging and "targetSdkVersion:'36'" in badging
             manifest = sdk('aapt2', 'dump', 'xmltree', path, '--file', 'AndroidManifest.xml')
-            for marker in ('SmartReply','android.intent.action.PROCESS_TEXT','android.intent.action.SEND_MULTIPLE','text/plain'):
+            for marker in ('SmartReply','android.intent.action.PROCESS_TEXT','android.intent.action.SEND_MULTIPLE','text/plain',
+                           'MaxSecretary', 'MaxListener', 'android.permission.BIND_NOTIFICATION_LISTENER_SERVICE',
+                           'android.service.notification.NotificationListenerService', 'android.permission.POST_NOTIFICATIONS'):
                 assert marker in manifest
             with zipfile.ZipFile(path) as apk:
                 files = set(apk.namelist())
@@ -51,7 +53,9 @@ def main():
                 assert libs == (set(ABI) if abi == 'universal' else {abi})
                 assert (MODELS & files) == (set() if suffix else MODELS)
                 assert 'assets/silero_vad.onnx' in files
-                assert b'ReplyDevice' not in apk.read('classes.dex') and b'Lunch tomorrow?' not in apk.read('classes.dex')
+                dex = apk.read('classes.dex')
+                assert all(x not in dex for x in (b'ReplyDevice', b'Lunch tomorrow?', b'MaxDevice;', b'SIMULATED_REPLY'))
+                assert all(x in dex for x in (b'ru.oneme.app', b'MaxListener;', b'MaxSecretary;', b'android/app/RemoteInput;'))
                 for n in (MODELS & files) | {'assets/silero_vad.onnx'}:
                     with apk.open(n) as actual, (BUILD.parent / 'deps' / n).open('rb') as source:
                         assert digest(actual) == digest(source)

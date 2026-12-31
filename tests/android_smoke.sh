@@ -65,7 +65,8 @@ a shell settings put system screen_off_timeout 1800000
 a shell input keyevent KEYCODE_WAKEUP
 a shell wm dismiss-keyguard
 a shell input keyevent 82
-a install --no-incremental -r -g build/Diktovka27-1.4-x86_64-preview.apk
+version=$(python3 -c 'import xml.etree.ElementTree as ET; print(ET.parse("app/src/main/AndroidManifest.xml").getroot().get("{http://schemas.android.com/apk/res/android}versionName"))')
+a install --no-incremental -r -g "build/Diktovka27-$version-x86_64-preview.apk"
 home=dev.diktovka27.preview/dev.diktovka27.Home
 a shell am start -W -n "$home"
 dump(){

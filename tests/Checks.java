@@ -121,6 +121,8 @@ public final class Checks {
             }
         }
         yes(instructions.size()==324);
+        yes(Releases.newer("v1.5","1.4"));
+        yes(!Releases.newer("v1.5","1.5"));
         yes(Releases.newer("v1.10","1.9"));
         yes(Releases.newer("2.0","1.99.9"));
         yes(Releases.newer("v1.2.1","1.2"));
