@@ -60,6 +60,7 @@ for _ in $(seq 1 60); do
   sleep 5
 done
 [[ "$boot" == 1 ]] || { tail -50 build/emulator.log; exit 1; }
+a emu avd name | tr -d '\r' | grep -Fx 'DiktovkaSmoke'
 a shell settings put system screen_off_timeout 1800000
 a shell input keyevent KEYCODE_WAKEUP
 a shell wm dismiss-keyguard
@@ -72,9 +73,9 @@ dump(){
     a shell uiautomator dump /sdcard/smoke.xml >/dev/null &&
     a pull /sdcard/smoke.xml build/ui.xml >/dev/null
 }
-# A slow AOSP cold boot can leave a launcher or System UI "Wait" prompt above Home.
-# Match both the XML and focused package. Never dismiss a failure in the app under test.
-wait_for_system_ui(){
+# A cold AOSP boot can leave the launcher or System UI unresponsive. "Wait" can reopen
+# the prompt repeatedly. Let Android restart only the named system process in this AVD.
+restart_frozen_system_ui(){
   local pos x y
   pos=$(python3 - <<'PY'
 import re, xml.etree.ElementTree as ET
@@ -82,7 +83,7 @@ nodes=list(ET.parse("build/ui.xml").iter("node"))
 if any(n.get("package")=="android" and n.get("text") in
        ("Quickstep isn't responding", "System UI isn't responding") for n in nodes):
     for n in nodes:
-        if n.get("package")=="android" and n.get("text")=="Wait" and n.get("enabled")=="true":
+        if n.get("package")=="android" and n.get("text")=="Close app" and n.get("enabled")=="true":
             x,y,X,Y=map(int,re.findall(r"\d+",n.attrib["bounds"]))
             print((x+X)//2,(y+Y)//2)
             break
@@ -91,16 +92,22 @@ PY
   [[ -n "$pos" ]] || return 1
   a shell dumpsys window | grep -E 'mCurrentFocus=.*Application Not Responding: com\.android\.(launcher3|systemui)\}' || return 1
   read -r x y <<<"$pos"
-  echo "Waiting for AOSP launcher or System UI after cold boot"
+  echo "Restarting unresponsive AOSP launcher or System UI on the smoke emulator"
   a shell input tap "$x" "$y"
 }
+dump_test_screen(){
+  local retry
+  for retry in 1 2 3; do
+    if dump; then
+      if ! restart_frozen_system_ui; then return 0; fi
+    fi
+    sleep 2
+  done
+  return 1
+}
 ready=0
-boot_prompts=0
 for attempt in $(seq 1 18); do
-  if dump; then
-    if grep -q 'Готово к работе' build/ui.xml; then ready=1;break;fi
-    if ((boot_prompts<3)) && wait_for_system_ui; then boot_prompts=$((boot_prompts+1));fi
-  fi
+  if dump_test_screen && grep -q 'Готово к работе' build/ui.xml; then ready=1;break;fi
   if [[ "$attempt" == 3 || "$attempt" == 12 ]]; then
     a shell dumpsys window | grep -E 'mCurrentFocus=|mFocusedApp=' || true
     if [[ -s build/ui.xml ]]; then
@@ -131,14 +138,14 @@ PY
 read -r x y <<<"$xy"
 a shell input tap "$x" "$y"
 sleep 2
-dump
+dump_test_screen
 grep -q 'Проверка диктовки' build/ui.xml
 grep -q 'Начать запись' build/ui.xml
 a exec-out screencap -p >build/draft-light.png
 a shell input keyevent 4
 a shell cmd uimode night yes
 sleep 3
-dump
+dump_test_screen
 grep -q 'Разговор' build/ui.xml
 a exec-out screencap -p >build/home-dark.png
 a logcat -d -s AndroidRuntime >build/android-runtime.log
@@ -153,7 +160,6 @@ grep -q 'REPLIES_OK' build/replies-instrumentation.log
 grep -q 'MAX_DEVICE_OK' build/replies-instrumentation.log
 
 # Exercise the real Android binding only on this disposable AVD and preview package.
-a emu avd name | tr -d '\r' | grep -Fx 'DiktovkaSmoke'
 listener=dev.diktovka27.preview/dev.diktovka27.MaxListener
 a shell cmd notification allow_listener "$listener"
 a shell am instrument -w -e mode listener dev.diktovka27.preview.tests/dev.diktovka27.ReplyDevice | tee build/listener-instrumentation.log
