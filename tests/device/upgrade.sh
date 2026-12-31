@@ -10,8 +10,8 @@ if a shell pm path "$pkg" | grep -q '^package:'; then
 fi
 dir=build/upgrade
 mkdir -p "$dir"
-old=Diktovka27-1.3-x86_64.apk
-new=Diktovka27-1.4-x86_64-update.apk
+old=Diktovka27-1.4-x86_64.apk
+new=Diktovka27-1.5-x86_64-update.apk
 release_apk(){
   local version=$1 file=$2 digest=$3
   local base=https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download
@@ -21,8 +21,8 @@ release_apk(){
   fi
   echo "$digest  $dir/$file" | sha256sum -c -
 }
-release_apk 1.3 "$old" c5206a9d395cbf2648f557fa9a757a499be5824ae55bbe97b9a4a05cb934f626
-release_apk 1.4 "$new" db45008d060f6ad239094c451ce16992f0a91254dc459c50ca681b02351ba012
+release_apk 1.4 "$old" 0e4cbc45d8fbe5f5e57ffac579260b920d1b00b787c172dafdf19c8f171b70c8
+release_apk 1.5 "$new" 2b6fdba6fb67d9b3b9413d4eae532d6faa11113c3060cf4db25ce70b8161abef
 python3 - "$dir/$old" "$dir/$new" <<'PY'
 import sys,zipfile
 for path,expected in zip(sys.argv[1:],[True,False]):
@@ -37,7 +37,7 @@ screen_has(){
 await_screen(){
   local attempt
   for attempt in $(seq 1 14); do
-    if dump && screen_has "$@"; then return 0; fi
+    if dump_test_screen && screen_has "$@"; then return 0; fi
     sleep 1
   done
   echo "Missing expected UI: $*"
@@ -80,19 +80,24 @@ show_style(){
 
 a shell cmd uimode night no
 a install --no-incremental -g "$dir/$old"
-home_ready 1.3
+home_ready 1.4
 show_style
 tap_label 'Стиль'
 await_screen 'Стиль сообщения' 'Деловой'
 tap_label 'Деловой'
 await_screen 'Деловой' 'Стиль' 'Обработка текста'
-echo 'Ready on 1.3, style selected. Installing the smaller update without clearing data.'
+echo 'Ready on 1.4, style selected. Installing the smaller update without clearing data.'
 a install --no-incremental -r "$dir/$new"
-home_ready 1.4
-screen_has 'Умный ответ'
+home_ready 1.5
+screen_has 'Умный ответ' 'ИИ-секретарь MAX' 'Выключен'
+if a shell settings get secure enabled_notification_listeners | grep -qF 'dev.diktovka27/'; then
+  echo 'Unexpected notification access for the upgraded app'
+  exit 1
+fi
+echo 'MAX_OFF_OK secretary off, notification listener permission not granted to the release package'
 show_style
 screen_has 'Деловой'
-echo 'UPGRADE_OK 1.3 to 1.4, model verified again, style and microphone permission retained'
+echo 'UPGRADE_OK 1.4 to 1.5, model verified again, style and microphone permission retained'
 
 external_chat(){
   local mode=$1
