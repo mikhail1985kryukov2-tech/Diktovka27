@@ -1,0 +1,112 @@
+package dev.diktovka27;
+
+import android.app.*;
+import android.content.*;
+import android.os.Bundle;
+import android.service.notification.StatusBarNotification;
+import java.util.concurrent.*;
+import java.util.concurrent.atomic.*;
+import static dev.diktovka27.MaxInbox.*;
+
+/** This fixture receives its own RemoteInput broadcasts. No MAX account or network is involved. */
+final class MaxDevice implements MaxInbox.Port {
+    private static final String NAME="Тестовый контакт", KEY="fixture.reply";
+    private static final String ACTION="dev.diktovka27.preview.SIMULATED_REPLY";
+    final Context ctx;
+    final MaxRules rules;
+    final MaxInbox inbox=new MaxInbox(this);
+    final AtomicReference<String> result=new AtomicReference<>();
+    final CountDownLatch sent=new CountDownLatch(1);
+    private final BroadcastReceiver receiver=new BroadcastReceiver(){
+        @Override public void onReceive(Context c,Intent i){
+            Bundle values=RemoteInput.getResultsFromIntent(i);
+            if(values!=null)result.set(values.getString(KEY));
+            sent.countDown();
+        }
+    };
+    private final PendingIntent dest;
+    MaxNotification sample;
+    int requests,attempts,checks;
+    MaxDevice(Context ctx){
+        this.ctx=ctx;this.rules=new MaxRules(ctx);
+        ctx.registerReceiver(receiver,new IntentFilter(ACTION),Context.RECEIVER_NOT_EXPORTED);
+        dest=PendingIntent.getBroadcast(ctx,21,new Intent(ACTION).setPackage(ctx.getPackageName()),
+            PendingIntent.FLAG_MUTABLE | PendingIntent.FLAG_CANCEL_CURRENT);
+    }
+    void close(){
+        if(sample!=null)rules.save(new Rule(sample.message.id,NAME,Mode.OFF,MaxAi.Tone.BRIEF));
+        ctx.unregisterReceiver(receiver);dest.cancel();
+    }
+    private void ok(boolean v){if(!v)throw new AssertionError("Android MAX "+(checks+1));checks++;}
+    public boolean enabled(){return true;}
+    public long now(){return 1;}
+    public Rule rule(Message m){return rules.find(m);}
+    public boolean cooling(String id){return false;}
+    public void later(long delay,Runnable task){}
+    public void generate(Ticket t){
+        requests++;
+        try{inbox.generated(t,MaxAi.parse(t.message.text,"{\"reply\":\"Черновик ИИ\",\"review\":false}"));}
+        catch(Exception e){throw new AssertionError(e);}
+    }
+    public boolean deliver(Message expected,String text){
+        attempts++;return sample.deliver(ctx,expected,text);
+    }
+    public void changed(){}
+
+    private StatusBarNotification notification(int test){
+        Person me=new Person.Builder().setName("Я").setKey("self").build();
+        Person contact=new Person.Builder().setName(NAME).setKey(test==4?"self":test==5?null:"other")
+            .setBot(test==6).build();
+        Notification.MessagingStyle chat=new Notification.MessagingStyle(me)
+            .setGroupConversation(test==1)
+            .addMessage(new Notification.MessagingStyle.Message("Ранее",1,contact))
+            .addMessage(new Notification.MessagingStyle.Message(test==7?"Код 5555":"Привет",2,test==3?null:contact));
+        Notification.Builder b=new Notification.Builder(ctx,"max-fixture")
+            .setSmallIcon(android.R.drawable.ic_dialog_email).setCategory(Notification.CATEGORY_MESSAGE)
+            .setStyle(chat);
+        if(test==2)b.setGroup("group").setGroupSummary(true);
+        Notification.Action reply=new Notification.Action.Builder((android.graphics.drawable.Icon)null,"Ответить",dest)
+            .setSemanticAction(test==8?Notification.Action.SEMANTIC_ACTION_DELETE:Notification.Action.SEMANTIC_ACTION_REPLY)
+            .addRemoteInput(new RemoteInput.Builder(KEY).setAllowFreeFormInput(test!=9)
+                .setChoices(new CharSequence[]{"test"}).build()).build();
+        if(test!=10)b.addAction(reply);
+        if(test==11)b.addAction(reply);
+        if(test==12)b.setOngoing(true);
+        String pkg=ctx.getPackageName();
+        return new StatusBarNotification(pkg,pkg,11,"test",android.os.Process.myUid()+(test==13?1:0),
+            android.os.Process.myPid(),0,b.build(),android.os.Process.myUserHandle(),2);
+    }
+    void verify(){
+        ok(ctx.getPackageName().endsWith(".preview"));
+        StatusBarNotification local=notification(0);
+        ok(!MaxNotification.source(local) && MaxNotification.read(local)==null);
+        sample=MaxNotification.decode(local);
+        ok(sample!=null);
+        Message m=sample.message;
+        ok("Привет".equals(m.text) && NAME.equals(m.name) && m.canAuto);
+        ok(!m.id.isEmpty() && m.same(MaxNotification.decode(notification(0)).message));
+        for(int i=1;i<=13;i++){
+            MaxNotification n=MaxNotification.decode(notification(i));
+            if(i==5)ok(n!=null && !n.message.canAuto && n.message.id.isEmpty());
+            else ok(n==null);
+        }
+        ok(!sample.deliver(ctx,new Message(m.key,m.id,NAME,"Другое",3,true),"unexpected"));
+        ok(!rules.enabled() && rules.find(m).mode==Mode.OFF);
+        inbox.receive(m,true);
+        ok(requests==0 && attempts==0 && result.get()==null);
+    }
+    void refreshTicket(){
+        ok(rules.find(sample.message).mode==Mode.APPROVE);
+        ok(rules.find(sample.message).tone==MaxAi.Tone.FRIENDLY);
+        inbox.ruleChanged(sample.message.id);
+    }
+    void verifyResult()throws Exception{
+        ok(sent.await(6,TimeUnit.SECONDS));
+        ok("Исправлено вручную".equals(result.get()));
+        ok(attempts==1 && requests==1 && inbox.items().isEmpty());
+        rules.delivered(sample.message);
+        ok(rules.handled(sample.message) && rules.cooling(sample.message.id));
+        dest.cancel();
+        ok(!sample.deliver(ctx,sample.message,"stale"));
+    }
+}

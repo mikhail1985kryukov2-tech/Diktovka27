@@ -26,7 +26,7 @@ public final class ReplyDevice extends Instrumentation {
     @Override public void onStart(){
         Bundle out=new Bundle();
         try{
-            if(overlay)verifyOverlay();else verify();
+            if(overlay)verifyOverlay();else {verify();verifyMax();}
             out.putString("result",(overlay?"OVERLAY_OK ":"REPLIES_OK ")+checks+" checks");
             finish(Activity.RESULT_OK,out);
         }catch(Throwable failure){
@@ -159,6 +159,44 @@ public final class ReplyDevice extends Instrumentation {
         tapOverlay(ui,insert);
         await("One insertion, no send",()->chatHas(ui,"Test draft On site?") && overlayPosition(text(R.string.smart_reply))!=null);
         ok(overlayPosition(insert)==null);
+    }
+    private void verifyMax()throws Exception{
+        Context ctx=getTargetContext();
+        MaxDevice fixture=new MaxDevice(ctx);
+        try{
+            fixture.verify();
+            Intent open=new Intent(ctx,MaxSecretary.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK|Intent.FLAG_ACTIVITY_MULTIPLE_TASK);
+            MaxSecretary panel=(MaxSecretary)startActivitySync(open);
+            waitForIdleSync();
+            expect(text(R.string.mx_title));expect(text(R.string.mx_off));
+            main(()->panel.drawLists(fixture.inbox));
+            expect("Привет");
+            main(()->{
+                View action=lookup(text(R.string.mx_configure));ok(action!=null);
+                ok(((View)action.getParent()).performClick());
+            });
+            click(text(R.string.mx_confirm));click(text(R.string.friendly));click(text(R.string.mx_save));
+            waitForIdleSync();
+            main(()->{fixture.refreshTicket();panel.drawLists(fixture.inbox);});
+            click(text(R.string.mx_once));
+            main(()->panel.drawLists(fixture.inbox));
+            expect("Черновик ИИ");
+            ok(fixture.attempts==0 && fixture.result.get()==null);
+            click(text(R.string.mx_edit));
+            expect(text(R.string.mx_send));
+            main(()->{
+                EditText edit=null;
+                for(View root:WindowInspector.getGlobalWindowViews()){
+                    View match=find(root,"Черновик ИИ");
+                    if(match instanceof EditText)edit=(EditText)match;
+                }
+                ok(edit!=null);edit.setText("Исправлено вручную");
+            });
+            click(text(R.string.mx_send));fixture.verifyResult();
+            Bundle status=new Bundle();status.putString("step","MAX_DEVICE_OK "+fixture.checks+" checks");
+            sendStatus(1,status);
+            main(panel::finish);waitForIdleSync();
+        }finally{fixture.close();}
     }
     private void verify()throws Exception{
         Intent shared=intent(Intent.ACTION_SEND).putExtra(Intent.EXTRA_TEXT,"one");

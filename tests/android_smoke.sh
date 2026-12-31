@@ -120,6 +120,7 @@ bash tests/device/build.sh
 a install -r build/device-tests/tests.apk
 a shell am instrument -w dev.diktovka27.preview.tests/dev.diktovka27.ReplyDevice | tee build/replies-instrumentation.log
 grep -q 'REPLIES_OK' build/replies-instrumentation.log
+grep -q 'MAX_DEVICE_OK' build/replies-instrumentation.log
 a logcat -d -s AndroidRuntime >build/android-runtime.log
 if grep -q 'FATAL EXCEPTION' build/android-runtime.log; then cat build/android-runtime.log;exit 1;fi
 
