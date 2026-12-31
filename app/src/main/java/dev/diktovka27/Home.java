@@ -526,6 +526,8 @@ public final class Home extends Page {
             if(!p.has("access_token")){signIn(id);return;}
             new AlertDialog.Builder(this).setTitle(p.optString("email")).setItems(new String[]{t(R.string.select_account),t(R.string.login_again),t(R.string.sign_out)},(dialog,j)->{
                 if(j==1){signIn(id);return;}
+                boolean currentUser=id.equals(vault.current());
+                if((j==2 && currentUser) || (j==0 && !currentUser))MaxListener.pauseForAccountChange(this);
                 if(j==2)task(t(R.string.signing_out),()->Account.logout(getApplicationContext(),id)?t(R.string.signed_out):t(R.string.signed_out_local),false);
                 else task(t(R.string.connecting),()->{if(!Vault.signed(p))throw httpError(403);Account.choose(getApplicationContext(),id);return "";},false);
             }).show();
@@ -533,6 +535,7 @@ public final class Home extends Page {
     }
     private void signIn(String id){signIn(id,false);}
     private void signIn(String id,boolean switchMode){
+        if(vault!=null && Vault.signed(vault.selected()))MaxListener.pauseForAccountChange(this);
         task(t(R.string.signing_in),()->{
             try(Login l=Account.begin(getApplicationContext(),id)){
                 pending=l;

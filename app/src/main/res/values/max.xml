@@ -37,7 +37,7 @@
     <string name="mx_failed">Could not prepare a reply. Try again manually.</string>
     <string name="mx_bad">ChatGPT returned an invalid reply. Nothing was sent.</string>
     <string name="mx_wait">Drafting…</string>
-    <string name="mx_due">Sending automatically soon</string>
+    <string name="mx_due">Sending automatically in %1$d s</string>
     <string name="mx_review">Awaiting your review</string>
     <string name="mx_draft">Your reply</string>
     <string name="mx_invalid">Enter a reply up to 600 characters long.</string>

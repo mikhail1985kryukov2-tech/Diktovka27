@@ -37,6 +37,9 @@ public final class MaxListener extends NotificationListenerService implements Ma
         if(active!=null)active.snapshot();
         else if(on && allowed(c))requestRebind(new ComponentName(c,MaxListener.class));
     }
+    static void pauseForAccountChange(Context c){
+        if(new MaxRules(c).enabled())toggle(c,false);
+    }
     static void save(Context c,Rule rule){
         new MaxRules(c).save(rule);
         if(active!=null)active.inbox.ruleChanged(rule.id);
@@ -75,20 +78,24 @@ public final class MaxListener extends NotificationListenerService implements Ma
     @Override public boolean cooling(String id){return rules.cooling(id);}
     @Override public void later(long delay,Runnable task){timer.postDelayed(task,delay);}
     @Override public void generate(Ticket ticket){
-        worker.execute(()->{
+        // Let rapid message edits coalesce before sending any text to the model.
+        timer.postDelayed(()->{
+            if(inbox.generating(ticket))worker.execute(()->request(ticket));
+        },800);
+    }
+    private void request(Ticket ticket){
+        if(ticket.cancelled.get())return;
+        try{
+            String input=ticket.message.text;
+            String response=Account.process(getApplicationContext(),MaxAi.content(input),
+                MaxAi.instructions(ticket.rule.tone),ticket.cancelled);
             if(ticket.cancelled.get())return;
-            try{
-                String input=ticket.message.text;
-                String response=Account.process(getApplicationContext(),MaxAi.content(input),
-                    MaxAi.instructions(ticket.rule.tone),ticket.cancelled);
-                if(ticket.cancelled.get())return;
-                MaxAi draft=MaxAi.parse(input,response);
-                timer.post(()->inbox.generated(ticket,draft));
-            }catch(Exception e){
-                if(!ticket.cancelled.get())timer.post(()->inbox.failed(ticket,
-                    e instanceof IllegalArgumentException?t(R.string.mx_bad):Network.message(e)));
-            }
-        });
+            MaxAi draft=MaxAi.parse(input,response);
+            timer.post(()->inbox.generated(ticket,draft));
+        }catch(Exception e){
+            if(!ticket.cancelled.get())timer.post(()->inbox.failed(ticket,
+                e instanceof IllegalArgumentException?t(R.string.mx_bad):Network.message(e)));
+        }
     }
     @Override public boolean deliver(MaxInbox.Message expected,String reply){
         boolean sent=false;

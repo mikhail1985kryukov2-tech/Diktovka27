@@ -49,7 +49,7 @@ final class MaxAi {
     // Reject duplicate fields, nesting, loose JSON literals and trailing data on both Android and JVM.
     private static final String STRING="\"(?:[^\"\\\\\\x00-\\x1F]|\\\\(?:[\"\\\\/bfnrt]|u[0-9a-fA-F]{4}))*+\"";
     private static final String TEXT="\"reply\"\\s*:\\s*"+STRING, FLAG="\"review\"\\s*:\\s*(?:true|false)";
-    private static final Pattern PAIR=Pattern.compile("\\s*\\{\\s*(?:"+TEXT+"\\s*,\\s*"+FLAG+"|"+FLAG+"\\s*,\\s*"+TEXT+")\\s*}\\s*");
+    private static final Pattern PAIR=Pattern.compile("\\s*\\{\\s*(?:"+TEXT+"\\s*,\\s*"+FLAG+"|"+FLAG+"\\s*,\\s*"+TEXT+")\\s*\\}\\s*");
     static MaxAi parse(String incoming,String raw)throws Exception{
         if(raw==null || raw.length()>3000 || !PAIR.matcher(raw).matches())throw new IllegalArgumentException();
         JSONObject obj=new JSONObject(raw);

@@ -95,7 +95,7 @@ final class MaxInbox {
         for(Ticket t:pending.values())t.cancelled.set(true);
         pending.clear();seen.clear();port.changed();
     }
-    void invalidate(String id){
+    private void invalidate(String id){
         for(Ticket t:items())if(id.equals(t.message.id))dismiss(t);
     }
 
@@ -112,6 +112,8 @@ final class MaxInbox {
         if(!port.enabled())return;
         Ticket old=pending.get(m.key);
         if(old!=null && m.same(old.message))return;
+        if(old!=null && !m.id.isEmpty() && m.id.equals(old.message.id) &&
+                m.timestamp<old.message.timestamp)return;
         remove(m.key);
         if(!MaxAi.eligible(m.text) || !MaxAi.clean(m.name,100))return;
         if(!seen.add(m.fingerprint))return;
@@ -165,6 +167,9 @@ final class MaxInbox {
         Ticket retry=new Ticket(t.message,t.rule,t.created);
         retry.stage=Stage.ERROR;retry.error=error;
         pending.put(t.message.key,retry);port.changed();
+    }
+    boolean generating(Ticket t){
+        return current(t) && t.stage==Stage.THINKING && port.now()<t.due;
     }
     void generated(Ticket t,MaxAi result){
         if(!current(t) || t.stage!=Stage.THINKING)return;

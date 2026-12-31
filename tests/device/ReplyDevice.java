@@ -193,7 +193,22 @@ public final class ReplyDevice extends Instrumentation {
                 ok(edit!=null);edit.setText("Исправлено вручную");
             });
             click(text(R.string.mx_send));fixture.verifyResult();
-            Bundle status=new Bundle();status.putString("step","MAX_DEVICE_OK "+fixture.checks+" checks");
+            int total=fixture.checks;
+            fixture.close();
+            MaxDevice cancelled=new MaxDevice(ctx);
+            try{
+                main(()->{
+                    cancelled.startAutomatic();
+                    panel.body.removeAllViews();panel.drawLists(cancelled.inbox);
+                });
+                expect(text(R.string.mx_hold));click(text(R.string.mx_undo));
+                main(cancelled::verifyCancel);total+=cancelled.checks;
+            }finally{cancelled.close();}
+            MaxDevice automatic=new MaxDevice(ctx);
+            try{
+                automatic.startAutomatic();automatic.verifyAutomatic();total+=automatic.checks;
+            }finally{automatic.close();}
+            Bundle status=new Bundle();status.putString("step","MAX_DEVICE_OK "+total+" checks");
             sendStatus(1,status);
             main(panel::finish);waitForIdleSync();
         }finally{fixture.close();}

@@ -37,7 +37,7 @@
     <string name="mx_failed">Не удалось подготовить ответ. Повторите вручную.</string>
     <string name="mx_bad">ChatGPT вернул неподходящий ответ. Ничего не отправлено.</string>
     <string name="mx_wait">Готовлю черновик…</string>
-    <string name="mx_due">Скоро отправится автоматически</string>
+    <string name="mx_due">Автоотправка через %1$d с</string>
     <string name="mx_review">Ждёт вашей проверки</string>
     <string name="mx_draft">Ваш ответ</string>
     <string name="mx_invalid">Введите ответ до 600 знаков.</string>

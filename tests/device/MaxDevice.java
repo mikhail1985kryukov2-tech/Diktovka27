@@ -25,6 +25,9 @@ final class MaxDevice implements MaxInbox.Port {
         }
     };
     private final PendingIntent dest;
+    private long time=android.os.SystemClock.elapsedRealtime();
+    private Runnable countdown;
+    private boolean closed;
     MaxNotification sample;
     int requests,attempts,checks;
     MaxDevice(Context ctx){
@@ -34,15 +37,17 @@ final class MaxDevice implements MaxInbox.Port {
             PendingIntent.FLAG_MUTABLE | PendingIntent.FLAG_CANCEL_CURRENT);
     }
     void close(){
+        if(closed)return;
+        closed=true;
         if(sample!=null)rules.save(new Rule(sample.message.id,NAME,Mode.OFF,MaxAi.Tone.BRIEF));
         ctx.unregisterReceiver(receiver);dest.cancel();
     }
     private void ok(boolean v){if(!v)throw new AssertionError("Android MAX "+(checks+1));checks++;}
     public boolean enabled(){return true;}
-    public long now(){return 1;}
+    public long now(){return time;}
     public Rule rule(Message m){return rules.find(m);}
     public boolean cooling(String id){return false;}
-    public void later(long delay,Runnable task){}
+    public void later(long delay,Runnable task){if(delay==GRACE)countdown=task;}
     public void generate(Ticket t){
         requests++;
         try{inbox.generated(t,MaxAi.parse(t.message.text,"{\"reply\":\"Черновик ИИ\",\"review\":false}"));}
@@ -54,7 +59,7 @@ final class MaxDevice implements MaxInbox.Port {
     public void changed(){}
 
     private StatusBarNotification notification(int test){
-        Person me=new Person.Builder().setName("Я").setKey("self").build();
+        Person me=new Person.Builder().setName("Я").setKey(test==14?"other-account":"self").build();
         Person contact=new Person.Builder().setName(NAME).setKey(test==4?"self":test==5?null:"other")
             .setBot(test==6).build();
         Notification.MessagingStyle chat=new Notification.MessagingStyle(me)
@@ -91,7 +96,11 @@ final class MaxDevice implements MaxInbox.Port {
             else ok(n==null);
         }
         ok(!sample.deliver(ctx,new Message(m.key,m.id,NAME,"Другое",3,true),"unexpected"));
+        Message distinct=MaxNotification.decode(notification(14)).message;
+        ok(!m.id.equals(distinct.id) && !sample.deliver(ctx,distinct,"wrong account"));
         ok(!rules.enabled() && rules.find(m).mode==Mode.OFF);
+        rules.enable(true);ok(rules.enabled());
+        MaxListener.pauseForAccountChange(ctx);ok(!rules.enabled());
         inbox.receive(m,true);
         ok(requests==0 && attempts==0 && result.get()==null);
     }
@@ -100,12 +109,32 @@ final class MaxDevice implements MaxInbox.Port {
         ok(rules.find(sample.message).tone==MaxAi.Tone.FRIENDLY);
         inbox.ruleChanged(sample.message.id);
     }
+    void startAutomatic(){
+        sample=MaxNotification.decode(notification(0));
+        rules.save(new Rule(sample.message.id,NAME,Mode.AUTO,MaxAi.Tone.BRIEF));
+        time=android.os.SystemClock.elapsedRealtime();
+        inbox.receive(sample.message,true);
+        ok(inbox.items().size()==1 && inbox.items().get(0).stage==Stage.COUNTDOWN);
+        ok(attempts==0 && countdown!=null && result.get()==null);
+    }
+    void verifyCancel(){
+        time+=GRACE;countdown.run();
+        ok(attempts==0 && inbox.items().isEmpty() && result.get()==null);
+    }
+    void verifyAutomatic() throws Exception {
+        time+=GRACE;countdown.run();countdown.run();
+        ok(sent.await(6,TimeUnit.SECONDS));
+        ok(attempts==1 && "Черновик ИИ".equals(result.get()) && inbox.items().isEmpty());
+    }
     void verifyResult()throws Exception{
         ok(sent.await(6,TimeUnit.SECONDS));
         ok("Исправлено вручную".equals(result.get()));
         ok(attempts==1 && requests==1 && inbox.items().isEmpty());
         rules.delivered(sample.message);
         ok(rules.handled(sample.message) && rules.cooling(sample.message.id));
+        ok(rules.find(MaxNotification.decode(notification(14)).message).mode==Mode.OFF);
+        rules.save(new Rule(sample.message.id,NAME,Mode.OFF,MaxAi.Tone.BRIEF));
+        ok(!rules.handled(sample.message) && !rules.cooling(sample.message.id) && rules.saved().isEmpty());
         dest.cancel();
         ok(!sample.deliver(ctx,sample.message,"stale"));
     }

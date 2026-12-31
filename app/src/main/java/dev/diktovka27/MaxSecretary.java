@@ -135,7 +135,8 @@ public final class MaxSecretary extends Page {
         if(item.stage==Stage.ERROR)desc(panel,item.error.isEmpty()?t(R.string.mx_failed):item.error);
         if(item.stage==Stage.COUNTDOWN || item.stage==Stage.REVIEW){
             boolean automatic=item.stage==Stage.COUNTDOWN;
-            label(panel,t(automatic?R.string.mx_due:R.string.mx_review),15,TEAL,true,12);
+            TextView status=label(panel,t(R.string.mx_review),15,TEAL,true,12);
+            if(automatic)countdown(status,item);
             label(panel,item.reply,17,NAVY,false,8);
             button(panel,t(automatic?R.string.mx_hold:R.string.mx_edit),Glass.BLUE,WHITE,()->{
                 inbox.hold(item);
@@ -153,6 +154,14 @@ public final class MaxSecretary extends Page {
             button(panel,t(R.string.mx_once),Glass.NIGHT,WHITE,()->inbox.requestReview(item));
     }
 
+    private void countdown(TextView label,Ticket ticket){
+        if(ticket.stage!=Stage.COUNTDOWN || ticket.cancelled.get())return;
+        long ms=ticket.due-android.os.SystemClock.elapsedRealtime();
+        label.setText(getString(R.string.mx_due,Math.max(0,(ms+999)/1000)));
+        if(ms>0)label.postDelayed(()->{
+            if(label.isAttachedToWindow())countdown(label,ticket);
+        },Math.min(ms,1000));
+    }
     private RadioGroup group(LinearLayout panel,String[] options,int chosen){
         RadioGroup group=new RadioGroup(this);
         for(int i=0;i<options.length;i++){
@@ -180,6 +189,9 @@ public final class MaxSecretary extends Page {
         dialog.show();dialog.getButton(AlertDialog.BUTTON_POSITIVE).setFilterTouchesWhenObscured(true);
     }
     private void configure(Rule rule,boolean canAuto){
+        MaxListener listener=MaxListener.instance();
+        if(listener!=null)for(Ticket ticket:listener.inbox.items())
+            if(rule.matches(ticket.message))listener.inbox.hold(ticket);
         LinearLayout panel=column();
         RadioGroup modes=group(panel,new String[]{mode(Mode.OFF),mode(Mode.APPROVE),mode(Mode.AUTO)},rule.mode.ordinal());
         modes.getChildAt(2).setEnabled(canAuto);

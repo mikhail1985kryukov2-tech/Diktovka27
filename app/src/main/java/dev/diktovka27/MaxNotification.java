@@ -63,7 +63,7 @@ final class MaxNotification {
 
         String name=value(b.getCharSequence(EXTRA_TITLE));
         String text=value(b.getCharSequence(EXTRA_TEXT));
-        String shortcut=value(n.getShortcutId()),senderId="";
+        String shortcut=value(n.getShortcutId()),senderId="",ownerId="";
         long timestamp=n.when>0?n.when:sbn.getPostTime();
         boolean incoming=false;
         if(b.containsKey(EXTRA_MESSAGES)){
@@ -76,7 +76,8 @@ final class MaxNotification {
             name=value(sender.getName());
             senderId=personId(sender);
             Person self=b.getParcelable(EXTRA_MESSAGING_PERSON,Person.class);
-            if(!senderId.isEmpty() && senderId.equals(personId(self)))return null;
+            ownerId=personId(self);
+            if(!senderId.isEmpty() && senderId.equals(ownerId))return null;
             for(MessagingStyle.Message part:messages){
                 Person author=part.getSenderPerson();
                 if(author!=null && (!value(author.getName()).equals(name) ||
@@ -90,7 +91,7 @@ final class MaxNotification {
            !MaxAi.eligible(text) || timestamp<=0)return null;
         if(shortcut.equalsIgnoreCase(name))shortcut="";
         String id=shortcut.isEmpty() && senderId.isEmpty()?"":MaxInbox.digest(
-            Integer.toString(sbn.getUid()),shortcut,senderId,name);
+            Integer.toString(sbn.getUid()),ownerId,shortcut,senderId,name);
         MaxInbox.Message message=new MaxInbox.Message(sbn.getKey(),id,name,text,timestamp,incoming);
         return new MaxNotification(message,reply.actionIntent,input);
     }
