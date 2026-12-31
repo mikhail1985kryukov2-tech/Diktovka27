@@ -2,9 +2,9 @@
 
 Голосовой ввод, перевод и умные ответы на Android 13 и новее. Русская речь распознаётся на устройстве без подключения к интернету. Кнопка микрофона появляется над установленной клавиатурой, а текст вставляется в активное поле ввода.
 
-**В этой ветке готовится 1.5.1 с ручными ответами.** Автоответчик MAX удалён из исходников. Версия 1.5.1 пока не опубликована; ссылки ниже ведут на стабильную 1.5, в которой автоответчик ещё есть. Чтобы изменения появились на телефоне, потребуется установить новую сборку.
+**В версии 1.5.1 остался ручной «Умный ответ».** Выделите сообщение, выберите вариант и вставьте его в чат. Отправку подтверждаете в самом мессенджере. Автоответчик MAX и доступ к уведомлениям удалены.
 
-[Стабильная 1.5: обновление для ARM64](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5/Diktovka27-1.5-arm64-v8a-update.apk) · [Полный APK для ARM64](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5/Diktovka27-1.5-arm64-v8a.apk) · [Все сборки и контрольные суммы](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/latest) · [Конфиденциальность](#конфиденциальность) · [Сборка](#сборка)
+[Обновить до 1.5.1 для ARM64](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/Diktovka27-1.5.1-arm64-v8a-update.apk) · [Полный APK для ARM64](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/Diktovka27-1.5.1-arm64-v8a.apk) · [Все сборки и контрольные суммы](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/latest) · [Конфиденциальность](#конфиденциальность) · [Сборка](#сборка)
 
 ## Режимы работы
 
@@ -21,9 +21,9 @@
   <img src="docs/conversation.png" width="31%" alt="Разговор на русском и китайском языках">
 </p>
 
-## Установка опубликованной версии 1.5
+## Установка 1.5.1
 
-Если в версии 1.1, 1.2, 1.3 или 1.4 уже работает диктовка, установите APK с окончанием `-update.apk` поверх неё. В нём нет второй копии большой речевой модели. Приложение использует файлы, которые уже распакованы на телефоне. **Сохраните приложение и его данные.**
+Если у вас работает диктовка в версии 1.1–1.5, установите APK с окончанием `-update.apk` поверх неё. В нём нет второй копии большой речевой модели. Приложение использует файлы, которые уже распакованы на телефоне. **Сохраните приложение и его данные.**
 
 Для первой установки, перехода с 1.0, после очистки данных или при сообщении «Нужна полная сборка» выберите полный APK. Его можно поставить поверх компактной сборки той же версии.
 
@@ -96,17 +96,17 @@
 
 ## Установка и совместимость
 
-Ниже приведены APK опубликованной версии **1.5**. Сборка **1.5.1** с удалённым автоответчиком пока готовится.
+Выберите версию **1.5.1** для своего процессора. [Контрольные суммы SHA-256](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/SHA256SUMS.txt) доступны для всех десяти APK.
 
 | Полный APK | Компактное обновление | Для каких устройств |
 | --- | --- | --- |
-| [arm64-v8a](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5/Diktovka27-1.5-arm64-v8a.apk) | [Обновить arm64-v8a](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5/Diktovka27-1.5-arm64-v8a-update.apk) | Современные смартфоны |
-| [armeabi-v7a](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5/Diktovka27-1.5-armeabi-v7a.apk) | [Обновить armeabi-v7a](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5/Diktovka27-1.5-armeabi-v7a-update.apk) | 32-разрядные системы ARM |
-| [x86_64](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5/Diktovka27-1.5-x86_64.apk) | [Обновить x86_64](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5/Diktovka27-1.5-x86_64-update.apk) | 64-разрядные системы x86 и эмуляторы |
-| [x86](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5/Diktovka27-1.5-x86.apk) | [Обновить x86](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5/Diktovka27-1.5-x86-update.apk) | 32-разрядные системы x86 |
-| [universal](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5/Diktovka27-1.5-universal.apk) | [Обновить universal](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5/Diktovka27-1.5-universal-update.apk) | Все четыре архитектуры в одном файле |
+| [arm64-v8a](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/Diktovka27-1.5.1-arm64-v8a.apk) | [Обновить arm64-v8a](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/Diktovka27-1.5.1-arm64-v8a-update.apk) | Современные смартфоны |
+| [armeabi-v7a](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/Diktovka27-1.5.1-armeabi-v7a.apk) | [Обновить armeabi-v7a](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/Diktovka27-1.5.1-armeabi-v7a-update.apk) | 32-разрядные системы ARM |
+| [x86_64](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/Diktovka27-1.5.1-x86_64.apk) | [Обновить x86_64](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/Diktovka27-1.5.1-x86_64-update.apk) | 64-разрядные системы x86 и эмуляторы |
+| [x86](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/Diktovka27-1.5.1-x86.apk) | [Обновить x86](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/Diktovka27-1.5.1-x86-update.apk) | 32-разрядные системы x86 |
+| [universal](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/Diktovka27-1.5.1-universal.apk) | [Обновить universal](https://github.com/mikhail1985kryukov2-tech/Diktovka27/releases/download/v1.5.1/Diktovka27-1.5.1-universal-update.apk) | Все четыре архитектуры в одном файле |
 
-Пакет `dev.diktovka27`. В каждый полный APK включена модель русской речи. У версий 1.0–1.5 один сертификат подписи с отпечатком SHA-256
+Пакет `dev.diktovka27`. В каждый полный APK включена модель русской речи. У версий 1.0–1.5.1 один сертификат подписи с отпечатком SHA-256
 
 ```text
 9b8c7647a7f7c9e1520168614797cb3cc7d0b46d66ed034e73049a69da9aea94
@@ -146,7 +146,7 @@ MODEL=both ABI=all bash build-local.sh
 
 «Диктовка 27» — независимый проект на основе модулей распознавания из [«Говоруна 2» для Android 2.3.2](https://github.com/amidexe/govorun-lite/releases/tag/v2.3.2), автор Дмитрий Киселёв (Dmitrii Kiselev, amidexe). Проект не связан с Яндексом или OpenAI. Код распространяется по [лицензии MIT](LICENSE). Условия использования GigaAM v4, Silero VAD, ONNX Runtime, Kotlin и других компонентов приведены в [уведомлениях о лицензиях](app/src/main/assets/licenses).
 
-## Изменения в 1.5.1 — в разработке
+## Изменения в 1.5.1
 
 - Удалён ИИ-секретарь MAX: его экран, фоновая обработка уведомлений, правила контактов и автоотправка.
 - Сохранён ручной [«Умный ответ»](#умный-ответ): выделение или передача текста, пять вариантов, редактирование и подтверждаемая вставка в чат.
@@ -154,7 +154,7 @@ MODEL=both ABI=all bash build-local.sh
 
 ## История версии 1.5
 
-В опубликованной 1.5 появился ИИ-секретарь MAX с обработкой уведомлений, черновиками на проверку и автоматической отправкой. В готовящейся **1.5.1 этот модуль удалён**. Пользуйтесь ручным «Умным ответом»; инструкции текущей ветки описывают именно его.
+В версии 1.5 появился ИИ-секретарь MAX с обработкой уведомлений и автоматической отправкой. В версии 1.5.1 этот модуль удалён.
 
 ## Изменения в 1.4
 
@@ -177,9 +177,9 @@ MODEL=both ABI=all bash build-local.sh
 ```bash
 PREVIEW=1 ABI=arm64-v8a MODEL=full bash build-local.sh
 ```
-Пакет `dev.diktovka27.preview` устанавливается отдельно и подписывается локальным тестовым ключом. Не заменяйте им стабильный APK. Официальные APK 1.5 подписаны прежним ключом. Тестовые сборки с отдельным именем пакета не предназначены для обновления стабильной версии.
+Пакет `dev.diktovka27.preview` устанавливается отдельно и подписывается локальным тестовым ключом. Не заменяйте им стабильный APK. Официальные APK 1.5.1 подписаны прежним ключом. Тестовые сборки с отдельным именем пакета не предназначены для обновления стабильной версии.
 
-Текущий набор проверок охватывает протокол, распознавание тишины, настройки, языки интерфейса и ручные ответы. Проверка интерфейса использует эмулятор Android 16 и тестовые ответы. Она проверяет передачу текста, выбор варианта и вставку по подтверждению без команды отправки. Внешние мессенджеры, работа на физическом vivo и ответы конкретного аккаунта требуют проверки на устройстве. Результаты старой версии 1.5 не являются результатами проверки 1.5.1.
+Текущий набор проверок охватывает протокол, распознавание тишины, настройки, языки интерфейса и ручные ответы. Проверка интерфейса использует эмулятор Android 16 и тестовые ответы. Она проверяет передачу текста, выбор варианта и вставку по подтверждению без команды отправки. Внешние мессенджеры, работа на физическом vivo и ответы конкретного аккаунта требуют проверки на устройстве.
 
 ### Архивная проверка обновления 1.4 → 1.5
 
