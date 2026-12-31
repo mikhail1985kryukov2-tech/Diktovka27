@@ -64,7 +64,7 @@ a shell settings put system screen_off_timeout 1800000
 a shell input keyevent KEYCODE_WAKEUP
 a shell wm dismiss-keyguard
 a shell input keyevent 82
-a install -r -g build/Diktovka27-1.4-x86_64-preview.apk
+a install --no-incremental -r -g build/Diktovka27-1.4-x86_64-preview.apk
 home=dev.diktovka27.preview/dev.diktovka27.Home
 a shell am start -W -n "$home"
 dump(){
@@ -72,9 +72,35 @@ dump(){
     a shell uiautomator dump /sdcard/smoke.xml >/dev/null &&
     a pull /sdcard/smoke.xml build/ui.xml >/dev/null
 }
+# A slow AOSP cold boot can leave a launcher or System UI "Wait" prompt above Home.
+# Match both the XML and focused package. Never dismiss a failure in the app under test.
+wait_for_system_ui(){
+  local pos x y
+  pos=$(python3 - <<'PY'
+import re, xml.etree.ElementTree as ET
+nodes=list(ET.parse("build/ui.xml").iter("node"))
+if any(n.get("package")=="android" and n.get("text") in
+       ("Quickstep isn't responding", "System UI isn't responding") for n in nodes):
+    for n in nodes:
+        if n.get("package")=="android" and n.get("text")=="Wait" and n.get("enabled")=="true":
+            x,y,X,Y=map(int,re.findall(r"\d+",n.attrib["bounds"]))
+            print((x+X)//2,(y+Y)//2)
+            break
+PY
+  ) || return 1
+  [[ -n "$pos" ]] || return 1
+  a shell dumpsys window | grep -E 'mCurrentFocus=.*Application Not Responding: com\.android\.(launcher3|systemui)\}' || return 1
+  read -r x y <<<"$pos"
+  echo "Waiting for AOSP launcher or System UI after cold boot"
+  a shell input tap "$x" "$y"
+}
 ready=0
+boot_prompts=0
 for attempt in $(seq 1 18); do
-  if dump && grep -q 'Готово к работе' build/ui.xml; then ready=1;break;fi
+  if dump; then
+    if grep -q 'Готово к работе' build/ui.xml; then ready=1;break;fi
+    if ((boot_prompts<3)) && wait_for_system_ui; then boot_prompts=$((boot_prompts+1));fi
+  fi
   if [[ "$attempt" == 3 || "$attempt" == 12 ]]; then
     a shell dumpsys window | grep -E 'mCurrentFocus=|mFocusedApp=' || true
     if [[ -s build/ui.xml ]]; then
