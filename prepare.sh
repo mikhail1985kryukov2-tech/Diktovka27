@@ -6,7 +6,14 @@ mkdir -p deps
 cd deps
 fetch() {
   if [[ ! -s "$1" ]]; then
-    curl -fsSL --retry 2 --proto '=https' --proto-redir '=https' "$3" -o "$1.part"
+    local url="$3" central="https://repo.maven.apache.org/maven2/"
+    if ! curl -fsSL --retry 2 --proto '=https' --proto-redir '=https' "$url" -o "$1.part"; then
+      # Shared CI runners sometimes hit Maven Central HTTP 429. Keep the same pinned digest.
+      [[ "$url" == "$central"* ]] || return 1
+      echo "Using the Google mirror of Maven Central for $1"
+      curl -fsSL --retry 2 --proto '=https' --proto-redir '=https' \
+        "https://maven-central.storage-download.googleapis.com/maven2/${url#"$central"}" -o "$1.part"
+    fi
     mv "$1.part" "$1"
   fi
   python3 - "$1" "$2" <<'PY'
