@@ -17,17 +17,18 @@ public final class ReplyDevice extends Instrumentation {
     private final AtomicInteger calls=new AtomicInteger();
     private volatile String request;
     private static final String MOCK="{\"business\":\"On site?\",\"friendly\":\"Hi there!\",\"brief\":\"When?\",\"humor\":\"Ready?\",\"personal\":\"Call first.\"}";
-    private boolean overlay;
+    private boolean overlay,listener;
     @Override public void onCreate(Bundle b){
         super.onCreate(b);
         overlay=b!=null && "overlay".equals(b.getString("mode"));
+        listener=b!=null && "listener".equals(b.getString("mode"));
         start();
     }
     @Override public void onStart(){
         Bundle out=new Bundle();
         try{
-            if(overlay)verifyOverlay();else verify();
-            out.putString("result",(overlay?"OVERLAY_OK ":"REPLIES_OK ")+checks+" checks");
+            if(overlay)verifyOverlay();else if(listener)verifyListener();else {verify();verifyMax();}
+            out.putString("result",(overlay?"OVERLAY_OK ":listener?"MAX_LISTENER_OK ":"REPLIES_OK ")+checks+" checks");
             finish(Activity.RESULT_OK,out);
         }catch(Throwable failure){
             out.putString("failure",android.util.Log.getStackTraceString(failure));
@@ -72,6 +73,19 @@ public final class ReplyDevice extends Instrumentation {
     private void click(String name){
         expect(name);
         main(()->{View v=lookup(name);ok(v!=null && v.isEnabled() && v.performClick());});
+        waitForIdleSync();
+    }
+    private void chooseRadio(int stringId){
+        String name=text(stringId);
+        expect(name);
+        main(()->{
+            View option=lookup(name);
+            ok(option instanceof RadioButton && option.isEnabled() && option.isClickable());
+            // A radio can change selection without a separate OnClickListener.
+            option.performClick();
+            RadioGroup group=(RadioGroup)option.getParent();
+            ok(((RadioButton)option).isChecked() && group.getCheckedRadioButtonId()==option.getId());
+        });
         waitForIdleSync();
     }
     private String text(int id){return Ui.t(id);}
@@ -159,6 +173,97 @@ public final class ReplyDevice extends Instrumentation {
         tapOverlay(ui,insert);
         await("One insertion, no send",()->chatHas(ui,"Test draft On site?") && overlayPosition(text(R.string.smart_reply))!=null);
         ok(overlayPosition(insert)==null);
+    }
+    private void verifyListener()throws Exception{
+        Context ctx=getTargetContext();
+        ok("dev.diktovka27.preview".equals(ctx.getPackageName()));
+        ok(MaxListener.allowed(ctx) && !new MaxRules(ctx).enabled());
+        Intent open=new Intent(ctx,MaxSecretary.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK|Intent.FLAG_ACTIVITY_MULTIPLE_TASK);
+        MaxSecretary panel=(MaxSecretary)startActivitySync(open);
+        waitForIdleSync();
+        MaxDevice fixture=new MaxDevice(ctx);
+        try{
+            click(text(R.string.mx_start));expect(text(R.string.mx_consent));
+            ok(!fixture.rules.enabled());
+            main(()->{
+                for(View root:WindowInspector.getGlobalWindowViews()){
+                    View yes=root.findViewById(android.R.id.button1);
+                    if(yes!=null && yes.isShown()){ok(yes.performClick());return;}
+                }
+                throw new AssertionError("Missing opt-in button");
+            });
+            waitForIdleSync();expect(text(R.string.mx_on));
+            main(()->ok(MaxListener.instance()!=null && MaxListener.instance().enabled()));
+            fixture.postLocal();
+            await("System delivered local notification",()->{
+                AtomicBoolean ready=new AtomicBoolean();
+                main(()->ready.set(fixture.findLocal(MaxListener.instance())));
+                return ready.get();
+            });
+            main(()->ok(MaxListener.instance().inbox.items().isEmpty()));
+            fixture.replyLocal();
+            click(text(R.string.mx_stop));expect(text(R.string.mx_off));
+            ok(!fixture.rules.enabled());
+            checks+=fixture.checks;
+        }finally{
+            main(()->{MaxListener.toggle(ctx,false);panel.finish();});
+            fixture.removeLocal();fixture.close();
+        }
+    }
+    private void verifyMax()throws Exception{
+        Context ctx=getTargetContext();
+        MaxDevice fixture=new MaxDevice(ctx);
+        try{
+            fixture.verify();
+            Intent open=new Intent(ctx,MaxSecretary.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK|Intent.FLAG_ACTIVITY_MULTIPLE_TASK);
+            MaxSecretary panel=(MaxSecretary)startActivitySync(open);
+            waitForIdleSync();
+            expect(text(R.string.mx_title));expect(text(R.string.mx_off));
+            main(()->panel.drawLists(fixture.inbox));
+            expect("Привет");
+            main(()->{
+                View action=lookup(text(R.string.mx_configure));ok(action!=null);
+                ok(((View)action.getParent()).performClick());
+            });
+            chooseRadio(R.string.mx_confirm);
+            chooseRadio(R.string.friendly);
+            click(text(R.string.mx_save));
+            waitForIdleSync();
+            main(()->{fixture.refreshTicket();panel.drawLists(fixture.inbox);});
+            click(text(R.string.mx_once));
+            main(()->panel.drawLists(fixture.inbox));
+            expect("Черновик ИИ");
+            ok(fixture.attempts==0 && fixture.result.get()==null);
+            click(text(R.string.mx_edit));
+            expect(text(R.string.mx_send));
+            main(()->{
+                EditText edit=null;
+                for(View root:WindowInspector.getGlobalWindowViews()){
+                    View match=find(root,"Черновик ИИ");
+                    if(match instanceof EditText)edit=(EditText)match;
+                }
+                ok(edit!=null);edit.setText("Исправлено вручную");
+            });
+            click(text(R.string.mx_send));fixture.verifyResult();
+            int total=fixture.checks;
+            fixture.close();
+            MaxDevice cancelled=new MaxDevice(ctx);
+            try{
+                main(()->{
+                    cancelled.startAutomatic();
+                    panel.body.removeAllViews();panel.drawLists(cancelled.inbox);
+                });
+                expect(text(R.string.mx_hold));click(text(R.string.mx_undo));
+                main(cancelled::verifyCancel);total+=cancelled.checks;
+            }finally{cancelled.close();}
+            MaxDevice automatic=new MaxDevice(ctx);
+            try{
+                automatic.startAutomatic();automatic.verifyAutomatic();total+=automatic.checks;
+            }finally{automatic.close();}
+            Bundle status=new Bundle();status.putString("step","MAX_DEVICE_OK "+total+" checks");
+            sendStatus(1,status);
+            main(panel::finish);waitForIdleSync();
+        }finally{fixture.close();}
     }
     private void verify()throws Exception{
         Intent shared=intent(Intent.ACTION_SEND).putExtra(Intent.EXTRA_TEXT,"one");

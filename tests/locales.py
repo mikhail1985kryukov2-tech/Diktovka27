@@ -37,3 +37,17 @@ ru=reply_strings('values-ru')
 en=reply_strings('values')
 assert ru.keys()==en.keys() and ru['smart_reply']=='Умный ответ' and en['smart_reply']=='Smart reply'
 print(f'{len(ru)} smart reply strings in Russian and English fallback')
+
+def max_strings(folder):
+    nodes=ET.parse(res / folder / 'max.xml').findall('string')
+    result={n.attrib['name']:(n.text or '').strip() for n in nodes}
+    assert len(result)==len(nodes) and all(result.values())
+    assert all(key.startswith('mx_') for key in result)
+    assert not result.keys() & (default.keys() | en.keys())
+    assert len({result['mx_'+k] for k in ('none','auto','confirm')})==3
+    return result
+
+mx=max_strings('values-ru')
+assert mx.keys()==max_strings('values').keys()
+assert mx['mx_title']=='ИИ-секретарь MAX'
+print(f'{len(mx)} MAX strings in Russian and English fallback')

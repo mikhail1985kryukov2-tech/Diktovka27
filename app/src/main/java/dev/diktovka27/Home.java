@@ -229,6 +229,7 @@ public final class Home extends Page {
                 ()->startActivity(new Intent(this,SmartReply.class)));
             smart.setCompoundDrawablesRelative(glyph(R.drawable.smart_reply,24,WHITE),null,null,null);
             smart.setCompoundDrawablePadding(dp(6));
+            maxEntry(statusCard);
             if(!init){
                 LinearLayout a=card(Glass.FROST);
                 if(preparing){
@@ -350,6 +351,11 @@ public final class Home extends Page {
         });
         filter.run();dialog.show();
     }
+    private void maxEntry(LinearLayout panel){
+        boolean enabled=new MaxRules(this).enabled();
+        int status=enabled && MaxListener.instance()!=null?R.string.mx_on:enabled?R.string.mx_paused:R.string.mx_off;
+        action(panel,t(R.string.mx_title),t(status),()->startActivity(new Intent(this,MaxSecretary.class)));
+    }
     private void preferences(JSONObject user,boolean signed){
         LinearLayout voice=card(Glass.ICE);h(voice,t(R.string.dictation));
         action(voice,t(R.string.vocabulary),Ui.words()[Options.words(prefs.getInt("words",0))],
@@ -369,6 +375,7 @@ public final class Home extends Page {
         reply.setOnCheckedChangeListener((v,on)->prefs.edit().putBoolean("replyButton",on).apply());
         replies.addView(reply,box(6));
         if(!signed)desc(replies,t(R.string.reply_notice));
+        line(replies);maxEntry(replies);
         LinearLayout app=card(Glass.ICE);h(app,t(R.string.appearance));
         action(app,t(R.string.app_language),Ui.nativeName(Ui.locale()),this::chooseLanguage);
         line(app);
@@ -392,7 +399,7 @@ public final class Home extends Page {
             if(vault!=null&&vault.users.length()>0){line(account);action(account,t(R.string.accounts),"",this::accounts);}
         }
         LinearLayout privateData=card(Glass.ICE);h(privateData,t(R.string.privacy));
-        desc(privateData,t(R.string.voice_mode_note));desc(privateData,t(R.string.reply_privacy));
+        desc(privateData,t(R.string.voice_mode_note));desc(privateData,t(R.string.reply_privacy));desc(privateData,t(R.string.mx_privacy));
         action(privateData,t(R.string.about),"",this::about);
         LinearLayout details=card(Glass.ICE);h(details,t(R.string.service));
         action(details,t(R.string.voice_input),serviceStatusText(serviceState()),this::accessibility);line(details);
@@ -519,6 +526,8 @@ public final class Home extends Page {
             if(!p.has("access_token")){signIn(id);return;}
             new AlertDialog.Builder(this).setTitle(p.optString("email")).setItems(new String[]{t(R.string.select_account),t(R.string.login_again),t(R.string.sign_out)},(dialog,j)->{
                 if(j==1){signIn(id);return;}
+                boolean currentUser=id.equals(vault.current());
+                if((j==2 && currentUser) || (j==0 && !currentUser))MaxListener.pauseForAccountChange(this);
                 if(j==2)task(t(R.string.signing_out),()->Account.logout(getApplicationContext(),id)?t(R.string.signed_out):t(R.string.signed_out_local),false);
                 else task(t(R.string.connecting),()->{if(!Vault.signed(p))throw httpError(403);Account.choose(getApplicationContext(),id);return "";},false);
             }).show();
@@ -526,6 +535,7 @@ public final class Home extends Page {
     }
     private void signIn(String id){signIn(id,false);}
     private void signIn(String id,boolean switchMode){
+        if(vault!=null && Vault.signed(vault.selected()))MaxListener.pauseForAccountChange(this);
         task(t(R.string.signing_in),()->{
             try(Login l=Account.begin(getApplicationContext(),id)){
                 pending=l;
