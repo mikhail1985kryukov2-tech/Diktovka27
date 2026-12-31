@@ -41,7 +41,11 @@ INI
 "$adb" start-server
 "$emu" -avd DiktovkaSmoke -no-window -no-audio -no-snapshot -no-boot-anim -no-metrics -gpu swiftshader_indirect -port 5560 >build/emulator.log 2>&1 &
 pid=$!
+listener=""
 cleanup(){
+  if [[ -n "${listener:-}" ]]; then
+    a shell cmd notification disallow_listener "$listener" >/dev/null 2>&1 || true
+  fi
   kill "$pid" 2>/dev/null || true
   wait "$pid" 2>/dev/null || true
   if [[ "$ANDROID_AVD_HOME" == "$PWD/build/upgrade-avd."?????? ]]; then rm -rf -- "$ANDROID_AVD_HOME"; fi
@@ -121,6 +125,15 @@ a install -r build/device-tests/tests.apk
 a shell am instrument -w dev.diktovka27.preview.tests/dev.diktovka27.ReplyDevice | tee build/replies-instrumentation.log
 grep -q 'REPLIES_OK' build/replies-instrumentation.log
 grep -q 'MAX_DEVICE_OK' build/replies-instrumentation.log
+
+# Exercise the real Android binding only on this disposable AVD and preview package.
+a emu avd name | tr -d '\r' | grep -Fx 'DiktovkaSmoke'
+listener=dev.diktovka27.preview/dev.diktovka27.MaxListener
+a shell cmd notification allow_listener "$listener"
+a shell am instrument -w -e mode listener dev.diktovka27.preview.tests/dev.diktovka27.ReplyDevice | tee build/listener-instrumentation.log
+a shell cmd notification disallow_listener "$listener"
+unset listener
+grep -q 'MAX_LISTENER_OK' build/listener-instrumentation.log
 a logcat -d -s AndroidRuntime >build/android-runtime.log
 if grep -q 'FATAL EXCEPTION' build/android-runtime.log; then cat build/android-runtime.log;exit 1;fi
 

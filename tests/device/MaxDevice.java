@@ -81,6 +81,32 @@ final class MaxDevice implements MaxInbox.Port {
         return new StatusBarNotification(pkg,pkg,11,"test",android.os.Process.myUid()+(test==13?1:0),
             android.os.Process.myPid(),0,b.build(),android.os.Process.myUserHandle(),2);
     }
+    void postLocal(){
+        NotificationManager nm=ctx.getSystemService(NotificationManager.class);
+        nm.createNotificationChannel(new NotificationChannel("max-fixture","Local test",NotificationManager.IMPORTANCE_LOW));
+        nm.notify("test",11,notification(0).getNotification());
+    }
+    boolean findLocal(MaxListener listener){
+        if(listener==null)return false;
+        StatusBarNotification[] all=listener.getActiveNotifications();
+        if(all==null)return false;
+        for(StatusBarNotification item:all){
+            if(!ctx.getPackageName().equals(item.getPackageName()) || item.getId()!=11 || !"test".equals(item.getTag()))continue;
+            ok(MaxNotification.read(item)==null);
+            sample=MaxNotification.decode(item);
+            ok(sample!=null && sample.message.canAuto && NAME.equals(sample.message.name));
+            return true;
+        }
+        return false;
+    }
+    void replyLocal()throws Exception{
+        ok(sample.deliver(ctx,sample.message,"Локальная проверка"));
+        ok(sent.await(6,TimeUnit.SECONDS) && "Локальная проверка".equals(result.get()));
+    }
+    void removeLocal(){
+        NotificationManager nm=ctx.getSystemService(NotificationManager.class);
+        nm.cancel("test",11);nm.deleteNotificationChannel("max-fixture");
+    }
     void verify(){
         ok(ctx.getPackageName().endsWith(".preview"));
         StatusBarNotification local=notification(0);

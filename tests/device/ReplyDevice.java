@@ -17,17 +17,18 @@ public final class ReplyDevice extends Instrumentation {
     private final AtomicInteger calls=new AtomicInteger();
     private volatile String request;
     private static final String MOCK="{\"business\":\"On site?\",\"friendly\":\"Hi there!\",\"brief\":\"When?\",\"humor\":\"Ready?\",\"personal\":\"Call first.\"}";
-    private boolean overlay;
+    private boolean overlay,listener;
     @Override public void onCreate(Bundle b){
         super.onCreate(b);
         overlay=b!=null && "overlay".equals(b.getString("mode"));
+        listener=b!=null && "listener".equals(b.getString("mode"));
         start();
     }
     @Override public void onStart(){
         Bundle out=new Bundle();
         try{
-            if(overlay)verifyOverlay();else {verify();verifyMax();}
-            out.putString("result",(overlay?"OVERLAY_OK ":"REPLIES_OK ")+checks+" checks");
+            if(overlay)verifyOverlay();else if(listener)verifyListener();else {verify();verifyMax();}
+            out.putString("result",(overlay?"OVERLAY_OK ":listener?"MAX_LISTENER_OK ":"REPLIES_OK ")+checks+" checks");
             finish(Activity.RESULT_OK,out);
         }catch(Throwable failure){
             out.putString("failure",android.util.Log.getStackTraceString(failure));
@@ -159,6 +160,42 @@ public final class ReplyDevice extends Instrumentation {
         tapOverlay(ui,insert);
         await("One insertion, no send",()->chatHas(ui,"Test draft On site?") && overlayPosition(text(R.string.smart_reply))!=null);
         ok(overlayPosition(insert)==null);
+    }
+    private void verifyListener()throws Exception{
+        Context ctx=getTargetContext();
+        ok("dev.diktovka27.preview".equals(ctx.getPackageName()));
+        ok(MaxListener.allowed(ctx) && !new MaxRules(ctx).enabled());
+        Intent open=new Intent(ctx,MaxSecretary.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK|Intent.FLAG_ACTIVITY_MULTIPLE_TASK);
+        MaxSecretary panel=(MaxSecretary)startActivitySync(open);
+        waitForIdleSync();
+        MaxDevice fixture=new MaxDevice(ctx);
+        try{
+            click(text(R.string.mx_start));expect(text(R.string.mx_consent));
+            ok(!fixture.rules.enabled());
+            main(()->{
+                for(View root:WindowInspector.getGlobalWindowViews()){
+                    View yes=root.findViewById(android.R.id.button1);
+                    if(yes!=null && yes.isShown()){ok(yes.performClick());return;}
+                }
+                throw new AssertionError("Missing opt-in button");
+            });
+            waitForIdleSync();expect(text(R.string.mx_on));
+            main(()->ok(MaxListener.instance()!=null && MaxListener.instance().enabled()));
+            fixture.postLocal();
+            await("System delivered local notification",()->{
+                AtomicBoolean ready=new AtomicBoolean();
+                main(()->ready.set(fixture.findLocal(MaxListener.instance())));
+                return ready.get();
+            });
+            main(()->ok(MaxListener.instance().inbox.items().isEmpty()));
+            fixture.replyLocal();
+            click(text(R.string.mx_stop));expect(text(R.string.mx_off));
+            ok(!fixture.rules.enabled());
+            checks+=fixture.checks;
+        }finally{
+            main(()->{MaxListener.toggle(ctx,false);panel.finish();});
+            fixture.removeLocal();fixture.close();
+        }
     }
     private void verifyMax()throws Exception{
         Context ctx=getTargetContext();
